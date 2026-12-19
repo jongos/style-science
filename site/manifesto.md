@@ -1,8 +1,8 @@
 # Design Deserves Better Questions.
 
-We can now produce a thousand designs before we have understood the need for one. Speed has changed. Responsibility has not.
+Humanity has spent centuries developing the language of design. Style Science is an attempt to teach machines how to reason in it.
 
-Style Science helps teams and AI agents explain, test and revise design decisions. Its JavaScript and Python tools connect requirements to evidence, making choices easier to question and improve.
+A designer spends years learning where to draw your eye. An AI agent can reproduce the effect in seconds. Can it explain why your attention belongs there, show you the alternatives and tell you what would change its mind?
 
 ## 1. Begin With the Life It Enters.
 
@@ -10,15 +10,15 @@ A design arrives somewhere. On a small screen. In a crowded room. In the hands o
 
 ## 2. Give Every Decision a Reason.
 
-A type size establishes importance. A distance separates or connects. A color directs attention. These choices act on one another. Make their relationships explicit enough to question. A reason may be provisional. It should not be absent.
+On a station board, which deserves the largest type? The departure time, the destination or the platform? Now imagine the platform changes two minutes before departure. Record the choice, the alternative and the circumstance that would make you choose differently. Give the person directing the work a way to challenge it.
 
 ## 3. Make Room for Character.
 
-The average of familiar designs is not a standard worth pursuing. Let the subject determine the voice. A quiet page can be exacting. A vivid page can be disciplined. Seek a distinction that belongs to the work, and carry it through the smallest details.
+A designer can spend years developing a voice that a machine can imitate in moments. That asymmetry matters. Models carry the influence of human work. Our ambition across Hex Men is to help agents find an original direction in the people, material and constraints of a brief. Credit the work that informs yours.
 
 ## 4. Measure What You Can Defend.
 
-Measure contrast. Measure overflow. Check whether the promised words are present. Then be precise about what those checks establish. A correct ratio cannot tell us whether a page moves someone. A preference cannot excuse text that cannot be read.
+Design theory suggests that a stronger hierarchy could help a traveler spot a platform change. Mathematics can tell us the contrast between the lettering and the board. To learn whether travelers find the right train faster, put two versions in front of people and time the task. Keep those kinds of evidence distinct.
 
 ## 5. Let the Rule Be Challenged.
 
@@ -42,7 +42,7 @@ Our research direction is informed by Penrose, Scout, C-K design theory, Design 
 
 [Sources and research questions](./related-work.md)
 
-We do not need machines with impeccable taste. We need systems whose decisions we can understand, whose limits we can see, and whose work we can make better.
+Style is the language. Design reasoning is the capability. Originality is the ambition. Science is how we investigate whether we’re getting there.
 
 Our commitment is to study design with the care we expect from it.
 

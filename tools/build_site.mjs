@@ -42,9 +42,9 @@ const useCases = [
 ];
 const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Style Science — An AI Design Manifesto</title><meta name="description" content="Design deserves better questions. A manifesto for explicit knowledge, distinctive work and accountable AI design.">
+<title>Style Science — Design Reasoning for AI Agents</title><meta name="description" content="Explore how AI agents can develop original UI designs, explain their choices and test design constraints with evidence. Read the manifesto and try four examples.">
 <meta name="theme-color" content="#ece9df"><link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css"><link rel="preload" href="./fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
-<meta property="og:title" content="Style Science — Design Deserves Better Questions"><meta property="og:description" content="An AI design manifesto. Eight commitments to work we can understand, question and improve."><meta property="og:type" content="website"><link rel="canonical" href="https://jongos.github.io/style-science/"></head>
+<meta property="og:title" content="Style Science — Design Reasoning for AI Agents"><meta property="og:description" content="${esc(m.introduction)}"><meta property="og:type" content="website"><meta property="og:url" content="https://jongos.github.io/style-science/"><link rel="canonical" href="https://jongos.github.io/style-science/"></head>
 <body><a class="skip" href="#manifesto">Skip to the manifesto</a>
 <header class="mast"><a class="wordmark" href="#top" aria-label="Style Science home"><span class="mark" aria-hidden="true">✳</span> Style Science</a><nav aria-label="Primary"><a href="#manifesto">Manifesto</a><a href="#canvas">The Canvas</a><a href="https://github.com/jongos/style-science">Source ↗</a></nav></header>
 <main id="top"><section class="hero" aria-labelledby="hero-title"><div class="hero-meta"><span>Design / intelligence / responsibility</span><span>Statement 001 — October 2026</span></div>

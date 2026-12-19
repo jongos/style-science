@@ -7,9 +7,11 @@
 
 # Style Science
 
-**Give your AI agent the ability to explain, evaluate and defend its design decisions.**
+> Humanity has spent centuries developing the language of design. Style Science is an attempt to teach machines how to reason in it.
 
-Your agent turns a brief into requirements and explains the tradeoffs. Style Science’s JavaScript and Python tools check those requirements against observations from your design. Each supported check returns **pass**, **fail** or **unknown**. When evidence is missing, the result stays unknown.
+Style Science is a **design reasoning framework for AI agents**. It helps people trace UI design decisions from a brief to the alternatives, tradeoffs and evidence behind a choice. Its JavaScript and Python tools check design constraints against observations. Each check returns **pass**, **fail** or **unknown**.
+
+[Read the manifesto](https://jongos.github.io/style-science/#manifesto) · [Explore the research](./RELATED-WORK.md) · [Meet the Hex Men tools](#in-the-hex-men-family)
 
 [Explore four use cases, example prompts and expected results](https://jongos.github.io/style-science/#use-cases)
 
@@ -40,6 +42,14 @@ Next, open [the example plan](examples/plan.json) and [the consumer guide](CONSU
 [Read the manifesto](https://jongos.github.io/style-science/) · [Explore the interactive study](https://jongos.github.io/style-science/#design-study) · [Research foundations](REFERENCE.md#contextual-decisions-and-research)
 
 ## In the Hex Men Family
+
+Designers and engineers spend years developing judgment. An AI agent can reproduce the look of a train timetable in seconds. Ask it why the departure time deserves more space than the destination, and you get to the question that matters. Is the reader planning a trip at home or running for a train?
+
+The Hex Men tools help agents work from the problem in front of them. A model still carries the influence of human work. Our ambition is for an agent to find an original answer to a brief without having to imitate another designer’s solution.
+
+Style Science gives the person directing that work a way to question it. Ask the agent to record the alternatives, the reason for its choice and the evidence that would change its mind. Design theory might suggest a stronger hierarchy. A contrast calculation can rule out a color pair that falls below a required threshold. Whether a traveler finds the right platform faster is a question for a test with travelers.
+
+**Style is the language. Design reasoning is the capability. Originality is the ambition. Science is how we investigate whether we’re getting there.**
 
 | Project | How It Complements This Work |
 |---|---|
