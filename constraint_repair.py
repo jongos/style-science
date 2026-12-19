@@ -68,6 +68,7 @@ def review_constraints(problem):
     reason = _validate(problem)
     if reason:
         return dict(base, status='unknown', reason=reason)
+    problem = _canonical(problem)
     names = sorted(problem['variables'])
     current = {n: problem['variables'][n]['value'] for n in names}
     domains = {n: [current[n]] if problem['variables'][n]['locked'] else sorted(problem['variables'][n]['domain']) for n in names}

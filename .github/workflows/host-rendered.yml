@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['html.mjs', 'engine.mjs', 'browser.test.mjs', 'site/**', 'tools/build_site.mjs', 'tools/study_markup.mjs', 'tools/test_site.mjs', '.github/workflows/host-rendered.yml']
+    paths: ['html.mjs', 'engine.mjs', '*browser.test.mjs', 'inspection*', 'relation*', 'evaluation/downstream/rendered.mjs', 'evaluation/relation-study/**', 'site/**', 'tools/build_site.mjs', 'tools/study_markup.mjs', 'tools/test_site.mjs', '.github/workflows/host-rendered.yml']
   pull_request:
-    paths: ['html.mjs', 'engine.mjs', 'browser.test.mjs', 'site/**', 'tools/build_site.mjs', 'tools/study_markup.mjs', 'tools/test_site.mjs', '.github/workflows/host-rendered.yml']
+    paths: ['html.mjs', 'engine.mjs', '*browser.test.mjs', 'inspection*', 'relation*', 'evaluation/downstream/rendered.mjs', 'evaluation/relation-study/**', 'site/**', 'tools/build_site.mjs', 'tools/study_markup.mjs', 'tools/test_site.mjs', '.github/workflows/host-rendered.yml']
 jobs:
   rendered:
     runs-on: windows-latest
@@ -15,6 +15,9 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 22
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.10'
       - name: Locate existing host Chrome
         shell: pwsh
         run: |
@@ -26,4 +29,5 @@ jobs:
           PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
         run: npm install --no-save --ignore-scripts --package-lock=false playwright@1.63.0 axe-core@4.13.0
       - run: npm run test:browser
+      - run: npm run test:research:browser
       - run: npm run test:site

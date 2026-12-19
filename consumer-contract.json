@@ -9,5 +9,14 @@
     "canvas": {"version": "0.1.0", "files": ["canvas.mjs", "canvas.py"], "checks": ["bounded-effect"]}
   },
   "unsupported": ["aesthetic-quality", "human-preference", "word-pagination", "complete-accessibility"],
-  "optionalResearch": ["language", "relations", "retrieval", "rendered-inspection", "docx"]
+  "optionalResearch": ["language", "relations", "retrieval", "rendered-inspection", "docx", "component-contracts", "constraint-explanations", "token-interchange"],
+  "researchInterfaces": {
+    "component-contracts": {
+      "availability": "source-checkout-only-not-core-bundle",
+      "beforeGeneration": "component-contract.schema.json",
+      "example": "examples/component-contract.json",
+      "validators": ["component-contract.mjs", "component_contract.py"],
+      "evidenceClass": "declared-component-usage"
+    }
+  }
 }

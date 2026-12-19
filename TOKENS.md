@@ -27,6 +27,7 @@ if report['status'] == 'supported':
 ```
 
 Supported: numbers, dimensions in `px`/`rem`, font-family strings/fallback lists,
+sRGB colors with numeric components and optional alpha/hex fallback,
 group type inheritance, explicit types, curly-brace whole-token aliases and
 chains. Alias target type takes precedence over parent-group type when the alias
 has no explicit type. An explicit mismatch fails. Output distinguishes literal
@@ -43,7 +44,7 @@ either failure status. Nothing is flattened or partially exported. Unsupported
 does not mean invalid under the full DTCG standard; it means this adapter cannot
 interpret the document safely within its declared subset.
 
-Not supported: colors, composites, other token types, JSON Pointer resolution,
+Not supported: other color spaces, `none` components, composites, other token types, JSON Pointer resolution,
 group extensions, `$root` or arbitrary fields. No color/unit conversion occurs.
 The interface accepts already-parsed JSON; callers must reject duplicate keys
 before import. Whitespace, object-key order, numeric spelling and negative-zero
@@ -54,4 +55,21 @@ are rejected. See the [protocol](evaluation/TOKEN-INTERCHANGE.md) for fixtures.
 
 The module is available by direct file import in this research checkout. It is
 not added to the committed release manifest or stable package exports. No full
-DTCG conformance or interoperability with the other reviewed projects is claimed.
+DTCG conformance is claimed. DTCG is a Community Group report, not a W3C Standard.
+
+## Portable design export
+
+`exportDesignTokens(design)` / `export_design_tokens(design)` maps the revision
+runner's foreground/background/accent hex colors, font family, pixel dimensions
+and line-height percentage to DTCG tokens. Line height remains a number with an
+explicit percentage description; consumers must apply that unit themselves.
+Arrangement, prompt, text and unknown fields are returned in `unmapped`, with
+their original values. They are not silently discarded or treated as tokens.
+The token round trip preserves parsed values, aliases and metadata, not bytes.
+
+The optional `evaluation/interoperability` harness pins Terrazzo CLI/CSS 2.10.0
+and its dependency lockfile. Run `npm ci --ignore-scripts` there, then `npm test`.
+It checks and builds eight exported tokens into CSS. CamelCase naming warnings
+are expected: field names deliberately match the portable representation.
+Terrazzo is a development-only consumer, not a verification-core dependency.
+See its [CSS integration](https://terrazzo.app/docs/integrations/css/).

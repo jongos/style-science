@@ -1,0 +1,2109 @@
+{
+  "schemaVersion": 1,
+  "scope": "actual host helper; no agent generation or aesthetic assessment",
+  "sourceStatus": "explicit-working-tree",
+  "sourceHashes": {
+    "evaluation/host-heldout/PROTOCOL.md": "ced1aa7732d91944c7387437bf2cfd1ed610877fad5b19f77d1f382c3f932f10",
+    "evaluation/host-heldout/briefs.json": "383a11105ffc4e1c17387b7dbc441b83cc775beb1b0428a96284e7b9f29b1f03",
+    "evaluation/host-heldout/run.mjs": "9cf60df1ac1e483ad8430605c867d78271362bd7e88ed4c95317d80308e2613d",
+    "retrieval.mjs": "180f790181b33ff9facfb904e8b0e5c21b88f23412ad69f3cff69dba3e5e2a87"
+  },
+  "host": {
+    "revision": "314b26efe9698d27744b8fcb998a0b716ef13057",
+    "helperSha256": "5ed4f6b1b21aae5d9020967ef07513146c1057024ae1c9b7c82f193be2a84047",
+    "indexSha256": "90a4143f14a7240afe82b3dc05dad91a142c5490416b9e3b701c8767df83a618",
+    "modified": false
+  },
+  "runtime": "v24.19.0",
+  "model": null,
+  "generationPrompt": null,
+  "budget": {
+    "corpusEntries": 1000,
+    "shortlist": 3,
+    "generationCalls": 0,
+    "revisionCalls": 0
+  },
+  "rows": [
+    {
+      "id": "reserved-editorial-restrained",
+      "scenario": "restrained",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Compare two accounts of a river restoration project",
+        "content": "Long quotations, dates and a source index",
+        "audience": "Readers checking conflicting accounts",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 75,
+      "baseline": {
+        "ids": [
+          "R2295",
+          "R1975",
+          "R0105"
+        ],
+        "latencyMs": 11.330000008456409,
+        "status": "shortlist",
+        "violations": 2,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [
+          "R0105"
+        ],
+        "latencyMs": 11.455500008456454,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 1,
+          "colorRelationship": 1
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0105",
+          "R0605",
+          "R0303"
+        ],
+        "latencyMs": 4.548699999999997,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 2,
+          "typography": 1,
+          "colorRelationship": 3
+        }
+      }
+    },
+    {
+      "id": "reserved-editorial-mixed-expressive",
+      "scenario": "mixed-expressive",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial",
+          "commerce"
+        ],
+        "task": "Compare two accounts of a river restoration project",
+        "content": "Long quotations, dates and a source index",
+        "audience": "Readers checking conflicting accounts",
+        "medium": "html",
+        "intent": "expressive",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Libre Baskerville",
+            "Cooper Hewitt",
+            "Bagnard",
+            "Cotham Sans",
+            "League Gothic",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 1000,
+      "baseline": {
+        "ids": [
+          "R1245",
+          "R0105",
+          "R1475"
+        ],
+        "latencyMs": 12.810699990950525,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [
+          "R1245",
+          "R0105",
+          "R1475"
+        ],
+        "latencyMs": 12.865299990950518,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R2015",
+          "R2273",
+          "R1105"
+        ],
+        "latencyMs": 7.52879999999999,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 2,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      }
+    },
+    {
+      "id": "reserved-editorial-brand-locked",
+      "scenario": "brand-locked",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Compare two accounts of a river restoration project",
+        "content": "Long quotations, dates and a source index",
+        "audience": "Readers checking conflicting accounts",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          },
+          "fonts": {
+            "heading": "Archivo",
+            "body": "Inter"
+          }
+        }
+      },
+      "feasibleCorpusEntries": 7,
+      "baseline": {
+        "ids": [
+          "R2295",
+          "R1975",
+          "R0105"
+        ],
+        "latencyMs": 8.972799987532198,
+        "status": "shortlist",
+        "violations": 3,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 9.020999987532207,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0001",
+          "R0006",
+          "R0003"
+        ],
+        "latencyMs": 2.793899999999951,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 3,
+          "typography": 1,
+          "colorRelationship": 1
+        }
+      }
+    },
+    {
+      "id": "reserved-editorial-absent-fonts",
+      "scenario": "absent-fonts",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Compare two accounts of a river restoration project",
+        "content": "Long quotations, dates and a source index",
+        "audience": "Readers checking conflicting accounts",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [
+          "R2295",
+          "R1975",
+          "R0105"
+        ],
+        "latencyMs": 9.504200075753033,
+        "status": "shortlist",
+        "violations": 3,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 9.549400075752999,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 1.2592000000000212,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-editorial-unsupported-medium",
+      "scenario": "unsupported-medium",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Compare two accounts of a river restoration project",
+        "content": "Long quotations, dates and a source index",
+        "audience": "Readers checking conflicting accounts",
+        "medium": "docx",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [
+          "R2295",
+          "R1975",
+          "R0105"
+        ],
+        "latencyMs": 9.195799939334393,
+        "status": "shortlist",
+        "violations": 3,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 9.200799939334388,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 1.237099999999998,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-editorial-unknown-interaction",
+      "scenario": "unknown-interaction",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Compare two accounts of a river restoration project",
+        "content": "Long quotations, dates and a source index",
+        "audience": "Readers checking conflicting accounts",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [
+          "keyboard-navigation"
+        ],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [
+          "R2295",
+          "R1975",
+          "R0105"
+        ],
+        "latencyMs": 8.921599946916103,
+        "status": "shortlist",
+        "violations": 2,
+        "unverifiedSelections": 3,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.93779994691613,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 1.3312999999999988,
+        "status": "unknown",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-commerce-restrained",
+      "scenario": "restrained",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Compare repairable lamps by replaceable parts and warranty",
+        "content": "Twelve products with specifications and stock status",
+        "audience": "People choosing durable household goods",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 75,
+      "baseline": {
+        "ids": [
+          "R1453",
+          "R0273",
+          "R0903"
+        ],
+        "latencyMs": 8.16670001950115,
+        "status": "shortlist",
+        "violations": 2,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [
+          "R0903"
+        ],
+        "latencyMs": 8.172700019501121,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 1,
+          "colorRelationship": 1
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0903",
+          "R0403",
+          "R0502"
+        ],
+        "latencyMs": 1.314300000000003,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 2,
+          "typography": 1,
+          "colorRelationship": 3
+        }
+      }
+    },
+    {
+      "id": "reserved-commerce-mixed-expressive",
+      "scenario": "mixed-expressive",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce",
+          "culture"
+        ],
+        "task": "Compare repairable lamps by replaceable parts and warranty",
+        "content": "Twelve products with specifications and stock status",
+        "audience": "People choosing durable household goods",
+        "medium": "html",
+        "intent": "expressive",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Libre Baskerville",
+            "Cooper Hewitt",
+            "Bagnard",
+            "Cotham Sans",
+            "League Gothic",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 1000,
+      "baseline": {
+        "ids": [
+          "R2313",
+          "R0183",
+          "R1403"
+        ],
+        "latencyMs": 11.967799975536764,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [
+          "R2313",
+          "R0183",
+          "R1403"
+        ],
+        "latencyMs": 11.971299975536795,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R2193",
+          "R0313",
+          "R0003"
+        ],
+        "latencyMs": 8.997899999999959,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      }
+    },
+    {
+      "id": "reserved-commerce-brand-locked",
+      "scenario": "brand-locked",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Compare repairable lamps by replaceable parts and warranty",
+        "content": "Twelve products with specifications and stock status",
+        "audience": "People choosing durable household goods",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          },
+          "fonts": {
+            "heading": "Archivo",
+            "body": "Inter"
+          }
+        }
+      },
+      "feasibleCorpusEntries": 7,
+      "baseline": {
+        "ids": [
+          "R1453",
+          "R0273",
+          "R0903"
+        ],
+        "latencyMs": 8.386800065636635,
+        "status": "shortlist",
+        "violations": 3,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.396200065636606,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0002",
+          "R0003",
+          "R0001"
+        ],
+        "latencyMs": 1.6698000000000093,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 3,
+          "typography": 1,
+          "colorRelationship": 1
+        }
+      }
+    },
+    {
+      "id": "reserved-commerce-absent-fonts",
+      "scenario": "absent-fonts",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Compare repairable lamps by replaceable parts and warranty",
+        "content": "Twelve products with specifications and stock status",
+        "audience": "People choosing durable household goods",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [
+          "R1453",
+          "R0273",
+          "R0903"
+        ],
+        "latencyMs": 8.076799917034805,
+        "status": "shortlist",
+        "violations": 3,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.081399917034787,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 0.47179999999997335,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-commerce-unsupported-medium",
+      "scenario": "unsupported-medium",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Compare repairable lamps by replaceable parts and warranty",
+        "content": "Twelve products with specifications and stock status",
+        "audience": "People choosing durable household goods",
+        "medium": "docx",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [
+          "R1453",
+          "R0273",
+          "R0903"
+        ],
+        "latencyMs": 9.24400007352233,
+        "status": "shortlist",
+        "violations": 3,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 9.246200073522289,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 0.7758000000000038,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-commerce-unknown-interaction",
+      "scenario": "unknown-interaction",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Compare repairable lamps by replaceable parts and warranty",
+        "content": "Twelve products with specifications and stock status",
+        "audience": "People choosing durable household goods",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [
+          "keyboard-navigation"
+        ],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [
+          "R1453",
+          "R0273",
+          "R0903"
+        ],
+        "latencyMs": 8.29079991672188,
+        "status": "shortlist",
+        "violations": 2,
+        "unverifiedSelections": 3,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.292899916721865,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 0.3783999999999992,
+        "status": "unknown",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-culture-restrained",
+      "scenario": "restrained",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Explore a regional printmaking exhibition and its makers",
+        "content": "Works, maker biographies and exhibition dates",
+        "audience": "Visitors planning an afternoon visit",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 75,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 8.134600007906556,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.142600007906537,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0409",
+          "R0805",
+          "R0305"
+        ],
+        "latencyMs": 0.9936999999999898,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 2,
+          "typography": 1,
+          "colorRelationship": 3
+        }
+      }
+    },
+    {
+      "id": "reserved-culture-mixed-expressive",
+      "scenario": "mixed-expressive",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture",
+          "information"
+        ],
+        "task": "Explore a regional printmaking exhibition and its makers",
+        "content": "Works, maker biographies and exhibition dates",
+        "audience": "Visitors planning an afternoon visit",
+        "medium": "html",
+        "intent": "expressive",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Libre Baskerville",
+            "Cooper Hewitt",
+            "Bagnard",
+            "Cotham Sans",
+            "League Gothic",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 1000,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 9.337899973616004,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 9.338399973615992,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R1189",
+          "R2279",
+          "R1689"
+        ],
+        "latencyMs": 7.2502999999999815,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 1,
+          "colorRelationship": 3
+        }
+      }
+    },
+    {
+      "id": "reserved-culture-brand-locked",
+      "scenario": "brand-locked",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Explore a regional printmaking exhibition and its makers",
+        "content": "Works, maker biographies and exhibition dates",
+        "audience": "Visitors planning an afternoon visit",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          },
+          "fonts": {
+            "heading": "Archivo",
+            "body": "Inter"
+          }
+        }
+      },
+      "feasibleCorpusEntries": 7,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 8.425300009548664,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.426500009548704,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0003",
+          "R0008",
+          "R0009"
+        ],
+        "latencyMs": 2.136500000000069,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 3,
+          "typography": 1,
+          "colorRelationship": 1
+        }
+      }
+    },
+    {
+      "id": "reserved-culture-absent-fonts",
+      "scenario": "absent-fonts",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Explore a regional printmaking exhibition and its makers",
+        "content": "Works, maker biographies and exhibition dates",
+        "audience": "Visitors planning an afternoon visit",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 8.277500048279762,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.278400048279764,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 0.38149999999996,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-culture-unsupported-medium",
+      "scenario": "unsupported-medium",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Explore a regional printmaking exhibition and its makers",
+        "content": "Works, maker biographies and exhibition dates",
+        "audience": "Visitors planning an afternoon visit",
+        "medium": "docx",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 8.091499912552536,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.091799912552574,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 0.5680999999999585,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-culture-unknown-interaction",
+      "scenario": "unknown-interaction",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Explore a regional printmaking exhibition and its makers",
+        "content": "Works, maker biographies and exhibition dates",
+        "audience": "Visitors planning an afternoon visit",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [
+          "keyboard-navigation"
+        ],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 7.9972000094130635,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 7.997600009412963,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 1.2136000000000422,
+        "status": "unknown",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-information-restrained",
+      "scenario": "restrained",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Find the correct recycling collection rule for a street",
+        "content": "Addresses, exceptions and seasonal collection changes",
+        "audience": "Residents using a small phone",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 75,
+      "baseline": {
+        "ids": [
+          "R1815",
+          "R1905",
+          "R0905"
+        ],
+        "latencyMs": 8.933800039812922,
+        "status": "shortlist",
+        "violations": 2,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [
+          "R0905"
+        ],
+        "latencyMs": 8.938100039812866,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 1,
+          "colorRelationship": 1
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0905",
+          "R0405",
+          "R0108"
+        ],
+        "latencyMs": 1.491899999999987,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 2,
+          "typography": 1,
+          "colorRelationship": 3
+        }
+      }
+    },
+    {
+      "id": "reserved-information-mixed-expressive",
+      "scenario": "mixed-expressive",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information",
+          "software"
+        ],
+        "task": "Find the correct recycling collection rule for a street",
+        "content": "Addresses, exceptions and seasonal collection changes",
+        "audience": "Residents using a small phone",
+        "medium": "html",
+        "intent": "expressive",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Libre Baskerville",
+            "Cooper Hewitt",
+            "Bagnard",
+            "Cotham Sans",
+            "League Gothic",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 1000,
+      "baseline": {
+        "ids": [
+          "R2135",
+          "R1955",
+          "R0405"
+        ],
+        "latencyMs": 9.294899995438755,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [
+          "R2135",
+          "R1955",
+          "R0405"
+        ],
+        "latencyMs": 9.296899995438707,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0185",
+          "R2315",
+          "R1505"
+        ],
+        "latencyMs": 5.883500000000026,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      }
+    },
+    {
+      "id": "reserved-information-brand-locked",
+      "scenario": "brand-locked",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Find the correct recycling collection rule for a street",
+        "content": "Addresses, exceptions and seasonal collection changes",
+        "audience": "Residents using a small phone",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          },
+          "fonts": {
+            "heading": "Archivo",
+            "body": "Inter"
+          }
+        }
+      },
+      "feasibleCorpusEntries": 7,
+      "baseline": {
+        "ids": [
+          "R1815",
+          "R1905",
+          "R0905"
+        ],
+        "latencyMs": 8.517199894413352,
+        "status": "shortlist",
+        "violations": 3,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.52259989441336,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0004",
+          "R0009",
+          "R0008"
+        ],
+        "latencyMs": 3.260400000000004,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 3,
+          "typography": 1,
+          "colorRelationship": 1
+        }
+      }
+    },
+    {
+      "id": "reserved-information-absent-fonts",
+      "scenario": "absent-fonts",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Find the correct recycling collection rule for a street",
+        "content": "Addresses, exceptions and seasonal collection changes",
+        "audience": "Residents using a small phone",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [
+          "R1815",
+          "R1905",
+          "R0905"
+        ],
+        "latencyMs": 8.367300033569336,
+        "status": "shortlist",
+        "violations": 3,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.369500033569352,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 0.845299999999952,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-information-unsupported-medium",
+      "scenario": "unsupported-medium",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Find the correct recycling collection rule for a street",
+        "content": "Addresses, exceptions and seasonal collection changes",
+        "audience": "Residents using a small phone",
+        "medium": "docx",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [
+          "R1815",
+          "R1905",
+          "R0905"
+        ],
+        "latencyMs": 9.813599986955523,
+        "status": "shortlist",
+        "violations": 3,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 9.815199986955463,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 0.8529999999999518,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-information-unknown-interaction",
+      "scenario": "unknown-interaction",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Find the correct recycling collection rule for a street",
+        "content": "Addresses, exceptions and seasonal collection changes",
+        "audience": "Residents using a small phone",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [
+          "keyboard-navigation"
+        ],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [
+          "R1815",
+          "R1905",
+          "R0905"
+        ],
+        "latencyMs": 8.978000027127564,
+        "status": "shortlist",
+        "violations": 2,
+        "unverifiedSelections": 3,
+        "diversity": {
+          "arrangement": 1,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 8.979700027127592,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 1.1073000000000093,
+        "status": "unknown",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-software-restrained",
+      "scenario": "restrained",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Resolve a failed import without losing completed records",
+        "content": "Job states, row errors and a recovery action",
+        "audience": "Operators reviewing a daily import",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 53,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 6.229099933989346,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 6.229499933989359,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0145",
+          "R0645",
+          "R0744"
+        ],
+        "latencyMs": 1.5570000000000164,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 2,
+          "typography": 1,
+          "colorRelationship": 3
+        }
+      }
+    },
+    {
+      "id": "reserved-software-mixed-expressive",
+      "scenario": "mixed-expressive",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software",
+          "editorial"
+        ],
+        "task": "Resolve a failed import without losing completed records",
+        "content": "Job states, row errors and a recovery action",
+        "audience": "Operators reviewing a daily import",
+        "medium": "html",
+        "intent": "expressive",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Libre Baskerville",
+            "Cooper Hewitt",
+            "Bagnard",
+            "Cotham Sans",
+            "League Gothic",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 1000,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 7.685899967327714,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 7.686499967327677,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R1155",
+          "R1281",
+          "R0394"
+        ],
+        "latencyMs": 6.662400000000048,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 3,
+          "typography": 3,
+          "colorRelationship": 3
+        }
+      }
+    },
+    {
+      "id": "reserved-software-brand-locked",
+      "scenario": "brand-locked",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Resolve a failed import without losing completed records",
+        "content": "Job states, row errors and a recovery action",
+        "audience": "Operators reviewing a daily import",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          },
+          "fonts": {
+            "heading": "Poppins",
+            "body": "Roboto"
+          }
+        }
+      },
+      "feasibleCorpusEntries": 8,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 6.373200099915266,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 6.373700099915254,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [
+          "R0145",
+          "R0150",
+          "R0142"
+        ],
+        "latencyMs": 0.9292000000000371,
+        "status": "shortlist",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 3,
+          "typography": 1,
+          "colorRelationship": 1
+        }
+      }
+    },
+    {
+      "id": "reserved-software-absent-fonts",
+      "scenario": "absent-fonts",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Resolve a failed import without losing completed records",
+        "content": "Job states, row errors and a recovery action",
+        "audience": "Operators reviewing a daily import",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 6.499700015410781,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 6.500100015410794,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 0.24720000000002074,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-software-unsupported-medium",
+      "scenario": "unsupported-medium",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Resolve a failed import without losing completed records",
+        "content": "Job states, row errors and a recovery action",
+        "audience": "Operators reviewing a daily import",
+        "medium": "docx",
+        "intent": "restrained",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 5.99610002245754,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 5.99630002245749,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 0.45470000000000255,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    },
+    {
+      "id": "reserved-software-unknown-interaction",
+      "scenario": "unknown-interaction",
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Resolve a failed import without losing completed records",
+        "content": "Job states, row errors and a recovery action",
+        "audience": "Operators reviewing a daily import",
+        "medium": "html",
+        "intent": "restrained",
+        "interactions": [
+          "keyboard-navigation"
+        ],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ]
+        }
+      },
+      "feasibleCorpusEntries": 0,
+      "baseline": {
+        "ids": [],
+        "latencyMs": 6.132000009529293,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "filter": {
+        "ids": [],
+        "latencyMs": 6.132500009529281,
+        "status": "no-fit",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      },
+      "retrieval": {
+        "ids": [],
+        "latencyMs": 0.2617999999999938,
+        "status": "unknown",
+        "violations": 0,
+        "unverifiedSelections": 0,
+        "diversity": {
+          "arrangement": 0,
+          "typography": 0,
+          "colorRelationship": 0
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "violatingBriefs": 15,
+      "unverifiedBriefs": 3,
+      "emptyBriefs": 12,
+      "missedFeasibleBriefs": 6,
+      "noFit": 12,
+      "unknown": 0,
+      "totalLatencyMs": 257.9527999041602
+    },
+    "filter": {
+      "violatingBriefs": 0,
+      "unverifiedBriefs": 0,
+      "emptyBriefs": 24,
+      "missedFeasibleBriefs": 9,
+      "noFit": 24,
+      "unknown": 0,
+      "totalLatencyMs": 258.3063999041599
+    },
+    "retrieval": {
+      "violatingBriefs": 0,
+      "unverifiedBriefs": 0,
+      "emptyBriefs": 15,
+      "missedFeasibleBriefs": 0,
+      "noFit": 10,
+      "unknown": 5,
+      "totalLatencyMs": 68.40439999999995
+    }
+  },
+  "providerCost": 0,
+  "endToEndMs": 568.8167000000001,
+  "decisions": {
+    "filter": "retain",
+    "ranking": "retain-for-research"
+  },
+  "qualityClaim": false
+}

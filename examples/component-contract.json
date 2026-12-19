@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "component": "SubmitButton",
+  "allowedTokens": ["color.action", "color.onAction", "spacing.control", "type.body"],
+  "requiredStates": ["default", "hover", "focus", "disabled", "loading", "error"]
+}

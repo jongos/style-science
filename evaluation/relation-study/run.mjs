@@ -10,7 +10,8 @@ import { design, makePlan, cases, html } from './fixtures.mjs';
 
 export async function runRenderedStudy({ screenshots = false } = {}) {
   const { chromium } = await import(process.env.GDC_PLAYWRIGHT_MODULE || 'playwright');
-  const browser = await chromium.launch({ headless: true });
+  if(!process.env.PLAYWRIGHT_EXECUTABLE_PATH) throw Error('Existing host browser required; set PLAYWRIGHT_EXECUTABLE_PATH');
+  const browser = await chromium.launch({ headless: true, executablePath:process.env.PLAYWRIGHT_EXECUTABLE_PATH });
   const root = new URL('../../', import.meta.url);
   const conditionReports = [], parityCases = [], summary = [], screenshotPaths = [];
   let assertions = 0, generatedPages = 0;

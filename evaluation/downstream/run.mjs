@@ -1,5 +1,6 @@
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
+import {relative} from 'node:path';
 import {createHash} from 'node:crypto';
 import {performance} from 'node:perf_hooks';
 import {spawnSync} from 'node:child_process';
@@ -49,7 +50,7 @@ const report={schemaVersion:1,scope:'offline synthetic implementation comparison
   decisions:[{feature:'optional-retrieval',action:retrievalViolations===0 && baselineViolations>0?'retain-for-research':'change',productionDefaultChanged:false},
     {feature:'bounded-instruments',action:flat.every(x=>x.expected===x.actual)?'retain-for-research':'change'},
     {feature:'automatic-overall-ranking',action:'reject'}],
-  unmeasured:['full Dazzler baseline','human preference and task outcomes','native rendered pages','real generation cost and latency'],evidenceDirectory:fileURLToPath(output)};
+  unmeasured:['full Dazzler baseline','human preference and task outcomes','native rendered pages','real generation cost and latency'],evidenceDirectory:relative(fileURLToPath(root),fileURLToPath(output)).replaceAll('\\','/')+'/'};
 await writeFile(new URL('report.json',output),JSON.stringify(report,null,2)+'\n');
 await writeFile(new URL('./results.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({metrics:report.metrics,decisions:report.decisions,evidenceDirectory:report.evidenceDirectory},null,2));

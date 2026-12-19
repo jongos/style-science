@@ -1,0 +1,604 @@
+{
+  "renderer": {
+    "name": "libreoffice-pdf",
+    "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+  },
+  "sourceHashes": {
+    "docx_rendered_adapter.py": "7731a0d016236d0fc1955fe67b3f54164324fd30154787f19e000fc6bcdbbc21",
+    "evaluation/native-rendered/run.py": "a1a1f2553641a81e322bf0fef2abd4827a561b2a37c4e832d5a554b9b3316ee7",
+    "evaluation/native_fixtures.py": "a7e2496a7bdf68b9ac0b0947cfe2cfd024048330c26523b3920e248087a0f19a",
+    "inspection.py": "b5dd6214358bab3969f1025049bbbf50397d7cf6a284d45b4e952e5fb14d5596",
+    "inspection.mjs": "4acd3c57cddab6bf0b98716b8252a3bd24db8ef47f70c8127ff259a7d9b48d6a"
+  },
+  "evidenceDirectory": "dist/native-rendered-1797664493791212500",
+  "rows": [
+    {
+      "variant": "normal",
+      "plan": {
+        "schemaVersion": 1,
+        "artifactSha256": "cdb6c0ad86311c194dc1464d0dd9acd0252b14444ea803e009a23e57e196b3ca",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "checks": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "expected": "2"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination"
+          }
+        ]
+      },
+      "snapshot": {
+        "planHash": "6bc358f252400d14f51c41d98d0d9f9b24ba6c07e157f2ed4388fa43d8ff8078",
+        "artifactSha256": "cdb6c0ad86311c194dc1464d0dd9acd0252b14444ea803e009a23e57e196b3ca",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "settled": true,
+        "observations": {
+          "page-budget": {
+            "source": "rendered",
+            "facts": {
+              "pageCount": 2,
+              "renderedSha256": "dd69ad42335bd5e3e124d311a22c7720eb891e3a4eb25079cb7d99ce71b28bf3"
+            }
+          },
+          "overflow": {
+            "source": "rendered",
+            "facts": {
+              "unknown": "Unsupported rendered native instrument"
+            }
+          }
+        }
+      },
+      "report": {
+        "schemaVersion": 1,
+        "planHash": "6bc358f252400d14f51c41d98d0d9f9b24ba6c07e157f2ed4388fa43d8ff8078",
+        "status": "unknown",
+        "results": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "status": "pass",
+            "source": "rendered"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination",
+            "status": "unknown",
+            "source": "package"
+          }
+        ],
+        "qualityClaim": false,
+        "coverage": "Declared facts only; not complete accessibility, aesthetic quality or native pagination certification"
+      },
+      "docx": "normal.docx",
+      "pdf": "normal.pdf"
+    },
+    {
+      "variant": "missing-title",
+      "plan": {
+        "schemaVersion": 1,
+        "artifactSha256": "b8f705028c9c21e6687fcc10fb6bfb148fb6dc90bc83378c7e7ae90bfed0027c",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "checks": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "expected": "2"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination"
+          }
+        ]
+      },
+      "snapshot": {
+        "planHash": "40232c0991625d117239b76385c35f085e7a53dc3d012dd169e5d9e9c271cc05",
+        "artifactSha256": "b8f705028c9c21e6687fcc10fb6bfb148fb6dc90bc83378c7e7ae90bfed0027c",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "settled": true,
+        "observations": {
+          "page-budget": {
+            "source": "rendered",
+            "facts": {
+              "pageCount": 2,
+              "renderedSha256": "cbe462372a12d929ffd8152c89ae29d0bdb050edc41a57516de6da4e04b94aef"
+            }
+          },
+          "overflow": {
+            "source": "rendered",
+            "facts": {
+              "unknown": "Unsupported rendered native instrument"
+            }
+          }
+        }
+      },
+      "report": {
+        "schemaVersion": 1,
+        "planHash": "40232c0991625d117239b76385c35f085e7a53dc3d012dd169e5d9e9c271cc05",
+        "status": "unknown",
+        "results": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "status": "pass",
+            "source": "rendered"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination",
+            "status": "unknown",
+            "source": "package"
+          }
+        ],
+        "qualityClaim": false,
+        "coverage": "Declared facts only; not complete accessibility, aesthetic quality or native pagination certification"
+      },
+      "docx": "missing-title.docx",
+      "pdf": "missing-title.pdf"
+    },
+    {
+      "variant": "heading-jump",
+      "plan": {
+        "schemaVersion": 1,
+        "artifactSha256": "15c287a5f37a79b35a8a926e24e3a7a7949ff92b7da6f7fe85a46f28e8eee7e5",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "checks": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "expected": "2"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination"
+          }
+        ]
+      },
+      "snapshot": {
+        "planHash": "737716d57feb9bf53d2f8aa386051a8f9c1b9a707bd881cdf5305eac6da48316",
+        "artifactSha256": "15c287a5f37a79b35a8a926e24e3a7a7949ff92b7da6f7fe85a46f28e8eee7e5",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "settled": true,
+        "observations": {
+          "page-budget": {
+            "source": "rendered",
+            "facts": {
+              "pageCount": 2,
+              "renderedSha256": "f5d6715de0042bc2d96d2c94c5ba4b1012c73d3795aafcfeebfa022a17ba003c"
+            }
+          },
+          "overflow": {
+            "source": "rendered",
+            "facts": {
+              "unknown": "Unsupported rendered native instrument"
+            }
+          }
+        }
+      },
+      "report": {
+        "schemaVersion": 1,
+        "planHash": "737716d57feb9bf53d2f8aa386051a8f9c1b9a707bd881cdf5305eac6da48316",
+        "status": "unknown",
+        "results": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "status": "pass",
+            "source": "rendered"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination",
+            "status": "unknown",
+            "source": "package"
+          }
+        ],
+        "qualityClaim": false,
+        "coverage": "Declared facts only; not complete accessibility, aesthetic quality or native pagination certification"
+      },
+      "docx": "heading-jump.docx",
+      "pdf": "heading-jump.pdf"
+    },
+    {
+      "variant": "missing-font",
+      "plan": {
+        "schemaVersion": 1,
+        "artifactSha256": "f1be5e9a2d6511799c390179d7c851221eb6b26eae6b9a1a59f7f9f91da3565c",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "checks": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "expected": "2"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination"
+          }
+        ]
+      },
+      "snapshot": {
+        "planHash": "8bd84df256b0ec7d7e7bcb163c71ba05e50cd580126c7c49c37671dbce26b04b",
+        "artifactSha256": "f1be5e9a2d6511799c390179d7c851221eb6b26eae6b9a1a59f7f9f91da3565c",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "settled": true,
+        "observations": {
+          "page-budget": {
+            "source": "rendered",
+            "facts": {
+              "pageCount": 2,
+              "renderedSha256": "12fed0a0221b14f3b27da96e0b452deb66259257dd5ab5e19769cad20eb7271d"
+            }
+          },
+          "overflow": {
+            "source": "rendered",
+            "facts": {
+              "unknown": "Unsupported rendered native instrument"
+            }
+          }
+        }
+      },
+      "report": {
+        "schemaVersion": 1,
+        "planHash": "8bd84df256b0ec7d7e7bcb163c71ba05e50cd580126c7c49c37671dbce26b04b",
+        "status": "unknown",
+        "results": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "status": "pass",
+            "source": "rendered"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination",
+            "status": "unknown",
+            "source": "package"
+          }
+        ],
+        "qualityClaim": false,
+        "coverage": "Declared facts only; not complete accessibility, aesthetic quality or native pagination certification"
+      },
+      "docx": "missing-font.docx",
+      "pdf": "missing-font.pdf"
+    },
+    {
+      "variant": "wide-table",
+      "plan": {
+        "schemaVersion": 1,
+        "artifactSha256": "3fc9022fb10393ed01ee54a53f7d4adb86cc02e8b06889f49cb6a90848417c76",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "checks": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "expected": "2"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination"
+          }
+        ]
+      },
+      "snapshot": {
+        "planHash": "81860c6a981531e439026088193b6fe0ca1584259a85e3ac0a76f8134ec3f42c",
+        "artifactSha256": "3fc9022fb10393ed01ee54a53f7d4adb86cc02e8b06889f49cb6a90848417c76",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "settled": true,
+        "observations": {
+          "page-budget": {
+            "source": "rendered",
+            "facts": {
+              "pageCount": 2,
+              "renderedSha256": "2aa3f4897af60c095053496e67e30464fbb5a7034149d751e9d08cb659a51571"
+            }
+          },
+          "overflow": {
+            "source": "rendered",
+            "facts": {
+              "unknown": "Unsupported rendered native instrument"
+            }
+          }
+        }
+      },
+      "report": {
+        "schemaVersion": 1,
+        "planHash": "81860c6a981531e439026088193b6fe0ca1584259a85e3ac0a76f8134ec3f42c",
+        "status": "unknown",
+        "results": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "status": "pass",
+            "source": "rendered"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination",
+            "status": "unknown",
+            "source": "package"
+          }
+        ],
+        "qualityClaim": false,
+        "coverage": "Declared facts only; not complete accessibility, aesthetic quality or native pagination certification"
+      },
+      "docx": "wide-table.docx",
+      "pdf": "wide-table.pdf"
+    },
+    {
+      "variant": "bad-page",
+      "plan": {
+        "schemaVersion": 1,
+        "artifactSha256": "d73a277860c3e28f696df0991896963fa30737ac2ee727bdfaa4a348cd63da52",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "checks": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "expected": "2"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination"
+          }
+        ]
+      },
+      "snapshot": {
+        "planHash": "996361dfec3db3427ab3b19b8521fb0b79be0e8419be96a45e69dd3faeeeca40",
+        "artifactSha256": "d73a277860c3e28f696df0991896963fa30737ac2ee727bdfaa4a348cd63da52",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "settled": true,
+        "observations": {
+          "page-budget": {
+            "source": "rendered",
+            "facts": {
+              "pageCount": 2,
+              "renderedSha256": "2d510c2f12aa11c3ca17ccddb45426e5533cf01d2a6823567faef0495f97fd6c"
+            }
+          },
+          "overflow": {
+            "source": "rendered",
+            "facts": {
+              "unknown": "Unsupported rendered native instrument"
+            }
+          }
+        }
+      },
+      "report": {
+        "schemaVersion": 1,
+        "planHash": "996361dfec3db3427ab3b19b8521fb0b79be0e8419be96a45e69dd3faeeeca40",
+        "status": "unknown",
+        "results": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "status": "pass",
+            "source": "rendered"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination",
+            "status": "unknown",
+            "source": "package"
+          }
+        ],
+        "qualityClaim": false,
+        "coverage": "Declared facts only; not complete accessibility, aesthetic quality or native pagination certification"
+      },
+      "docx": "bad-page.docx",
+      "pdf": "bad-page.pdf"
+    },
+    {
+      "variant": "long-content",
+      "plan": {
+        "schemaVersion": 1,
+        "artifactSha256": "2c53b81bf544a7404ccf4cd6f0556f0e5c0b8b8a8cd33b850e05b3150f7dcce8",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "checks": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "expected": "2"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination"
+          }
+        ]
+      },
+      "snapshot": {
+        "planHash": "ea2f0acfed03f3cf86091db24f8a13b0b020ffd13e366cddc89ef86559f7e6ab",
+        "artifactSha256": "2c53b81bf544a7404ccf4cd6f0556f0e5c0b8b8a8cd33b850e05b3150f7dcce8",
+        "environment": {
+          "medium": "docx",
+          "width": 816,
+          "height": 1056,
+          "theme": "light",
+          "state": "saved"
+        },
+        "renderer": {
+          "name": "libreoffice-pdf",
+          "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+        },
+        "settled": true,
+        "observations": {
+          "page-budget": {
+            "source": "rendered",
+            "facts": {
+              "pageCount": 7,
+              "renderedSha256": "8a92d5c8c42f396f61737845513acd53eb1624d164f600ab0f83236eb536b048"
+            }
+          },
+          "overflow": {
+            "source": "rendered",
+            "facts": {
+              "unknown": "Unsupported rendered native instrument"
+            }
+          }
+        }
+      },
+      "report": {
+        "schemaVersion": 1,
+        "planHash": "ea2f0acfed03f3cf86091db24f8a13b0b020ffd13e366cddc89ef86559f7e6ab",
+        "status": "fail",
+        "results": [
+          {
+            "id": "page-budget",
+            "kind": "native-rendered-page-count",
+            "status": "fail",
+            "source": "rendered"
+          },
+          {
+            "id": "overflow",
+            "kind": "native-pagination",
+            "status": "unknown",
+            "source": "package"
+          }
+        ],
+        "qualityClaim": false,
+        "coverage": "Declared facts only; not complete accessibility, aesthetic quality or native pagination certification"
+      },
+      "docx": "long-content.docx",
+      "pdf": "long-content.pdf"
+    }
+  ],
+  "qualityClaim": false,
+  "humanVisualReview": "not performed",
+  "limitations": [
+    "PDF page count only; content overflow, glyph fallback and table clipping remain unknown",
+    "LibreOffice pagination does not certify Microsoft Word",
+    "Host conversion binds the PDF to the document; standalone imported pairs require a trusted host"
+  ]
+}

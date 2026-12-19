@@ -1,7 +1,7 @@
 {
   "study": "rendered-relationships-0.1.0",
   "evidenceKind": "synthetic-rendered-conformance",
-  "renderer": "Chromium 153.0.8010.12",
+  "renderer": "Chromium 155.0.8059.84",
   "node": "v24.19.0",
   "platform": "win32",
   "python": "Python 3.12.10",
@@ -393,7 +393,7 @@
     "gdc.py": "74c3eadf09baa00d8be950cc504bf5d5add6ae0c8c8e7a2b66f4d1d06b5a242a",
     "evaluation/relation-study/PROTOCOL.md": "a976749409001ca76588177960c292953062a9d88079bbdf6caf8f5c327ba2f0",
     "evaluation/relation-study/fixtures.mjs": "38853fede737259cf2bf0bc02dbfe63cbbe53a3ca8c0ce7b9b7c31c9ff752dd5",
-    "evaluation/relation-study/run.mjs": "adc2c1c77dcf75a66bab164266f6775e448641a1be50306b1458028d3e31672b"
+    "evaluation/relation-study/run.mjs": "ebc57ca386b0f2dfe2875e81c2f03f668949334d6153f537ab11278e3949bb1e"
   },
   "decisions": [
     {

@@ -4,7 +4,7 @@ import json
 import math
 import re
 
-SUPPORTED = {'number', 'dimension', 'fontFamily'}
+SUPPORTED = {'number', 'dimension', 'fontFamily', 'color'}
 KNOWN = SUPPORTED | {'color', 'fontWeight', 'duration', 'cubicBezier', 'strokeStyle', 'border', 'transition', 'shadow', 'gradient', 'typography'}
 
 
@@ -40,7 +40,7 @@ def import_tokens(document):
             return
         raise ValueError('invalid-json')
     def result():
-        return dict(adapterVersion='0.1.0', specification='DTCG-2025.10-partial',
+        return dict(adapterVersion='0.2.0', specification='DTCG-2025.10-partial',
                     status='invalid' if any(x['status'] == 'invalid' for x in diagnostics) else 'unsupported' if diagnostics else 'supported',
                     diagnostics=diagnostics, tokens=[] if diagnostics else sorted(resolved.values(), key=lambda x: '.'.join(x['path'])),
                     sourceDocument=None if diagnostics else copy.deepcopy(document), evidenceClass='declared-tokens', qualityClaim=False)
@@ -128,6 +128,14 @@ def import_tokens(document):
             valid = isinstance(actual, dict) and set(actual) == {'value', 'unit'} and numeric(actual['value']) and actual['unit'] in ('px', 'rem')
         if token_type == 'fontFamily':
             valid = (scalar(actual) and bool(actual)) or (isinstance(actual, list) and bool(actual) and all(scalar(x) and bool(x) for x in actual))
+        if token_type == 'color':
+            if isinstance(actual, dict) and (actual.get('colorSpace') != 'srgb' or isinstance(actual.get('components'), list) and 'none' in actual['components']):
+                add(r['path'], 'unsupported-color-space-or-component', 'unsupported')
+                return None
+            valid = (isinstance(actual, dict) and not set(actual) - {'colorSpace', 'components', 'alpha', 'hex'} and actual.get('colorSpace') == 'srgb'
+                     and isinstance(actual.get('components'), list) and len(actual['components']) == 3 and all(numeric(x) and 0 <= x <= 1 for x in actual['components'])
+                     and ('alpha' not in actual or numeric(actual['alpha']) and 0 <= actual['alpha'] <= 1)
+                     and ('hex' not in actual or isinstance(actual['hex'], str) and re.fullmatch(r'#[0-9a-fA-F]{6}', actual['hex']) is not None))
         if not valid:
             add(r['path'], 'invalid-value')
             return None
@@ -145,3 +153,28 @@ def export_tokens(document):
     if report['status'] != 'supported':
         raise ValueError('Token export blocked: ' + report['status'])
     return json.dumps(report['sourceDocument'], ensure_ascii=False, indent=2, allow_nan=False) + '\n'
+
+
+def export_design_tokens(design):
+    if not isinstance(design, dict):
+        raise ValueError('Invalid portable design')
+    document, unmapped = {}, []
+    for key in sorted(design):
+        value = design[key]
+        if key in ('foreground', 'background', 'accent'):
+            if not isinstance(value, str) or not re.fullmatch(r'#[0-9a-fA-F]{6}', value):
+                raise ValueError('Invalid color: ' + key)
+            token = {'$type': 'color', '$value': dict(colorSpace='srgb', components=[int(value[i:i+2], 16)/255 for i in (1, 3, 5)], hex=value)}
+        elif key in ('fontSizePx', 'gapPx', 'radiusPx'):
+            token = {'$type': 'dimension', '$value': dict(value=value, unit='px')}
+        elif key == 'fontFamily':
+            token = {'$type': 'fontFamily', '$value': value}
+        elif key == 'lineHeightPercent':
+            token = {'$type': 'number', '$value': value, '$description': 'Line height as a percentage; 150 means 150 percent.'}
+        else:
+            unmapped.append(dict(field=key, value=copy.deepcopy(value), reason='No mapping in this bounded DTCG adapter'))
+            continue
+        document[key] = token
+    if import_tokens(document)['status'] != 'supported':
+        raise ValueError('Invalid portable token value')
+    return dict(document=document, unmapped=unmapped, evidenceClass='declared-tokens', qualityClaim=False)

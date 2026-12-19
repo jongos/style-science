@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased - Design checks and evidence
+
+- Added component contracts, token failure explanations and a Terrazzo-tested export for the supported token subset. Fixed integral-float repair output and cross-runtime rounding differences.
+- Added host Chrome checks for font fallback, clipping and control states. LibreOffice page counts stay separate from document structure and unsupported overflow checks.
+- Published a 30-case retrieval comparison and an offline feature report with pinned inputs, renderer versions and relative evidence paths. These measure constraint handling, without estimating human preference.
+
 ## Unreleased - Related-Work Links
 
 - Corrected #29: the Pages build rewrites repository-relative related-work links to GitHub source URLs, including the research plan, repair experiment and token documentation. Repository Markdown retains relative links.

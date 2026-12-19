@@ -15,6 +15,16 @@ function parity(inputs) {
 }
 const changed = fn => { const p = structuredClone(cases[1].problem); fn(p); return p; };
 
+test('integral JSON floats serialize as integers in Python repair output', () => {
+  const raw = '{"version":1,"artifactRevision":"fixture","observedRevision":"fixture","variables":{"gap":{"value":10.0,"domain":[8.0,10.0,12.0],"locked":false,"unit":"px"}},"requirements":[{"id":"minimum","terms":{"gap":1.0},"relation":"ge","rhs":11.0}]}';
+  const run = spawnSync(resolvePython(), ['-c', 'import json,sys; from constraint_repair import review_constraints; print(json.dumps(review_constraints(json.load(sys.stdin)),separators=(",",":")))'], { input: raw, encoding: 'utf8' });
+  assert.equal(run.status, 0, run.stderr);
+  assert.equal(JSON.parse(run.stdout).status, 'repair-proposed');
+  assert.match(run.stdout, /"cost":\[1,2\]/);
+  assert.ok(!run.stdout.includes('10.0') && !run.stdout.includes('2.0'));
+  assert.deepEqual(JSON.parse(run.stdout), reviewConstraints(JSON.parse(raw)));
+});
+
 test('bounded repairs and minimal conflicts beat baselines on frozen synthetic splits', () => {
   const rows = cases.map(compareCase);
   for (const row of rows) {

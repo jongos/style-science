@@ -1,0 +1,7 @@
+{
+  "name": "style-science-token-interoperability",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node run.mjs"},
+  "devDependencies": {"@terrazzo/cli": "2.10.0", "@terrazzo/plugin-css": "2.10.0"}
+}
