@@ -11,6 +11,13 @@ import sys
 
 VERSION = "0.1.0"
 
+# Match ECMAScript whitespace explicitly, rather than Python's broader split().
+_SPACE = re.compile(r"[\u0009-\u000d\u0020\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000\ufeff]+")
+
+
+def _normalized_text(value):
+    return _SPACE.sub(" ", value)
+
 
 def _object(value, keys):
     if not isinstance(value, dict) or set(value) - set(keys):
@@ -18,7 +25,12 @@ def _object(value, keys):
 
 
 def _text(value):
-    if not isinstance(value, str) or not value.strip() or len(value) > 4000:
+    if (
+        not isinstance(value, str)
+        or not _normalized_text(value).strip(" ")
+        or len(value) > 4000
+        or any(0xD800 <= ord(c) <= 0xDFFF for c in value)
+    ):
         raise ValueError("Expected bounded nonempty string")
 
 
@@ -150,9 +162,9 @@ def _measure(rule, measurement):
             measurement.get("text"), str
         ):
             raise ValueError("Invalid visible text")
-        value = measurement["visible"] and " ".join(rule["text"].split()) in " ".join(
-            measurement["text"].split()
-        )
+        value = measurement["visible"] and _normalized_text(
+            rule["text"]
+        ) in _normalized_text(measurement["text"])
         passed = value
     elif kind == "text-contrast":
         value = contrast(measurement.get("foreground"), measurement.get("background"))
@@ -183,7 +195,7 @@ def verify(plan, snapshots):
         compatible = (
             snapshot
             and snapshot.get("planHash") == digest
-            and snapshot.get("environment") == env
+            and _canonical(snapshot.get("environment")) == _canonical(env)
         )
         for rule in plan["requirements"]:
             try:

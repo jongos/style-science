@@ -3,7 +3,7 @@
   "sourceStatus": "explicit-working-tree",
   "inputHashes": {
     "evaluation/host-heldout/results.json": "2abe608bcaf3bc0155d32fd1146d6c9110f21d1fbb6e328bc2c0df06e846db53",
-    "evaluation/downstream/results.json": "2c2cefaeca84a944fa1741f58073e54b06bdd5889bb7c18a59d89028d4ad1e3f",
+    "evaluation/downstream/results.json": "9b24afec9948f0e43c678ab8d6321bacfe0dea8af3fd8110b077f01d80218747",
     "evaluation/native-rendered/results.json": "92bcf1ffe2e5911cc1cbce7d28c910251308aa9210352f6f3beb31e8f61d2bfc"
   },
   "protocols": [
@@ -32,7 +32,7 @@
       "revisionCalls": 0,
       "maximumSelections": 3
     },
-    "renderedComparisonMs": 22574.2447,
+    "renderedComparisonMs": 12753.4043,
     "scope": "Offline synthetic comparison only"
   },
   "nativeChecks": [
@@ -532,7 +532,7 @@
     }
   ],
   "evidence": {
-    "htmlDirectory": "dist/downstream-1797664220325/",
+    "htmlDirectory": "dist/downstream-1797669476740/",
     "htmlScreenshots": [
       "screenshots/normal-390.png",
       "screenshots/missing-font-390.png",

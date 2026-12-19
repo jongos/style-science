@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased - Portable text checks and design experiments
+
+- JavaScript and Python now agree on Unicode length, whitespace, malformed surrogates and boolean dimensions in environment evidence.
+- Added the color-context experiment and its reference data, plus an offline revision planner with optional, explicitly enabled Jev evaluation. Generated revision runs stay outside Git by default.
+
 ## Unreleased - Design checks and evidence
 
 - Added component contracts, token failure explanations and a Terrazzo-tested export for the supported token subset. Fixed integral-float repair output and cross-runtime rounding differences.

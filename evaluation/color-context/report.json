@@ -1,0 +1,2019 @@
+{
+  "experiment": "color-context-2",
+  "evidenceKind": "reference-reconstruction-and-synthetic-boundaries",
+  "releaseEligible": false,
+  "sourceRevision": "1b28e8e6cb4572e4aafc7814b65de0f576cc5907",
+  "sourceScope": "working-tree-files-not-immutable-commit-evidence",
+  "workingTree": "M CHANGELOG.md\n M evaluation/MATHEMATICAL-RESEARCH-PLAN.md\n M package.json\n?? color-context.mjs\n?? color-context.test.mjs\n?? color_context.py\n?? debug.log\n?? evaluation/color-context/",
+  "sources": {
+    "color-context.mjs": "2e182d890368ac8667be9d72f65e7e15d25360b505ea5d07efcdb9ba04ac4391",
+    "color_context.py": "6543ff264d4af0a61570f79ffc289c54518d870faecebca2841f070e1f68e739",
+    "color-context.test.mjs": "a996e256a623252effab2a90d12b4546cde06752bb4ccf05fb67293768459403",
+    "evaluation/color-context/PROTOCOL.md": "07e61da9dc0809e8678fb8dd886405894062c3504d71c9699e1798d413e8d6ca",
+    "evaluation/color-context/reference.json": "8ca84822a8321a676429fa9405b144a1615b3cae6f3ec2018eacbf56dd0cfdbd",
+    "evaluation/color-context/compare.mjs": "c54217e760cdf81313a4dcb1e1fabe1607aff56e59745ff2f22023cc2609fafa",
+    "evaluation/color-context/fixtures.mjs": "574cae65a667b37f3f07538c93efd176aeb0297f198f377c4cd15ba377f41dc7",
+    "evaluation/color-context/run.mjs": "be61233d6d944dec9b37a223f497033cd731ca44f5925206919ad132ce513e96"
+  },
+  "node": "v24.19.0",
+  "elapsedMs": 1.3412999999999897,
+  "timingScope": "one local JS calculation pass, excluding process startup and provenance IO",
+  "rows": [
+    {
+      "mark": "points",
+      "axis": "L",
+      "sizeDegrees": 0.25,
+      "reference": 8.37,
+      "predictions": {
+        "constant": 6.359999999999999,
+        "slope": 8.375209380234505,
+        "direct": 8.295
+      },
+      "relativeErrors": {
+        "constant": 0.24014336917562723,
+        "slope": 0.0006223871247916249,
+        "direct": 0.008960573476702425
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "L",
+      "sizeDegrees": 0.5,
+      "reference": 6.74,
+      "predictions": {
+        "constant": 6.359999999999999,
+        "slope": 6.518904823989569,
+        "direct": 6.695
+      },
+      "relativeErrors": {
+        "constant": 0.05637982195845709,
+        "slope": 0.03280343857721531,
+        "direct": 0.006676557863501473
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "L",
+      "sizeDegrees": 0.75,
+      "reference": 5.75,
+      "predictions": {
+        "constant": 6.359999999999999,
+        "slope": 6.070416835289357,
+        "direct": 6.161666666666666
+      },
+      "relativeErrors": {
+        "constant": 0.10608695652173904,
+        "slope": 0.05572466700684463,
+        "direct": 0.07159420289855065
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "L",
+      "sizeDegrees": 1,
+      "reference": 5.75,
+      "predictions": {
+        "constant": 6.359999999999999,
+        "slope": 5.868544600938967,
+        "direct": 5.895
+      },
+      "relativeErrors": {
+        "constant": 0.10608695652173904,
+        "slope": 0.020616452337211655,
+        "direct": 0.02521739130434775
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "L",
+      "sizeDegrees": 1.5,
+      "reference": 6.08,
+      "predictions": {
+        "constant": 6.359999999999999,
+        "slope": 5.679666792881484,
+        "direct": 5.628333333333333
+      },
+      "relativeErrors": {
+        "constant": 0.04605263157894726,
+        "slope": 0.06584427748659802,
+        "direct": 0.07428728070175446
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "L",
+      "sizeDegrees": 2,
+      "reference": 5.47,
+      "predictions": {
+        "constant": 6.359999999999999,
+        "slope": 5.589714924538848,
+        "direct": 5.495
+      },
+      "relativeErrors": {
+        "constant": 0.16270566727605112,
+        "slope": 0.021885726606736426,
+        "direct": 0.004570383912248694
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "a",
+      "sizeDegrees": 0.25,
+      "reference": 16.11,
+      "predictions": {
+        "constant": 9.354999999999999,
+        "slope": 17.18213058419244,
+        "direct": 15.849
+      },
+      "relativeErrors": {
+        "constant": 0.41930477963997526,
+        "slope": 0.06655062595856237,
+        "direct": 0.016201117318435706
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "a",
+      "sizeDegrees": 0.5,
+      "reference": 9.98,
+      "predictions": {
+        "constant": 9.354999999999999,
+        "slope": 9.380863039399625,
+        "direct": 10.469000000000001
+      },
+      "relativeErrors": {
+        "constant": 0.06262525050100218,
+        "slope": 0.060033763587212,
+        "direct": 0.048997995991984046
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "a",
+      "sizeDegrees": 0.75,
+      "reference": 8.52,
+      "predictions": {
+        "constant": 9.354999999999999,
+        "slope": 8.147745790331342,
+        "direct": 8.675666666666666
+      },
+      "relativeErrors": {
+        "constant": 0.09800469483568065,
+        "slope": 0.043691808646556037,
+        "direct": 0.018270735524256673
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "a",
+      "sizeDegrees": 1,
+      "reference": 7.81,
+      "predictions": {
+        "constant": 9.354999999999999,
+        "slope": 7.6452599388379205,
+        "direct": 7.779
+      },
+      "relativeErrors": {
+        "constant": 0.19782330345710616,
+        "slope": 0.021093477741623443,
+        "direct": 0.003969270166453226
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "a",
+      "sizeDegrees": 1.5,
+      "reference": 6.87,
+      "predictions": {
+        "constant": 9.354999999999999,
+        "slope": 7.201152184349496,
+        "direct": 6.882333333333333
+      },
+      "relativeErrors": {
+        "constant": 0.36171761280931564,
+        "slope": 0.04820264692132402,
+        "direct": 0.0017952450266860709
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "a",
+      "sizeDegrees": 2,
+      "reference": 6.84,
+      "predictions": {
+        "constant": 9.354999999999999,
+        "slope": 6.997900629811057,
+        "direct": 6.434
+      },
+      "relativeErrors": {
+        "constant": 0.367690058479532,
+        "slope": 0.023084887399277373,
+        "direct": 0.05935672514619879
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "b",
+      "sizeDegrees": 0.25,
+      "reference": 19.46,
+      "predictions": {
+        "constant": 11.856666666666667,
+        "slope": 22.02643171806167,
+        "direct": 19.586
+      },
+      "relativeErrors": {
+        "constant": 0.39071599862966766,
+        "slope": 0.13188241100008574,
+        "direct": 0.006474820143884772
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "b",
+      "sizeDegrees": 0.5,
+      "reference": 13.34,
+      "predictions": {
+        "constant": 11.856666666666667,
+        "slope": 11.933174224343674,
+        "direct": 13.186
+      },
+      "relativeErrors": {
+        "constant": 0.11119440279860064,
+        "slope": 0.10545920357243825,
+        "direct": 0.011544227886056965
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "b",
+      "sizeDegrees": 0.75,
+      "reference": 11.35,
+      "predictions": {
+        "constant": 11.856666666666667,
+        "slope": 10.351966873706004,
+        "direct": 11.052666666666667
+      },
+      "relativeErrors": {
+        "constant": 0.044640234948605084,
+        "slope": 0.08793243403471324,
+        "direct": 0.026196769456681285
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "b",
+      "sizeDegrees": 1,
+      "reference": 10.03,
+      "predictions": {
+        "constant": 11.856666666666667,
+        "slope": 9.70873786407767,
+        "direct": 9.986
+      },
+      "relativeErrors": {
+        "constant": 0.18212030574941857,
+        "slope": 0.03203012322256533,
+        "direct": 0.0043868394815552054
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "b",
+      "sizeDegrees": 1.5,
+      "reference": 8.97,
+      "predictions": {
+        "constant": 11.856666666666667,
+        "slope": 9.140767824497258,
+        "direct": 8.919333333333332
+      },
+      "relativeErrors": {
+        "constant": 0.3218134522482348,
+        "slope": 0.01903766159389718,
+        "direct": 0.005648457822371036
+      }
+    },
+    {
+      "mark": "points",
+      "axis": "b",
+      "sizeDegrees": 2,
+      "reference": 7.99,
+      "predictions": {
+        "constant": 11.856666666666667,
+        "slope": 8.880994671403197,
+        "direct": 8.386
+      },
+      "relativeErrors": {
+        "constant": 0.48393825615352526,
+        "slope": 0.11151372608300339,
+        "direct": 0.04956195244055057
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "L",
+      "sizeDegrees": 0.05,
+      "reference": 15.35,
+      "predictions": {
+        "constant": 9.651666666666666,
+        "slope": 17.730496453900706,
+        "direct": 15.73
+      },
+      "relativeErrors": {
+        "constant": 0.37122692725298595,
+        "slope": 0.15508120220851507,
+        "direct": 0.02475570032573295
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "L",
+      "sizeDegrees": 0.1,
+      "reference": 11.98,
+      "predictions": {
+        "constant": 9.651666666666666,
+        "slope": 9.765625,
+        "direct": 10.73
+      },
+      "relativeErrors": {
+        "constant": 0.1943516972732333,
+        "slope": 0.18483931552587649,
+        "direct": 0.10434056761268781
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "L",
+      "sizeDegrees": 0.15,
+      "reference": 8.69,
+      "predictions": {
+        "constant": 9.651666666666666,
+        "slope": 8.493771234428086,
+        "direct": 9.063333333333334
+      },
+      "relativeErrors": {
+        "constant": 0.11066359800537008,
+        "slope": 0.022580985681462953,
+        "direct": 0.04296125815113175
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "L",
+      "sizeDegrees": 0.25,
+      "reference": 7.74,
+      "predictions": {
+        "constant": 9.651666666666666,
+        "slope": 7.692307692307692,
+        "direct": 7.73
+      },
+      "relativeErrors": {
+        "constant": 0.24698535745047354,
+        "slope": 0.006161796859471394,
+        "direct": 0.0012919896640826599
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "L",
+      "sizeDegrees": 0.3,
+      "reference": 7.23,
+      "predictions": {
+        "constant": 9.651666666666666,
+        "slope": 7.515030060120241,
+        "direct": 7.396666666666667
+      },
+      "relativeErrors": {
+        "constant": 0.3349469801751957,
+        "slope": 0.03942324482990874,
+        "direct": 0.02305209774089446
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "L",
+      "sizeDegrees": 0.35,
+      "reference": 6.92,
+      "predictions": {
+        "constant": 9.651666666666666,
+        "slope": 7.39332488381918,
+        "direct": 7.158571428571429
+      },
+      "relativeErrors": {
+        "constant": 0.39474951830443145,
+        "slope": 0.06839954968485265,
+        "direct": 0.034475639966969555
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "a",
+      "sizeDegrees": 0.05,
+      "reference": 13.92,
+      "predictions": {
+        "constant": 10.183333333333334,
+        "slope": 15.479876160990711,
+        "direct": 14.33
+      },
+      "relativeErrors": {
+        "constant": 0.2684386973180076,
+        "slope": 0.11206006903668904,
+        "direct": 0.029454022988505756
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "a",
+      "sizeDegrees": 0.1,
+      "reference": 11.57,
+      "predictions": {
+        "constant": 10.183333333333334,
+        "slope": 10.570824524312895,
+        "direct": 10.93
+      },
+      "relativeErrors": {
+        "constant": 0.1198501872659176,
+        "slope": 0.08635915952351815,
+        "direct": 0.055315471045808175
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "a",
+      "sizeDegrees": 0.15,
+      "reference": 10.28,
+      "predictions": {
+        "constant": 10.183333333333334,
+        "slope": 9.560229445506693,
+        "direct": 9.796666666666667
+      },
+      "relativeErrors": {
+        "constant": 0.009403372243839084,
+        "slope": 0.07001659090401818,
+        "direct": 0.04701686121919577
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "a",
+      "sizeDegrees": 0.25,
+      "reference": 9.39,
+      "predictions": {
+        "constant": 10.183333333333334,
+        "slope": 8.880994671403197,
+        "direct": 8.89
+      },
+      "relativeErrors": {
+        "constant": 0.08448704295349659,
+        "slope": 0.054207170244600984,
+        "direct": 0.05324813631522896
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "a",
+      "sizeDegrees": 0.3,
+      "reference": 8.15,
+      "predictions": {
+        "constant": 10.183333333333334,
+        "slope": 8.726003490401396,
+        "direct": 8.663333333333334
+      },
+      "relativeErrors": {
+        "constant": 0.2494887525562372,
+        "slope": 0.0706752748958768,
+        "direct": 0.06298568507157468
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "a",
+      "sizeDegrees": 0.35,
+      "reference": 7.79,
+      "predictions": {
+        "constant": 10.183333333333334,
+        "slope": 8.618566855454322,
+        "direct": 8.501428571428573
+      },
+      "relativeErrors": {
+        "constant": 0.3072314933675653,
+        "slope": 0.10636288260004133,
+        "direct": 0.09132587566477184
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "b",
+      "sizeDegrees": 0.05,
+      "reference": 19.47,
+      "predictions": {
+        "constant": 14.67,
+        "slope": 20.40816326530612,
+        "direct": 19.89
+      },
+      "relativeErrors": {
+        "constant": 0.24653312788906004,
+        "slope": 0.04818506755552746,
+        "direct": 0.021571648690292846
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "b",
+      "sizeDegrees": 0.1,
+      "reference": 16.15,
+      "predictions": {
+        "constant": 14.67,
+        "slope": 14.925373134328357,
+        "direct": 15.59
+      },
+      "relativeErrors": {
+        "constant": 0.09164086687306494,
+        "slope": 0.07582828889607689,
+        "direct": 0.03467492260061912
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "b",
+      "sizeDegrees": 0.15,
+      "reference": 15.17,
+      "predictions": {
+        "constant": 14.67,
+        "slope": 13.6986301369863,
+        "direct": 14.156666666666666
+      },
+      "relativeErrors": {
+        "constant": 0.03295978905735003,
+        "slope": 0.09699208062054718,
+        "direct": 0.06679850582289609
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "b",
+      "sizeDegrees": 0.25,
+      "reference": 13.75,
+      "predictions": {
+        "constant": 14.67,
+        "slope": 12.853470437017993,
+        "direct": 13.01
+      },
+      "relativeErrors": {
+        "constant": 0.0669090909090909,
+        "slope": 0.06520215003505504,
+        "direct": 0.053818181818181834
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "b",
+      "sizeDegrees": 0.3,
+      "reference": 12.43,
+      "predictions": {
+        "constant": 14.67,
+        "slope": 12.658227848101266,
+        "direct": 12.723333333333333
+      },
+      "relativeErrors": {
+        "constant": 0.18020917135961387,
+        "slope": 0.01836104972657008,
+        "direct": 0.023598820058997026
+      }
+    },
+    {
+      "mark": "long-lines",
+      "axis": "b",
+      "sizeDegrees": 0.35,
+      "reference": 11.05,
+      "predictions": {
+        "constant": 14.67,
+        "slope": 12.522361359570661,
+        "direct": 12.518571428571427
+      },
+      "relativeErrors": {
+        "constant": 0.327601809954751,
+        "slope": 0.1332453719068471,
+        "direct": 0.13290239172592092
+      }
+    }
+  ],
+  "metrics": {
+    "constant": {
+      "mean": 0.20546447870813636,
+      "maximum": 0.48393825615352526
+    },
+    "slope": {
+      "mean": 0.06561086026766978,
+      "maximum": 0.18483931552587649
+    },
+    "direct": {
+      "mean": 0.03742495341793643,
+      "maximum": 0.13290239172592092
+    }
+  },
+  "winner": "direct",
+  "contextSummary": {
+    "total": 49,
+    "guardedCorrect": 49,
+    "alwaysPredictCorrect": 8
+  },
+  "contexts": [
+    {
+      "id": "points-0.25",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.25,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "computed",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "computed",
+        "model": "szafir-2018-figure-3-5-direct-50pct",
+        "mark": "points",
+        "sizeDegrees": 0.25,
+        "thresholdUnits": "CIELAB-axis-units",
+        "thresholds": {
+          "L": 8.295,
+          "a": 15.849,
+          "b": 19.586
+        },
+        "scope": "reference-profile-assumed-not-measured; no-specific-color-pair-evaluated",
+        "uncertainty": "not-estimated-from-rounded-reference-tables"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "points-0.5",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "computed",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "computed",
+        "model": "szafir-2018-figure-3-5-direct-50pct",
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "thresholdUnits": "CIELAB-axis-units",
+        "thresholds": {
+          "L": 6.695,
+          "a": 10.469000000000001,
+          "b": 13.186
+        },
+        "scope": "reference-profile-assumed-not-measured; no-specific-color-pair-evaluated",
+        "uncertainty": "not-estimated-from-rounded-reference-tables"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "points-1",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 1,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "computed",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "computed",
+        "model": "szafir-2018-figure-3-5-direct-50pct",
+        "mark": "points",
+        "sizeDegrees": 1,
+        "thresholdUnits": "CIELAB-axis-units",
+        "thresholds": {
+          "L": 5.895,
+          "a": 7.779,
+          "b": 9.986
+        },
+        "scope": "reference-profile-assumed-not-measured; no-specific-color-pair-evaluated",
+        "uncertainty": "not-estimated-from-rounded-reference-tables"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "points-2",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 2,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "computed",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "computed",
+        "model": "szafir-2018-figure-3-5-direct-50pct",
+        "mark": "points",
+        "sizeDegrees": 2,
+        "thresholdUnits": "CIELAB-axis-units",
+        "thresholds": {
+          "L": 5.495,
+          "a": 6.434,
+          "b": 8.386
+        },
+        "scope": "reference-profile-assumed-not-measured; no-specific-color-pair-evaluated",
+        "uncertainty": "not-estimated-from-rounded-reference-tables"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "long-lines-0.05",
+      "input": {
+        "mark": "long-lines",
+        "sizeDegrees": 0.05,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "computed",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "computed",
+        "model": "szafir-2018-figure-3-5-direct-50pct",
+        "mark": "long-lines",
+        "sizeDegrees": 0.05,
+        "thresholdUnits": "CIELAB-axis-units",
+        "thresholds": {
+          "L": 15.73,
+          "a": 14.33,
+          "b": 19.89
+        },
+        "scope": "reference-profile-assumed-not-measured; no-specific-color-pair-evaluated",
+        "uncertainty": "not-estimated-from-rounded-reference-tables"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "long-lines-0.1",
+      "input": {
+        "mark": "long-lines",
+        "sizeDegrees": 0.1,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "computed",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "computed",
+        "model": "szafir-2018-figure-3-5-direct-50pct",
+        "mark": "long-lines",
+        "sizeDegrees": 0.1,
+        "thresholdUnits": "CIELAB-axis-units",
+        "thresholds": {
+          "L": 10.73,
+          "a": 10.93,
+          "b": 15.59
+        },
+        "scope": "reference-profile-assumed-not-measured; no-specific-color-pair-evaluated",
+        "uncertainty": "not-estimated-from-rounded-reference-tables"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "long-lines-0.2",
+      "input": {
+        "mark": "long-lines",
+        "sizeDegrees": 0.2,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "computed",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "computed",
+        "model": "szafir-2018-figure-3-5-direct-50pct",
+        "mark": "long-lines",
+        "sizeDegrees": 0.2,
+        "thresholdUnits": "CIELAB-axis-units",
+        "thresholds": {
+          "L": 8.23,
+          "a": 9.23,
+          "b": 13.44
+        },
+        "scope": "reference-profile-assumed-not-measured; no-specific-color-pair-evaluated",
+        "uncertainty": "not-estimated-from-rounded-reference-tables"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "long-lines-0.35",
+      "input": {
+        "mark": "long-lines",
+        "sizeDegrees": 0.35,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "computed",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "computed",
+        "model": "szafir-2018-figure-3-5-direct-50pct",
+        "mark": "long-lines",
+        "sizeDegrees": 0.35,
+        "thresholdUnits": "CIELAB-axis-units",
+        "thresholds": {
+          "L": 7.158571428571429,
+          "a": 8.501428571428573,
+          "b": 12.518571428571427
+        },
+        "scope": "reference-profile-assumed-not-measured; no-specific-color-pair-evaluated",
+        "uncertainty": "not-estimated-from-rounded-reference-tables"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "mark-\"bars\"",
+      "input": {
+        "mark": "bars",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-mark"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "mark-\"surface\"",
+      "input": {
+        "mark": "surface",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-mark"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "mark-\"text\"",
+      "input": {
+        "mark": "text",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-mark"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "mark-\"short-lines\"",
+      "input": {
+        "mark": "short-lines",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-mark"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "mark-\"__proto__\"",
+      "input": {
+        "mark": "__proto__",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-mark"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "mark-null",
+      "input": {
+        "mark": null,
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-mark"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "mark-[]",
+      "input": {
+        "mark": [],
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-mark"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "mark-{}",
+      "input": {
+        "mark": {},
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-mark"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "size-null",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": null,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-angular-size"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "size-0",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-angular-size"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "size--1",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": -1,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-angular-size"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "size-0.249",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.249,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-angular-size"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "size-2.001",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 2.001,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-angular-size"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "size-\"0.5\"",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": "0.5",
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-angular-size"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "size-true",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": true,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-angular-size"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "line-size-0.049",
+      "input": {
+        "mark": "long-lines",
+        "sizeDegrees": 0.049,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-angular-size"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "line-size-0.351",
+      "input": {
+        "mark": "long-lines",
+        "sizeDegrees": 0.351,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-angular-size"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "missing-colorSpace",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "wrong-colorSpace",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "unsupported",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "missing-background",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "wrong-background",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "unsupported",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "missing-distractors",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "wrong-distractors",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "unsupported",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "missing-separationDegrees",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "wrong-separationDegrees",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": "unsupported",
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "missing-opaque",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "wrong-opaque",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": 1,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "missing-effects",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "wrong-effects",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "unsupported",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "missing-observerAssumption",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "wrong-observerAssumption",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "unsupported",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "missing-geometry",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "wrong-geometry",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "unsupported"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "null",
+      "input": null,
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "invalid-input"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "array",
+      "input": [],
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "invalid-input"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "empty",
+      "input": {},
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-mark"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "extra",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        },
+        "opacity": 0.5
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "invalid-input"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "pixels",
+      "input": {
+        "mark": "points",
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        },
+        "sizePx": 12
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "invalid-input"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "context",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": null
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "extraContext",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "CIELAB-D65",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference",
+          "blur": 2
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    },
+    {
+      "id": "oklab",
+      "input": {
+        "mark": "points",
+        "sizeDegrees": 0.5,
+        "context": {
+          "colorSpace": "Oklab",
+          "background": "white",
+          "distractors": "gray-L50",
+          "separationDegrees": 5,
+          "opaque": true,
+          "effects": "none",
+          "observerAssumption": "study-screened",
+          "geometry": "study-reference"
+        }
+      },
+      "expected": "unknown",
+      "result": {
+        "evidenceKind": "published-model-reconstruction",
+        "releaseEligible": false,
+        "perceptualVerdict": "unknown",
+        "accessibilityVerdict": "unknown",
+        "aestheticVerdict": "unknown",
+        "status": "unknown",
+        "reason": "unsupported-or-missing-context"
+      },
+      "alwaysPredictStatus": "computed"
+    }
+  ]
+}

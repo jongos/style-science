@@ -6,7 +6,7 @@
     "retrieval.mjs": "180f790181b33ff9facfb904e8b0e5c21b88f23412ad69f3cff69dba3e5e2a87",
     "retrieval.py": "3b8b5c35136629cf4af957d24908e93bab56a5ac7fe7ffa0c93c02ec52daea9a",
     "canvas.mjs": "d37f5064690eb7aac112f6e5939f3d64f66bf2fc9130dd3c90f0ab2484fa8241",
-    "engine.mjs": "22240923ec5e537587c7220fb4f2de857a4f81ced2b578dfa0058295d2f287f0",
+    "engine.mjs": "ce17026b1e82c55713fb1034de6eaa00f24c18373492ed7d51e238b29f1744f0",
     "inspection.mjs": "4acd3c57cddab6bf0b98716b8252a3bd24db8ef47f70c8127ff259a7d9b48d6a",
     "inspection.py": "b5dd6214358bab3969f1025049bbbf50397d7cf6a284d45b4e952e5fb14d5596",
     "inspection-html.mjs": "fbcd3c78cab0111e9f7f28938ad3bc95a904f320bdfbc63e51cca29e995a7e90",
@@ -77,7 +77,7 @@
           "synthetic-commerce-expressive"
         ],
         "constraintViolations": 0,
-        "latencyMs": 17.56189999999998
+        "latencyMs": 16.7324
       },
       "retrieval": {
         "schemaVersion": 1,
@@ -145,7 +145,7 @@
         ],
         "excluded": [],
         "constraintViolations": 0,
-        "latencyMs": 2.4051999999999794
+        "latencyMs": 2.004499999999993
       },
       "providerCost": 0,
       "inferenceTokens": 0
@@ -178,7 +178,7 @@
           "synthetic-commerce-expressive"
         ],
         "constraintViolations": 1,
-        "latencyMs": 0.06009999999997717
+        "latencyMs": 0.06279999999999575
       },
       "retrieval": {
         "schemaVersion": 1,
@@ -269,7 +269,7 @@
           }
         ],
         "constraintViolations": 0,
-        "latencyMs": 0.21010000000001128
+        "latencyMs": 0.2424000000000035
       },
       "providerCost": 0,
       "inferenceTokens": 0
@@ -304,7 +304,7 @@
           "synthetic-culture-expressive"
         ],
         "constraintViolations": 0,
-        "latencyMs": 0.033799999999985175
+        "latencyMs": 0.037800000000004275
       },
       "retrieval": {
         "schemaVersion": 1,
@@ -372,7 +372,7 @@
         ],
         "excluded": [],
         "constraintViolations": 0,
-        "latencyMs": 0.36590000000001055
+        "latencyMs": 0.32750000000000057
       },
       "providerCost": 0,
       "inferenceTokens": 0
@@ -405,7 +405,7 @@
           "synthetic-culture-expressive"
         ],
         "constraintViolations": 1,
-        "latencyMs": 0.054500000000018645
+        "latencyMs": 0.034199999999998454
       },
       "retrieval": {
         "schemaVersion": 1,
@@ -496,7 +496,7 @@
           }
         ],
         "constraintViolations": 0,
-        "latencyMs": 0.19710000000003447
+        "latencyMs": 0.05939999999999657
       },
       "providerCost": 0,
       "inferenceTokens": 0
@@ -531,7 +531,7 @@
           "synthetic-commerce-expressive"
         ],
         "constraintViolations": 0,
-        "latencyMs": 0.03859999999997399
+        "latencyMs": 0.02779999999999916
       },
       "retrieval": {
         "schemaVersion": 1,
@@ -599,7 +599,7 @@
         ],
         "excluded": [],
         "constraintViolations": 0,
-        "latencyMs": 0.27089999999998327
+        "latencyMs": 0.20869999999999322
       },
       "providerCost": 0,
       "inferenceTokens": 0
@@ -632,7 +632,7 @@
           "synthetic-commerce-expressive"
         ],
         "constraintViolations": 1,
-        "latencyMs": 0.03669999999999618
+        "latencyMs": 0.035700000000005616
       },
       "retrieval": {
         "schemaVersion": 1,
@@ -723,7 +723,7 @@
           }
         ],
         "constraintViolations": 0,
-        "latencyMs": 0.08150000000000546
+        "latencyMs": 0.06839999999999691
       },
       "providerCost": 0,
       "inferenceTokens": 0
@@ -758,7 +758,7 @@
           "synthetic-commerce-expressive"
         ],
         "constraintViolations": 0,
-        "latencyMs": 0.029899999999997817
+        "latencyMs": 0.02790000000000248
       },
       "retrieval": {
         "schemaVersion": 1,
@@ -826,7 +826,7 @@
         ],
         "excluded": [],
         "constraintViolations": 0,
-        "latencyMs": 0.32620000000002847
+        "latencyMs": 0.2862999999999971
       },
       "providerCost": 0,
       "inferenceTokens": 0
@@ -859,7 +859,7 @@
           "synthetic-commerce-expressive"
         ],
         "constraintViolations": 1,
-        "latencyMs": 0.08220000000000027
+        "latencyMs": 0.12040000000000362
       },
       "retrieval": {
         "schemaVersion": 1,
@@ -950,7 +950,7 @@
           }
         ],
         "constraintViolations": 0,
-        "latencyMs": 0.07080000000001974
+        "latencyMs": 0.1600999999999999
       },
       "providerCost": 0,
       "inferenceTokens": 0
@@ -985,7 +985,7 @@
           "synthetic-commerce-expressive"
         ],
         "constraintViolations": 0,
-        "latencyMs": 0.04370000000000118
+        "latencyMs": 0.039400000000000546
       },
       "retrieval": {
         "schemaVersion": 1,
@@ -1053,7 +1053,7 @@
         ],
         "excluded": [],
         "constraintViolations": 0,
-        "latencyMs": 0.4256000000000313
+        "latencyMs": 0.43669999999998765
       },
       "providerCost": 0,
       "inferenceTokens": 0
@@ -1086,7 +1086,7 @@
           "synthetic-commerce-expressive"
         ],
         "constraintViolations": 1,
-        "latencyMs": 0.03829999999999245
+        "latencyMs": 0.03879999999999484
       },
       "retrieval": {
         "schemaVersion": 1,
@@ -1177,7 +1177,7 @@
           }
         ],
         "constraintViolations": 0,
-        "latencyMs": 0.06749999999999545
+        "latencyMs": 0.0385999999999882
       },
       "providerCost": 0,
       "inferenceTokens": 0
@@ -4533,7 +4533,7 @@
     "missedDefects": 0,
     "falseAlarms": 0,
     "unsupportedMeasurements": 12,
-    "endToEndMs": 22574.2447,
+    "endToEndMs": 12753.4043,
     "providerCost": 0
   },
   "decisions": [
@@ -4557,5 +4557,5 @@
     "native rendered pages",
     "real generation cost and latency"
   ],
-  "evidenceDirectory": "dist/downstream-1797664220325/"
+  "evidenceDirectory": "dist/downstream-1797669476740/"
 }

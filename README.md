@@ -13,6 +13,8 @@ Your agent turns a brief into requirements and explains the tradeoffs. Style Sci
 
 [Explore four use cases, example prompts and expected results](https://jongos.github.io/style-science/#use-cases)
 
+From a source checkout, [plan 100 to 10,000 design revisions offline](REVISION-STUDIES.md) or [check how mark size affects color discrimination](evaluation/color-context/README.md). The color study reports reference thresholds for visualization marks. Use a separate contrast check for text.
+
 [Download v0.3.0 preview (ZIP)](https://github.com/jongos/style-science/releases/download/v0.3.0/style-science-gdc-0.3.0-de8950bc4ea4940cb4588fda6138ea4be4560e54-b7831a7de9037c8fad7f17841a18d34be343f5b7af75fd622267976a89c67599.zip) · [Quick start](#try-the-core) · [Release notes and checksums](https://github.com/jongos/style-science/releases/tag/v0.3.0)
 
 ## Try the Core

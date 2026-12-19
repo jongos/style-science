@@ -20,7 +20,12 @@ const object = (v, keys) => {
     throw Error("Invalid or unknown fields");
 };
 const text = (v) => {
-  if (typeof v !== "string" || !v.trim() || v.length > 4000)
+  if (
+    typeof v !== "string" ||
+    !v.trim() ||
+    [...v].length > 4000 ||
+    [...v].some((c) => /^[\uD800-\uDFFF]$/.test(c))
+  )
     throw Error("Expected bounded nonempty string");
 };
 const unique = (values) => {
@@ -230,7 +235,8 @@ export function filterCandidates(plan, candidates) {
   };
 }
 if (
-  typeof process !== "undefined" && process.argv[1] &&
+  typeof process !== "undefined" &&
+  process.argv[1] &&
   import.meta.url === pathToFileURL(process.argv[1]).href
 ) {
   try {

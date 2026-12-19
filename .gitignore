@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 node_modules/
 dist/
+revision-runs/
 evaluation/recipe-study/candidates.json
 evaluation/recipe-study/requests/
 evaluation/recipe-study/responses/
