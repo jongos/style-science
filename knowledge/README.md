@@ -24,4 +24,9 @@ Pass the directory that contains `references/`. The report distinguishes exact m
 
 Updates are explicit one-way imports: review the comparison, preserve licenses, record the source commit and hashes of any uncommitted files, replace only approved entries, then regenerate inventory/graph and run conformance tests. Never auto-sync a frozen research input. Retain the prior snapshot through its immutable Git commit.
 
-The full six-class taxonomy proposal is retired. Existing `kind`, evidence status and limitations remain the current distinctions. Additional metadata or a typing ablation requires a concrete feature decision and a specified behavior it could improve or eliminate; imported mixed guidance is not promoted into scientific evidence by adding labels.
+The source library retains its existing `kind`, evidence status and limitations.
+The [six reasoning bases](reasoning-bases.json) apply to individual reasons in
+[decision records](../REASONING.md). They select a review action. For example,
+a speculative design idea calls for a comparison, while a mathematical claim
+requires a linked calculation. These labels never reclassify the frozen library
+or give a preference the authority of a technical requirement.

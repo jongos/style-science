@@ -8,6 +8,7 @@
     ".": "./engine.mjs",
     "./html": "./html.mjs",
     "./decision": "./decision.mjs",
+    "./reasoning": "./reasoning.mjs",
     "./canvas": "./canvas.mjs",
     "./consumer": "./consumer.mjs"
   },

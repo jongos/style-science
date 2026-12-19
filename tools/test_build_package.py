@@ -25,7 +25,8 @@ class PackagingTests(unittest.TestCase):
         self.paths = json.loads((ROOT / "distribution.json").read_text(encoding="utf-8"))["files"]
         for path in self.paths:
             self.write(path, f"Synthetic committed fixture: {path}\n")
-        for path in ('consumer-contract.json', 'consumer.mjs', 'consumer.py', 'engine.mjs', 'gdc.py', 'decision.mjs', 'decision.py', 'canvas.mjs', 'canvas.py', 'model-identity-policy.json', 'html.mjs'):
+        for path in ('consumer-contract.json', 'consumer.mjs', 'consumer.py', 'engine.mjs', 'gdc.py', 'decision.mjs', 'decision.py', 'canvas.mjs', 'canvas.py', 'model-identity-policy.json', 'html.mjs',
+                     'reasoning.mjs', 'reasoning.py', 'knowledge/reasoning-bases.json', 'examples/design-decision.json'):
             self.write(path, (ROOT / path).read_text(encoding='utf-8'))
         self.write_json("distribution.json", dict(schemaVersion=1, files=self.paths))
         package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
@@ -173,6 +174,21 @@ class PackagingTests(unittest.TestCase):
         with zipfile.ZipFile(self.output() / manifest['archive']) as bundle:
             bundle.extractall(self.output('extracted'))
         artifact = self.output('extracted') / 'style-science'
+        # Exercise the public entry points using only the extracted bundle.
+        for command in (
+            ['node', '--input-type=module', '-e', """
+import {reviewDesignDecision} from './reasoning.mjs';
+import {readFileSync} from 'node:fs';
+const x = JSON.parse(readFileSync('examples/design-decision.json'));
+console.log(reviewDesignDecision(x.plan,x.snapshots,x.current,x.decision).feasibility);
+"""],
+            [sys.executable, '-c', """
+from reasoning import review_design_decision
+import json
+with open('examples/design-decision.json', encoding='utf-8') as f:
+    print(review_design_decision(**json.load(f))['feasibility'])
+"""]):
+            self.assertEqual(subprocess.check_output(command, cwd=artifact, text=True).strip(), 'pass')
         expected = self.output('trusted.json')
         expected.write_text(json.dumps(manifest), encoding='utf-8')
         js = "import {readFile} from 'node:fs/promises'; import {inspectDistribution,negotiate} from './consumer.mjs'; const pkg=JSON.parse(await readFile('package.json','utf8')); for(const target of Object.values(pkg.exports)) await import(target); const p=JSON.parse(await readFile(process.argv[1],'utf8')); const i=await inspectDistribution('.',p); console.log(JSON.stringify([i,negotiate(i,{contractVersion:'1.0.0',planSchema:1,modules:['core','docx'],checks:['viewport-overflow','word-pagination','novel']}),negotiate(i,{contractVersion:'2.0.0',planSchema:1})]));"

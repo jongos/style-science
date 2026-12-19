@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased - Inspectable design decisions
+
+- Added a portable reasoning module with a checkout example. Hosts can record alternatives, sources, uncertainty and reasons to reconsider a choice. Six kinds of claim lead to different review questions.
+- Recompute the full plan independently of the rationale. Missing or stale dependency bindings withhold measurements. Tests exercise hidden totals, changed inputs, malformed claims and JavaScript/Python agreement.
+
 ## Unreleased - Portable text checks and design experiments
 
 - JavaScript and Python now agree on Unicode length, whitespace, malformed surrogates and boolean dimensions in environment evidence.

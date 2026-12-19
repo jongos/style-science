@@ -14,6 +14,7 @@ MANIFEST = "distribution.json"
 REQUIRED = {
     MANIFEST, "package.json", "LICENSE", "engine.mjs", "gdc.py", "html.mjs",
     "decision.mjs", "decision.py", "canvas.mjs", "canvas.py",
+    "reasoning.mjs", "reasoning.py", "knowledge/reasoning-bases.json",
     "schemas/plan.schema.json", "knowledge/LICENSE.txt", "knowledge/PROVENANCE.md",
     "knowledge/provenance.json", "knowledge/inventory.json", "knowledge/registry.json",
     "knowledge/graph.json",

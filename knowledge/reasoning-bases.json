@@ -1,0 +1,26 @@
+{
+  "mathematical-constraint": {
+    "review": "recompute-requirement",
+    "question": "Does the declared calculation hold in every required environment?"
+  },
+  "empirical-research": {
+    "review": "check-study-scope",
+    "question": "Do the study population, task and conditions match this use?"
+  },
+  "design-theory": {
+    "review": "check-prediction",
+    "question": "What difference does the principle predict between the alternatives?"
+  },
+  "heuristic": {
+    "review": "look-for-exceptions",
+    "question": "Where would this rule of thumb give the wrong recommendation?"
+  },
+  "contextual-judgment": {
+    "review": "confirm-brief",
+    "question": "Does the person responsible for the brief agree with this tradeoff?"
+  },
+  "creative-speculation": {
+    "review": "test-alternative",
+    "question": "What comparison would change your mind about this idea?"
+  }
+}

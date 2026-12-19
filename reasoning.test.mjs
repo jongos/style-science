@@ -3,11 +3,74 @@ import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import {verifyDependencyBindings,reviewWithDependencies} from './reasoning.mjs';
+import {verifyDependencyBindings,reviewWithDependencies,reviewDesignDecision} from './reasoning.mjs';
 import {decisionFingerprint} from './decision.mjs';
 import {fingerprint} from './engine.mjs';
 import {resolvePython} from './tools/python.mjs';
 import {request,cases,flat,expected} from './evaluation/reasoning-screen/prepare.mjs';
+
+const example = JSON.parse(await readFile(new URL('./examples/design-decision.json',import.meta.url)));
+function compareReviews(cases) {
+  const run = spawnSync(resolvePython(), ['-X','utf8','-c',`
+import json, sys
+from reasoning import review_design_decision
+results = []
+for item in json.load(sys.stdin):
+    try:
+        results.append(review_design_decision(**item))
+    except ValueError:
+        results.append("invalid")
+print(json.dumps(results))
+`], {input:JSON.stringify(cases),encoding:'utf8'});
+  assert.equal(run.status,0,run.stderr);
+  const reports = cases.map(({plan,snapshots,current,decision}) => {
+    try { return reviewDesignDecision(plan,snapshots,current,decision); }
+    catch (error) { assert.match(error.message,/^Invalid /); return 'invalid'; }
+  });
+  assert.deepEqual(JSON.parse(run.stdout),reports);
+  return reports;
+}
+
+test('checkout rationale retains hard failures, missing environments and stale bindings',()=>{
+  const failed = structuredClone(example);
+  failed.snapshots[0].measurements.total.visible = false;
+  failed.decision.reasons = [failed.decision.reasons[0]];
+  const changed = structuredClone(example);
+  changed.plan.revision = 'wrap-v3';
+  const [ok,hidden,missing,...stale] = compareReviews([
+    example,failed,{...example,snapshots:example.snapshots.slice(1)},changed,
+    {...example,current:{...example.current,cart:'new'}},
+    {...example,current:{cart:example.current.cart}},
+    {...example,current:{}}, {...example,current:null},
+    {...example,current:{cart:' '},decision:{...example.decision,observedDependencies:{cart:' '}}}
+  ]);
+  assert.equal(ok.feasibility,'pass');
+  assert.deepEqual(ok.reviews[0].evidence.map(row=>row.value),[0,0]);
+  assert.equal(hidden.feasibility,'fail');
+  assert.ok(hidden.reviews[0].evidence.every(row=>row.status==='pass'));
+  assert.equal(missing.feasibility,'unknown');
+  for(const item of stale) {
+    assert.equal(item.bindingsMatch,false);
+    assert.equal(item.feasibility,'unknown');
+    assert.deepEqual(item.checks,[]);
+    assert.ok(item.reviews.every(r=>!r.evidence.length));
+  }
+});
+
+test('six bases direct review without changing feasibility or granting approval',()=>{
+  const choices = ['mathematical-constraint','empirical-research','design-theory',
+    'heuristic','contextual-judgment','creative-speculation'];
+  const reports = compareReviews(choices.map(basis=>({...example,decision:{...example.decision,
+    reasons:[{...example.decision.reasons[0],basis}]}})));
+  assert.equal(new Set(reports.map(x=>x.reviews[0].review)).size,6);
+  assert.ok(reports.every(x=>x.feasibility==='pass' && !x.releaseEligible && !x.automaticAction && !x.qualityClaim));
+  const d = example.decision;
+  const invalid = [{alternatives:[]},{alternatives:[d.decision]},{schemaVersion:true},
+    {uncertainty:' '},{reconsiderWhen:null},{status:'pass'},{reasons:[]},
+    ...[{source:''},{scope:''},{basis:'toString'},{basis:'unknown'},{requirement:'missing'},
+      {requirement:'total'},{status:'pass'}].map(changes=>({reasons:[{...d.reasons[0],...changes}]}))];
+  assert.ok(compareReviews(invalid.map(change=>({...example,decision:{...d,...change}}))).every(x=>x==='invalid'));
+});
 
 test('dependency-aware candidate review preserves feasibility and decision gates in both runtimes',async()=>{
   const plan=JSON.parse(await readFile(new URL('./examples/plan.json',import.meta.url)));
