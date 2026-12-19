@@ -1,5 +1,7 @@
 # Mathematical Design Reasoning
 
+> **Archived.** The [Style Science roadmap](../ROADMAP.md) supersedes this plan. The original text below preserves historical decisions and evidence.
+
 Research plan, October 10, 2026. Proposed extensions, not claims of established
 human benefit. No human study, hosted inference or private-data collection is
 authorized by this document.

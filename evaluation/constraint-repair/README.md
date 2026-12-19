@@ -7,7 +7,7 @@ Retain exact bounded repairs and inclusion-minimal conflict explanations as an
 the one-variable/first-failure heuristic as advice to consumers; it remains only
 in the comparison harness to reproduce its failures.
 
-The [research plan](../MATHEMATICAL-RESEARCH-PLAN.md) explains the broader program;
+The [archived research plan](../MATHEMATICAL-RESEARCH-PLAN.md) explains the broader program;
 the [protocol](PROTOCOL.md) was written before the implementation and comparison.
 The [saved report](report.json) includes every case, not just successes, source
 hashes, base Git revision and working-tree status. Source hashes, not the base

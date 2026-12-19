@@ -1,5 +1,7 @@
 # Design reasoning implementation plan
 
+> **Archived.** The [Style Science roadmap](ROADMAP.md) supersedes this plan. The original text below preserves historical decisions and evidence.
+
 1. Rationale-preserving contracts: carry human need, choice, requirements,
    evidence, alternatives and uncertainty without converting prose into rules.
 2. Evidence-driven revision: identify affected decisions when context, rules,

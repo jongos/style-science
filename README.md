@@ -51,4 +51,4 @@ Next, open [the example plan](examples/plan.json) and [the consumer guide](CONSU
 
 ## Further Reading
 
-[Detailed project reference](REFERENCE.md) · [License and credits](REFERENCE.md#license-and-credits)
+[Roadmap](https://github.com/jongos/style-science/blob/main/ROADMAP.md) · [Detailed project reference](REFERENCE.md) · [License and credits](REFERENCE.md#license-and-credits)

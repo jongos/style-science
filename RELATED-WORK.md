@@ -1,6 +1,6 @@
 # Related work informing Style Science
 
-The October 10 follow-on [mathematical research plan](evaluation/MATHEMATICAL-RESEARCH-PLAN.md)
+See the [active roadmap](ROADMAP.md) for current priorities. The archived [mathematical research plan](evaluation/MATHEMATICAL-RESEARCH-PLAN.md)
 connects constraint solving, color perception and interaction models. Its first
 [bounded conflict/repair experiment](evaluation/constraint-repair/README.md) retains
 an experimental finite-domain helper after synthetic comparisons. It does not

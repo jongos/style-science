@@ -1,5 +1,7 @@
 # Maintaining Style Science
 
+Use [ROADMAP.md](ROADMAP.md) as the sole active product, research and release plan. Earlier plans are historical records.
+
 This repository owns the independent Generative Design Canvas (GDC). Dazzler consumes a versioned copy; do not make Dazzler the runtime authority or add imports from its installed skill.
 
 Implement interoperable JavaScript and Python consumers. Keep the verification core dependency-free. Renderer adapters are separate. HTML means a rendered target, including framework output, not the core implementation language.
