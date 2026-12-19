@@ -58,6 +58,7 @@ Style Science gives the person directing that work a way to question it. Ask the
 | [Spiral](https://github.com/jongos/Spiral) | Find gaps in workflow handoffs, ownership and recovery. |
 | [Shatterstar](https://github.com/jongos/Shatterstar) | Simplify products while preserving important tasks. |
 | [Mojo](https://github.com/jongos/Mojo) | Make AI outputs clear and direct. |
+| [Colossus](https://github.com/jongos/Colossus) | Review workspace files and their origins before cleanup. |
 
 [Explore Hex Men](https://github.com/jongos/Hex-Men) for tools that complement your task.
 
