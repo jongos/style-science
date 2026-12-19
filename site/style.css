@@ -645,3 +645,21 @@ footer span {
 
 /* Related-project editorial section follows the existing type and palette. */
 .family-editorial{max-width:72rem;margin:3rem auto;padding:2rem clamp(1rem,4vw,3rem);border-top:1px solid currentColor}.family-editorial p{max-width:65ch;line-height:1.65}.family-editorial h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.15}.family-editorial a{text-decoration:underline;text-underline-offset:.2em}
+
+.opening .read-link + .read-link { margin-top: 0; }
+.install { scroll-margin-top: 2rem; margin-top: 2.5rem; }
+.install h3 { font-size: clamp(1.5rem, 3vw, 2.5rem); letter-spacing: -.04em; }
+.install p { margin: 1.25rem 0; max-width: 53ch; line-height: 1.55; }
+.install details { border-bottom: 1px solid var(--line); }
+.install summary { cursor: pointer; padding: 1rem 0; font-weight: 600; }
+.install pre {
+  background: var(--ink);
+  color: #fff;
+  padding: 1rem;
+  margin: 0 0 1rem;
+  font-size: .875rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
