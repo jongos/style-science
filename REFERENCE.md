@@ -111,6 +111,19 @@ node --input-type=module -e "import { contrast } from './engine.mjs'; console.lo
 
 This prints `21`, the contrast ratio of black and white. Next, open the [example plan](examples/plan.json) to see how requirements and desktop/mobile environments are declared.
 
+### Design self-check
+
+From a source checkout, try the [sample input](examples/self-check-input.json) with either runtime. Edit the color pairs, add a token document under `tokens`, or supply CSS as text.
+
+```shell
+node --input-type=module -e "import {readFileSync} from 'node:fs'; import {runDesignSelfCheck} from './self-check.mjs'; console.log(JSON.stringify(runDesignSelfCheck(JSON.parse(readFileSync('examples/self-check-input.json','utf8'))),null,2))"
+python self-check.py examples/self-check-input.json
+```
+
+Change the muted text to `#777777` on white. Its ratio drops from 5.33 to 4.48 and fails the default 4.5 requirement. The comparison uses the full ratio. Opaque six-digit hex pairs are required. Missing pairs leave contrast unknown.
+
+The overall status covers declared contrast and token import. Inspect `candidates` separately. The source scanner assumes 16px per rem for type and checks literal pixel spacing against a 4px grid by default. It cannot resolve the cascade or tell whether a focus indicator is visible or motion actually stops. Those behaviors remain unknown. No result measures aesthetic quality.
+
 <details>
 <summary><strong>Optional Browser and Site Tests</strong></summary>
 

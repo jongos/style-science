@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased - Design self-check and upstream verification
+
+- Check declared contrast and token imports in JavaScript or Python from a source checkout. Regression tests cover unrounded thresholds, invalid policies and CSS hints that cannot establish rendered behavior.
+- Verify local knowledge, licenses and provenance against reviewed hashes in CI. The weekly check compares four public files at fixed revisions and reports unavailable sources separately from changed bytes.
+
 ## Unreleased - Inspectable design decisions
 
 - Added a portable reasoning module with a checkout example. Hosts can record alternatives, sources, uncertainty and reasons to reconsider a choice. Six kinds of claim lead to different review questions.

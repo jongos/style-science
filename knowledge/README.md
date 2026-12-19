@@ -12,6 +12,8 @@ Migration is incremental: color conversions and palette exploration, typography,
 
 ## Provenance and updates
 
+[The upstream manifest](upstream-manifest.json) distinguishes frozen files and adapted guidance from references that informed the work. Run `npm run check:upstream` to verify local hashes, including licenses and provenance. The [weekly check](../.github/workflows/upstream-watch.yml) runs `npm run check:upstream -- --remote` to compare four public GitHub files at fixed commits. A failed download needs investigation separately from a changed hash. This checks integrity at the reviewed revision and does not look for new releases.
+
 `provenance.json` pins the import commit and inventory hash. The original upstream revision was not recorded and the source included development changes, so it remains explicitly unknown. The imported bytes are reproducible from Style Science commit `443f60c05385284548369057fa10fd4e9f1450a9`; this is not a Dazzler release identifier.
 
 Compare a proposed source snapshot without modifying either tree:
