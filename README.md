@@ -7,20 +7,13 @@
 
 # Style Science
 
-**Give Design Decisions a Reason.**
+**Give your AI agent the ability to explain, evaluate and defend its design decisions.**
 
-Style Science connects design requirements to measurable checks. Teams and agents can use its JavaScript and Python tools to compare alternatives, inspect results and revise decisions.
+Your agent turns a brief into requirements and explains the tradeoffs. Style Science’s JavaScript and Python tools check those requirements against observations from your design. Each supported check returns **pass**, **fail** or **unknown**. When evidence is missing, the result stays unknown.
 
-Its Generative Design Canvas (GDC) checks declared requirements against captured observations and reports **pass, fail or unknown** for design review.
+[Explore four use cases, example prompts and expected results](https://jongos.github.io/style-science/#use-cases)
 
 [Download v0.3.0 preview (ZIP)](https://github.com/jongos/style-science/releases/download/v0.3.0/style-science-gdc-0.3.0-de8950bc4ea4940cb4588fda6138ea4be4560e54-b7831a7de9037c8fad7f17841a18d34be343f5b7af75fd622267976a89c67599.zip) · [Quick start](#try-the-core) · [Release notes and checksums](https://github.com/jongos/style-science/releases/tag/v0.3.0)
-
-## Put It to Work
-
-- **Make a brief actionable.** Turn “make it clearer” into requirements such as visible pricing, readable contrast and no mobile overflow.
-- **Compare alternatives honestly.** Keep benefits, costs and missing evidence visible rather than hiding them in one score.
-- **Check an agent’s output.** Test declared constraints before carrying a candidate forward for design review.
-- **Share the reasoning.** Keep requirements and evidence understandable across a team and its tools.
 
 ## Try the Core
 

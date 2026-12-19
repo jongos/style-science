@@ -14,6 +14,32 @@ const esc = (s) =>
 await mkdir(out, { recursive: true });
 const portableZip = "https://github.com/jongos/style-science/releases/download/v0.3.0/style-science-gdc-0.3.0-de8950bc4ea4940cb4588fda6138ea4be4560e54-b7831a7de9037c8fad7f17841a18d34be343f5b7af75fd622267976a89c67599.zip";
 const releasePage = "https://github.com/jongos/style-science/releases/tag/v0.3.0";
+const useCases = [
+  {
+    title: "Review an Agent’s Design Decisions",
+    audience: "Developer building a landing page",
+    prompt: "Use Style Science to review this landing page for first-time visitors. Explain how the layout guides them toward signing up. Check the headline and button contrast, and flag assumptions about the audience.",
+    result: "A walkthrough of the visual hierarchy, contrast results for the supplied colors and reasons for each suggested change. Whether visitors actually notice the button is a question for user testing."
+  },
+  {
+    title: "Compare Competing Designs",
+    audience: "Product designer choosing a dashboard",
+    prompt: "Compare these three dashboards with Style Science. Use the same criteria for each. Prioritize finding overdue items, reading totals and fitting the table on a narrow screen.",
+    result: "A side-by-side comparison showing where each option meets the brief. A denser table might show more rows but clip totals on mobile. Expect the agent to identify the evidence for that tradeoff and flag any missing viewport checks."
+  },
+  {
+    title: "Check Design System Consistency",
+    audience: "Engineering team preparing a release",
+    prompt: "Use Style Science to compare these settings screens with our approved colors, typography, spacing and component rules. Show the expected and observed values and flag anything you cannot verify.",
+    result: "A list of differences tied to specific screens and rules. For example, the agent can report a measured 12 px gap against a 16 px requirement. Unsupported rules stay on a manual review list. Repeat the same checks after changes."
+  },
+  {
+    title: "Turn a Brief Into Requirements",
+    audience: "Founder commissioning a financial services site",
+    prompt: "We want a sophisticated, trustworthy and contemporary site that feels approachable. Use Style Science to turn that direction into design requirements. Explain your assumptions and suggest how to check each one.",
+    result: "A draft brief with proposed type, color and layout choices. For example, the team can check whether fees appear before signup and remain readable on mobile. Ask customers separately whether the site feels trustworthy."
+  }
+];
 const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Style Science — An AI Design Manifesto</title><meta name="description" content="Design deserves better questions. A manifesto for explicit knowledge, distinctive work and accountable AI design.">
@@ -23,7 +49,7 @@ const html = `<!doctype html>
 <header class="mast"><a class="wordmark" href="#top" aria-label="Style Science home"><span class="mark" aria-hidden="true">✳</span> Style Science</a><nav aria-label="Primary"><a href="#manifesto">Manifesto</a><a href="#canvas">The Canvas</a><a href="https://github.com/jongos/style-science">Source ↗</a></nav></header>
 <main id="top"><section class="hero" aria-labelledby="hero-title"><div class="hero-meta"><span>Design / intelligence / responsibility</span><span>Statement 001 — October 2026</span></div>
 <h1 id="hero-title">Design Deserves<br><span>Better Questions.</span></h1>
-<div class="hero-bottom"><div class="study-mark" aria-hidden="true"><svg viewBox="0 0 240 180"><path d="M0 90h240M120 0v180"/><circle cx="120" cy="90" r="69"/><rect x="70" y="40" width="100" height="100"/><circle class="point" cx="170" cy="40" r="8"/><path d="M12 168L228 12"/></svg><span>Form is a relationship.</span></div><div class="opening"><p class="lead">${esc(m.introduction)}</p><p>${esc(m.position)}</p><a class="read-link" href="#manifesto">Read Our Commitments <span aria-hidden="true">↓</span></a><a class="read-link" href="#install">Try Style Science v0.3.0 <span aria-hidden="true">↓</span></a></div></div></section>
+<div class="hero-bottom"><div class="study-mark" aria-hidden="true"><svg viewBox="0 0 240 180"><path d="M0 90h240M120 0v180"/><circle cx="120" cy="90" r="69"/><rect x="70" y="40" width="100" height="100"/><circle class="point" cx="170" cy="40" r="8"/><path d="M12 168L228 12"/></svg><span>Form is a relationship.</span></div><div class="opening"><p class="lead">${esc(m.introduction)}</p><p>${esc(m.position)}</p><a class="read-link" href="#manifesto">Read Our Commitments <span aria-hidden="true">↓</span></a><a class="read-link" href="#use-cases">Explore Four Use Cases <span aria-hidden="true">↓</span></a><a class="read-link" href="#install">Try Style Science v0.3.0 <span aria-hidden="true">↓</span></a></div></div></section>
 <section class="manifesto section" id="manifesto" aria-labelledby="manifesto-title"><div class="section-label"><span>01 / The manifesto</span><h2 id="manifesto-title">Eight Commitments<br>to Better Work.</h2><p>For the people who build design systems.<br>And the systems that make designs.</p></div><div class="principles">${m.principles.map((p, i) => `<article class="principle"><span class="number" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span><div><h3>${esc(p.title)}</h3><p>${esc(p.body)}</p></div></article>`).join("")}</div></section>
 ${studyMarkup()}
 <section class="canvas section" id="canvas" aria-labelledby="canvas-title"><div class="section-label"><span>03 / From conviction to code</span><h2 id="canvas-title">The Generative<br>Design Canvas.</h2></div><div class="canvas-body"><p class="lead">Knowledge you can carry.<br>Decisions you can inspect.</p><p>The Generative Design Canvas connects your requirements to captured evidence. Use it to make a vague brief concrete, compare alternatives or check an agent’s output. Integrate its JavaScript or Python tools into your workflow.</p><div class="facts"><div><span class="fact-value">57</span><span>preserved knowledge sources</span></div><div><span class="fact-value">113</span><span>source-reference relationships</span></div><div><span class="fact-value">0.3.0</span><span>public preview</span></div></div><p class="boundary">Today, the core checks declared constraints such as contrast, overflow, text presence and style locks. It reports pass, fail or unknown.</p><div id="install" class="install">
@@ -35,8 +61,21 @@ ${studyMarkup()}
 <p>Expect <strong>21</strong> or <strong>21.0</strong>. Black text on white has a contrast ratio of 21:1. Try changing one color to see how the ratio changes.</p>
 <a class="source-link" href="${releasePage}">Release notes and checksums <span aria-hidden="true">↗</span></a>
 </div></div></section>
-<section class="canvas section" id="related-work" aria-labelledby="related-work-title"><div class="section-label"><span>04 / Research in context</span><h2 id="related-work-title">Work That<br>Informs Ours.</h2></div><div class="canvas-body"><p>${esc(m.researchAcknowledgment)}</p><a class="source-link" href="./related-work.md">Read the Sources and Research Questions</a></div></section>
-<section class="canvas section" id="companion-tools" aria-labelledby="companion-title"><div class="section-label"><span>05 / From design to review</span><h2 id="companion-title">Create. Reason.<br>Test.</h2></div><div class="canvas-body"><p><a href="https://github.com/jongos/Dazzler"><strong>Dazzler</strong></a> creates and refines interfaces and visual outputs. <strong>Style Science</strong> makes design requirements, constraints and supporting evidence inspectable. <a href="https://github.com/jongos/Longshot"><strong>Longshot</strong></a> independently walks rendered user tasks, challenges designer assumptions, and reports reproducible flaws and supported strengths.</p><p>Carry the task and requirements from design through testing. Use the findings to guide revisions and retest.</p><p><a class="source-link" href="https://jongos.github.io/Longshot/">Meet Longshot ↗</a> · Skill: <code>longshot-human-centered-ui</code></p></div></section>
+<section class="section use-cases" id="use-cases" aria-labelledby="use-title">
+<div class="section-label"><span>04 / Use cases</span><h2 id="use-title">Give your AI agent the ability to explain, evaluate and defend its design decisions.</h2>
+<p>Give your agent the brief, the designs and any measurements you have. The agent interprets the brief and explains tradeoffs. Style Science checks supported requirements against the evidence and reports pass, fail or unknown.</p>
+<a class="source-link" href="#install">Try the Core <span aria-hidden="true">↑</span></a></div>
+<div>${useCases.map((item, i) => `<article class="use-case">
+<span class="eyebrow">0${i + 1} / ${esc(item.audience)}</span>
+<h3>${esc(item.title)}</h3>
+<h4>Example prompt</h4>
+<blockquote>${esc(item.prompt)}</blockquote>
+<h4>What to expect</h4>
+<p>${esc(item.result)}</p>
+</article>`).join("")}</div>
+</section>
+<section class="canvas section" id="related-work" aria-labelledby="related-work-title"><div class="section-label"><span>05 / Research in context</span><h2 id="related-work-title">Work That<br>Informs Ours.</h2></div><div class="canvas-body"><p>${esc(m.researchAcknowledgment)}</p><a class="source-link" href="./related-work.md">Read the Sources and Research Questions</a></div></section>
+<section class="canvas section" id="companion-tools" aria-labelledby="companion-title"><div class="section-label"><span>06 / From design to review</span><h2 id="companion-title">Create. Reason.<br>Test.</h2></div><div class="canvas-body"><p><a href="https://github.com/jongos/Dazzler"><strong>Dazzler</strong></a> creates and refines interfaces and visual outputs. <strong>Style Science</strong> makes design requirements, constraints and supporting evidence inspectable. <a href="https://github.com/jongos/Longshot"><strong>Longshot</strong></a> independently walks rendered user tasks, challenges designer assumptions, and reports reproducible flaws and supported strengths.</p><p>Carry the task and requirements from design through testing. Use the findings to guide revisions and retest.</p><p><a class="source-link" href="https://jongos.github.io/Longshot/">Meet Longshot ↗</a> · Skill: <code>longshot-human-centered-ui</code></p></div></section>
 <section class="closing" aria-label="Our commitment"><p>${esc(m.closing)}</p><div class="pledge"><span class="mark" aria-hidden="true">✳</span><p>${esc(m.pledge)}</p></div></section><section id="related-projects" class="family-editorial" aria-label="Related projects"><h2>Find Your Next Question.</h2><p><a href="https://github.com/jongos/Dazzler">Dazzler</a> creates and refines interfaces, documents and slides. <a href="https://github.com/jongos/Longshot">Longshot</a> tests interface tasks and reports reproducible findings. <a href="https://github.com/jongos/Spiral">Spiral</a> finds gaps in workflow handoffs, ownership and recovery. <a href="https://github.com/jongos/Shatterstar">Shatterstar</a> simplifies products while preserving important tasks. <a href="https://github.com/jongos/Mojo">Mojo</a> makes AI outputs clear and direct.</p><p>Explore the <a href="https://github.com/jongos/Hex-Men">Hex Men collection</a>. Choose the tool that fits your task.</p></section></main>
 <footer><div><strong>Style Science</strong><span>An open investigation into design.</span></div><div class="footer-links"><a href="./manifesto.md">Read as Text ↗</a><a href="https://github.com/jongos/style-science">GitHub ↗</a><a href="#top">Back to Top ↑</a></div><p class="credits">Original manifesto by Style Science. Design by <a href="https://jongos.github.io/Dazzler/">Dazzler</a>. Typographic voice: Inter by Rasmus Andersson. <a href="./fonts/LICENSE.txt">Font license</a>. Written in the tradition of principled industrial design; not a text by or an endorsement from Dieter Rams.</p></footer><script type="module" src="./app.js"></script></body></html>`;
 await writeFile(new URL("index.html", out), html);
