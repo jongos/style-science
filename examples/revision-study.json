@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "brief": "Help a person compare project statuses quickly. Explore readable, restrained variations without inventing usability or aesthetic evidence.",
+  "code": {
+    "theme.css": ":root { --foreground: {{gdc.foreground}}; --background: {{gdc.background}}; --accent: {{gdc.accent}}; --font: {{gdc.fontFamily}}; --font-size: {{gdc.fontSizePx}}px; --line-height: {{gdc.lineHeightPercent}}%; --gap: {{gdc.gapPx}}px; --radius: {{gdc.radiusPx}}px; }",
+    "index.html": "<section data-arrangement=\"{{gdc.arrangement}}\"><h1>{{gdc.text}}</h1></section>",
+    "design-notes.txt": "Art direction to review: {{gdc.prompt}}"
+  },
+  "baseline": {
+    "foreground": "#222222", "background": "#ffffff", "accent": "#c03030",
+    "fontFamily": "system-ui", "fontSizePx": 16, "lineHeightPercent": 150,
+    "gapPx": 16, "radiusPx": 4, "arrangement": "stack",
+    "prompt": "Restrained operations interface", "text": "Project status"
+  },
+  "vary": {
+    "foreground": ["#222222", "#343434", "#777777"],
+    "background": ["#ffffff", "#f0f4f6"],
+    "accent": ["#c03030", "#176a48", "#166ca8"],
+    "fontFamily": ["system-ui", "Georgia", "Arial"],
+    "fontSizePx": [14, 16, 18, 20],
+    "lineHeightPercent": [140, 150, 170],
+    "gapPx": [8, 12, 16, 24],
+    "radiusPx": [0, 4, 8],
+    "arrangement": ["stack", "split", "grid", "table"],
+    "prompt": ["Restrained operations interface", "Emphasize scan-friendly grouping"],
+    "text": ["Project status", "Projects at a glance"]
+  },
+  "requirements": {"minContrast": 4.5, "minFontSizePx": 16},
+  "seed": 37,
+  "model": "jev-1.13.0"
+}

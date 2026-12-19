@@ -1,7 +1,7 @@
 {
   "study": "rendered-relationships-0.1.0",
   "evidenceKind": "synthetic-rendered-conformance",
-  "renderer": "Chromium 153.0.8010.12",
+  "renderer": "Chromium 159.0.8154.58",
   "node": "v24.19.0",
   "platform": "win32",
   "python": "Python 3.12.10",
@@ -389,11 +389,11 @@
     "relation-html.mjs": "df7dda6ddb8e38f210f03307aeb7cba602a93321d9a68714052565755b000a01",
     "language.mjs": "b7835603bc035cc6eaf96c06400bf48a6bbc15b87fdac956fba2e0f8a422b208",
     "language.py": "72fa20dc47ca20cb0bcaa303a3049d0c855e8296a5ca354584ac472c626c387f",
-    "engine.mjs": "22240923ec5e537587c7220fb4f2de857a4f81ced2b578dfa0058295d2f287f0",
-    "gdc.py": "74c3eadf09baa00d8be950cc504bf5d5add6ae0c8c8e7a2b66f4d1d06b5a242a",
+    "engine.mjs": "ce17026b1e82c55713fb1034de6eaa00f24c18373492ed7d51e238b29f1744f0",
+    "gdc.py": "6038bd6972acab501f513194d5dd32cca1fff491b9b4dc8e33044bfb3c160bc7",
     "evaluation/relation-study/PROTOCOL.md": "a976749409001ca76588177960c292953062a9d88079bbdf6caf8f5c327ba2f0",
     "evaluation/relation-study/fixtures.mjs": "38853fede737259cf2bf0bc02dbfe63cbbe53a3ca8c0ce7b9b7c31c9ff752dd5",
-    "evaluation/relation-study/run.mjs": "adc2c1c77dcf75a66bab164266f6775e448641a1be50306b1458028d3e31672b"
+    "evaluation/relation-study/run.mjs": "ebc57ca386b0f2dfe2875e81c2f03f668949334d6153f537ab11278e3949bb1e"
   },
   "decisions": [
     {

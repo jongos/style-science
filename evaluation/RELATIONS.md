@@ -109,4 +109,4 @@ The standalone runner writes the aggregate report and six inspection screenshots
 - [MDN document position](https://developer.mozilla.org/en-US/docs/Web/API/Node/compareDocumentPosition) documents the DOM bitmask used by the collector.
 - [MDN bounding rectangles](https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect) documents viewport-relative border-box bounds. Neither API measures perception.
 
-Next, test a second native medium with its own semantics, or investigate a perceptual instrument against independently reviewed labels. Do not infer either capability from this Chromium pass. [The dataset review](DATASETS.md) records why a publicly downloadable annotation file is not automatically a cleared screenshot corpus.
+The [roadmap](../ROADMAP.md) defers additional native media and perceptual calibration pending evidence needs. Do not infer either capability from this Chromium pass. [The dataset review](DATASETS.md) records why a publicly downloadable annotation file is not automatically a cleared screenshot corpus.

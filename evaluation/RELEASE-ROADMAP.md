@@ -1,5 +1,7 @@
 # Release Roadmap
 
+> **Archived.** The [Style Science roadmap](../ROADMAP.md) supersedes this plan. The original text below preserves historical decisions and evidence.
+
 This is the disposition of the October 8 backlog, not a claim that all research
 questions have been answered. Source publication and supported runtime packaging
 are separate decisions. Existing evidence and backups remain intact.

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "split": "reserved-synthetic-no-tuning",
+  "briefs": [
+    {"context":"editorial","task":"Compare two accounts of a river restoration project","content":"Long quotations, dates and a source index","audience":"Readers checking conflicting accounts"},
+    {"context":"commerce","task":"Compare repairable lamps by replaceable parts and warranty","content":"Twelve products with specifications and stock status","audience":"People choosing durable household goods"},
+    {"context":"culture","task":"Explore a regional printmaking exhibition and its makers","content":"Works, maker biographies and exhibition dates","audience":"Visitors planning an afternoon visit"},
+    {"context":"information","task":"Find the correct recycling collection rule for a street","content":"Addresses, exceptions and seasonal collection changes","audience":"Residents using a small phone"},
+    {"context":"software","task":"Resolve a failed import without losing completed records","content":"Job states, row errors and a recovery action","audience":"Operators reviewing a daily import"}
+  ],
+  "scenarios": ["restrained", "mixed-expressive", "brand-locked", "absent-fonts", "unsupported-medium", "unknown-interaction"]
+}

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
-import {importTokens,exportTokens} from './tokens.mjs';
+import {importTokens,exportTokens,exportDesignTokens} from './tokens.mjs';
 import {resolvePython} from './tools/python.mjs';
 
 const literal=(type,value)=>({$type:type,$value:value});
@@ -16,6 +16,7 @@ const development={
   $deprecated:false,
 };
 const heldout=[
+  {ink:literal('color',{colorSpace:'srgb',components:[0,0.5,1],alpha:1,hex:'#0080ff'}),alias:alias('ink')},
   {base:literal('number',0),group:{$type:'dimension',reference:alias('base')}},
   {a:alias('z'),z:literal('number',2)},
   {'\uE000':literal('number',3),'\u{10000}':literal('number',4)},
@@ -24,8 +25,11 @@ const heldout=[
   {text:literal('fontFamily','{literal}\n')},
 ];
 const failures=[
-  [{color:literal('color',{colorSpace:'srgb',components:[0,0,0]})},'unsupported'],
-  [{a:alias('color'),color:literal('color',{colorSpace:'srgb',components:[0,0,0]})},'unsupported'],
+  [{color:literal('color',{colorSpace:'srgb',components:[0,0,2]})},'invalid'],
+  [{color:literal('color',{colorSpace:'srgb',components:[0,0,0],alpha:true})},'invalid'],
+  [{color:literal('color',{colorSpace:'srgb',components:['none',0,0]})},'unsupported'],
+  [{color:literal('color',{colorSpace:'display-p3',components:[0,0,0]})},'unsupported'],
+  [{a:alias('color'),color:literal('color',{colorSpace:'display-p3',components:[0,0,0]})},'unsupported'],
   [{a:alias('missing')},'invalid'],
   [{a:alias('b'),b:alias('a')},'invalid'],
   [{base:literal('number',2),a:{$type:'dimension',$value:'{base}'}},'invalid'],
@@ -50,6 +54,18 @@ const failures=[
   [{a:literal('number',9007199254740992)},'invalid'],
   [{a:literal('fontFamily','\ud800')},'invalid'],
 ];
+test('portable design export preserves mapped tokens and explicitly lists the rest',()=>{
+  const design={foreground:'#123456',background:'#ffffff',accent:'#000000',fontFamily:'Arial',fontSizePx:16,lineHeightPercent:150,gapPx:12,radiusPx:0,arrangement:'stack',text:'Sample',prompt:'Restrained'};
+  const result=exportDesignTokens(design);
+  assert.deepEqual(result.unmapped.map(x=>x.field),['arrangement','prompt','text']);
+  assert.deepEqual(JSON.parse(exportTokens(result.document)),result.document);
+  const restored=Object.fromEntries(Object.entries(result.document).map(([k,t])=>[k,t.$type==='color'?t.$value.hex:t.$type==='dimension'?t.$value.value:t.$value]));
+  for(const x of result.unmapped) restored[x.field]=x.value;
+  assert.deepEqual(restored,design);
+  assert.throws(()=>exportDesignTokens({...design,gapPx:true}));
+  const run=spawnSync(resolvePython(),['-c','import json,sys; from tokens import export_design_tokens; print(json.dumps(export_design_tokens(json.load(sys.stdin))))'],{input:JSON.stringify(design),encoding:'utf8'});
+  assert.equal(run.status,0,run.stderr);assert.deepEqual(JSON.parse(run.stdout),result);
+});
 const deep={};let cursor=deep;for(let i=0;i<34;i++){cursor.next={};cursor=cursor.next;}
 failures.push([deep,'invalid']);
 const chain={};for(let i=0;i<130;i++)chain[`a${String(i).padStart(3,'0')}`]=alias(`a${String(i+1).padStart(3,'0')}`);chain.a130=literal('number',1);

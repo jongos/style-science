@@ -1,0 +1,4746 @@
+{
+  "scope": "retrieval only",
+  "revision": "314b26efe9698d27744b8fcb998a0b716ef13057",
+  "helper": "5ed4f6b1b21aae5d9020967ef07513146c1057024ae1c9b7c82f193be2a84047",
+  "index": "90a4143f14a7240afe82b3dc05dad91a142c5490416b9e3b701c8767df83a618",
+  "sources": {
+    "screen.mjs": "258fa6d4b27ccc0b5b4ab9a99a203d46d1b5cbf965ebd96df754896cb8b76cb4",
+    "PROTOCOL.md": "ffae2b9ec52e302a7298320dc330a2a2444a2c1a37973f16f3603a8442237a8c",
+    "../../retrieval.mjs": "180f790181b33ff9facfb904e8b0e5c21b88f23412ad69f3cff69dba3e5e2a87",
+    "../../engine.mjs": "22240923ec5e537587c7220fb4f2de857a4f81ced2b578dfa0058295d2f287f0"
+  },
+  "providerCalls": 0,
+  "designsGenerated": 0,
+  "metrics": {
+    "baseline": {
+      "violations": 49,
+      "missedFeasible": 0,
+      "empty": 25
+    },
+    "filtered": {
+      "violations": 0,
+      "missedFeasible": 46,
+      "empty": 71
+    },
+    "retrieval": {
+      "violations": 0,
+      "missedFeasible": 0,
+      "empty": 25
+    }
+  },
+  "rows": [
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Compare two options for night trains",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1853",
+          "R0173",
+          "R0303"
+        ],
+        "violation": true,
+        "ms": 18.49319995380938
+      },
+      "filtered": {
+        "ids": [
+          "R0303"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0803",
+          "R0303",
+          "R0501"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 4.367999999999938
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Find the next deadline for night trains",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0687",
+          "R1907",
+          "R0227"
+        ],
+        "violation": true,
+        "ms": 11.24369993340224
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0001",
+          "R0006",
+          "R0009"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 5.289300000000139
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Investigate a change for night trains",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 8.699400001205504
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 1.7601999999999407
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Choose a next step for night trains",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Oswald",
+            "Libre Baskerville",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Poppins",
+            "Roboto",
+            "Bagnard",
+            "Cotham Sans",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0759",
+          "R1209",
+          "R2259"
+        ],
+        "violation": false,
+        "ms": 8.987999986857176
+      },
+      "filtered": {
+        "ids": [
+          "R0759",
+          "R1209",
+          "R2259"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1885",
+          "R1759",
+          "R0394"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 12.334899999999834
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Compare two options for orchard leases",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Oswald",
+            "Work Sans"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1853",
+          "R1303",
+          "R0173"
+        ],
+        "violation": true,
+        "ms": 8.945300010964274
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0853",
+          "R0353",
+          "R0196"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.2122000000001663
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Find the next deadline for orchard leases",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Oswald",
+            "Work Sans"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1687",
+          "R2317",
+          "R0777"
+        ],
+        "violation": true,
+        "ms": 11.548199923709035
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0051",
+          "R0056",
+          "R0095"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 2.007799999999861
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Investigate a change for orchard leases",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 14.516200055368245
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.5010999999999513
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Choose a next step for orchard leases",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Oswald",
+            "Libre Baskerville",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Poppins",
+            "Roboto",
+            "Bagnard",
+            "Cotham Sans",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1759",
+          "R1209",
+          "R0259"
+        ],
+        "violation": false,
+        "ms": 11.701199924573302
+      },
+      "filtered": {
+        "ids": [
+          "R1759",
+          "R1209",
+          "R0259"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1105",
+          "R0989",
+          "R0394"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 7.520400000000109
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Compare two options for island schools",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0853",
+          "R0303",
+          "R0173"
+        ],
+        "violation": true,
+        "ms": 8.754000067710876
+      },
+      "filtered": {
+        "ids": [
+          "R0303"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0303",
+          "R0803",
+          "R0402"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.435799999999972
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Find the next deadline for island schools",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0457",
+          "R0277",
+          "R1957"
+        ],
+        "violation": true,
+        "ms": 9.939400013536215
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0105",
+          "R0110",
+          "R0101"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.954300000000103
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Investigate a change for island schools",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 8.561499998904765
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.9037000000000717
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Choose a next step for island schools",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Oswald",
+            "Libre Baskerville",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Poppins",
+            "Roboto",
+            "Bagnard",
+            "Cotham Sans",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0989",
+          "R0259",
+          "R1209"
+        ],
+        "violation": false,
+        "ms": 8.603700087405741
+      },
+      "filtered": {
+        "ids": [
+          "R0989",
+          "R0259",
+          "R1209"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1925",
+          "R1209",
+          "R0394"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 5.043299999999817
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Compare two options for coastal erosion",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "League Gothic",
+            "Libre Baskerville"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0803",
+          "R0353",
+          "R0173"
+        ],
+        "violation": true,
+        "ms": 8.521400042809546
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0731",
+          "R0335",
+          "R0132"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.490099999999984
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Find the next deadline for coastal erosion",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1957",
+          "R0637",
+          "R1777"
+        ],
+        "violation": true,
+        "ms": 9.968700003810227
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0141",
+          "R0145",
+          "R0142"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.2434000000000651
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Investigate a change for coastal erosion",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 9.032499976456165
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.49459999999999127
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Choose a next step for coastal erosion",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Oswald",
+            "Libre Baskerville",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Poppins",
+            "Roboto",
+            "Bagnard",
+            "Cotham Sans",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0759",
+          "R2259",
+          "R1209"
+        ],
+        "violation": false,
+        "ms": 8.937399950809777
+      },
+      "filtered": {
+        "ids": [
+          "R0759",
+          "R2259",
+          "R1209"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0835",
+          "R0759",
+          "R1281"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 6.466899999999896
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Compare two options for public observatories",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Cooper Hewitt",
+            "EB Garamond"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0173",
+          "R1803",
+          "R0353"
+        ],
+        "violation": true,
+        "ms": 11.195700033567846
+      },
+      "filtered": {
+        "ids": [
+          "R0173"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0173",
+          "R0475",
+          "R0272"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.7232000000001335
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Find the next deadline for public observatories",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Cooper Hewitt",
+            "EB Garamond"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0777",
+          "R0907",
+          "R1367"
+        ],
+        "violation": true,
+        "ms": 16.36429992504418
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0178",
+          "R0173",
+          "R0171"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.9922999999998865
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Investigate a change for public observatories",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 14.873300096951425
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.7596000000000913
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "editorial"
+        ],
+        "task": "Choose a next step for public observatories",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Oswald",
+            "Libre Baskerville",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Poppins",
+            "Roboto",
+            "Bagnard",
+            "Cotham Sans",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1209",
+          "R0259",
+          "R2259"
+        ],
+        "violation": false,
+        "ms": 8.85270000435412
+      },
+      "filtered": {
+        "ids": [
+          "R1209",
+          "R0259",
+          "R2259"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1425",
+          "R1209",
+          "R0394"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 7.839200000000119
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Compare two options for folding kayaks",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1903",
+          "R1543",
+          "R0453"
+        ],
+        "violation": true,
+        "ms": 8.603799971751869
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0903",
+          "R0403",
+          "R0601"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.5294000000001233
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Find the next deadline for folding kayaks",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "EB Garamond",
+            "Work Sans"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2197",
+          "R1197",
+          "R1958"
+        ],
+        "violation": true,
+        "ms": 8.376499987207353
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0016",
+          "R0095",
+          "R0015"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 2.0464999999999236
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Investigate a change for folding kayaks",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 10.283300071023405
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 1.0239999999998872
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Choose a next step for folding kayaks",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Poppins",
+            "Roboto",
+            "Libre Baskerville",
+            "Bagnard",
+            "Cotham Sans",
+            "Young Serif",
+            "Oswald",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0309",
+          "R0859",
+          "R2309"
+        ],
+        "violation": false,
+        "ms": 12.594099971465766
+      },
+      "filtered": {
+        "ids": [
+          "R0309",
+          "R0859",
+          "R2309"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0845",
+          "R0309",
+          "R2273"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 9.229100000000017
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Compare two options for woven blankets",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Libre Baskerville",
+            "Inter"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1953",
+          "R0183",
+          "R1313"
+        ],
+        "violation": true,
+        "ms": 8.941199979744852
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0561",
+          "R0165",
+          "R0066"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.8922999999999774
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Find the next deadline for woven blankets",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Bagnard",
+            "Cotham Sans"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0877",
+          "R0908",
+          "R1958"
+        ],
+        "violation": true,
+        "ms": 8.524599950760603
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0084",
+          "R0086"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 2.25649999999996
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Investigate a change for woven blankets",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 8.348600007593632
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.7049000000001797
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Choose a next step for woven blankets",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Poppins",
+            "Roboto",
+            "Libre Baskerville",
+            "Bagnard",
+            "Cotham Sans",
+            "Young Serif",
+            "Oswald",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1309",
+          "R2309"
+        ],
+        "violation": false,
+        "ms": 8.514299988746643
+      },
+      "filtered": {
+        "ids": [
+          "R1309",
+          "R2309"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R2255",
+          "R1309",
+          "R1755"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 9.081099999999878
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Compare two options for field recorders",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "EB Garamond",
+            "Work Sans"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2313",
+          "R1453",
+          "R0453"
+        ],
+        "violation": true,
+        "ms": 8.828100049868226
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0313",
+          "R0192",
+          "R0115"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.2730999999998858
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Find the next deadline for field recorders",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Young Serif",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2197",
+          "R1197",
+          "R2318"
+        ],
+        "violation": true,
+        "ms": 8.630800060927868
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0124",
+          "R0125",
+          "R0121"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 2.1960999999998876
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Investigate a change for field recorders",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 7.62429996393621
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.9827999999999975
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Choose a next step for field recorders",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Poppins",
+            "Roboto",
+            "Libre Baskerville",
+            "Bagnard",
+            "Cotham Sans",
+            "Young Serif",
+            "Oswald",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1359",
+          "R1809",
+          "R2309"
+        ],
+        "violation": false,
+        "ms": 7.744700065813959
+      },
+      "filtered": {
+        "ids": [
+          "R1359",
+          "R1809",
+          "R2309"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0205",
+          "R1359",
+          "R2273"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 9.182000000000016
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Compare two options for ceramic planters",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Oswald",
+            "Work Sans"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1043",
+          "R1403",
+          "R0183"
+        ],
+        "violation": true,
+        "ms": 9.015100076794624
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0453",
+          "R0953",
+          "R0895"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.7669999999998254
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Find the next deadline for ceramic planters",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Libre Baskerville",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2197",
+          "R1197",
+          "R0408"
+        ],
+        "violation": true,
+        "ms": 8.768799947574735
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0165",
+          "R0161",
+          "R0164"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 2.034700000000157
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Investigate a change for ceramic planters",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 8.024799986742437
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.4373000000000502
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Choose a next step for ceramic planters",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Poppins",
+            "Roboto",
+            "Libre Baskerville",
+            "Bagnard",
+            "Cotham Sans",
+            "Young Serif",
+            "Oswald",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1359",
+          "R1809",
+          "R2309"
+        ],
+        "violation": false,
+        "ms": 8.06300004478544
+      },
+      "filtered": {
+        "ids": [
+          "R1359",
+          "R1809",
+          "R2309"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1895",
+          "R0309",
+          "R2273"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 4.660900000000083
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Compare two options for travel chess sets",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Work Sans",
+            "Work Sans"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0903",
+          "R0183",
+          "R2313"
+        ],
+        "violation": true,
+        "ms": 8.799599949270487
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0192",
+          "R0895",
+          "R0796"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.40609999999992397
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Find the next deadline for travel chess sets",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Ink and Electric Yellow",
+            "background": "#181818",
+            "text": "#FAFAFA",
+            "accent": "#F4E84A",
+            "surface": "#303030",
+            "accentText": "#111111"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1647",
+          "R1197",
+          "R1958"
+        ],
+        "violation": true,
+        "ms": 8.371499949134886
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0205",
+          "R0210",
+          "R0201"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.943899999999985
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Investigate a change for travel chess sets",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 7.8674000687897205
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.4943000000000666
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "commerce"
+        ],
+        "task": "Choose a next step for travel chess sets",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Poppins",
+            "Roboto",
+            "Libre Baskerville",
+            "Bagnard",
+            "Cotham Sans",
+            "Young Serif",
+            "Oswald",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1359",
+          "R1809",
+          "R2309"
+        ],
+        "violation": false,
+        "ms": 8.785499958321452
+      },
+      "filtered": {
+        "ids": [
+          "R1359",
+          "R1809",
+          "R2309"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0165",
+          "R1309",
+          "R2273"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 7.078499999999849
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Compare two options for shadow theatre",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1053",
+          "R2193",
+          "R0143"
+        ],
+        "violation": true,
+        "ms": 9.556100005283952
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0503",
+          "R0003",
+          "R0805"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.9540999999999258
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Find the next deadline for shadow theatre",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0477",
+          "R1607",
+          "R0297"
+        ],
+        "violation": true,
+        "ms": 13.866900000721216
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0008",
+          "R0003",
+          "R0002"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.060799999999972
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Investigate a change for shadow theatre",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 9.162799920886755
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.24839999999994689
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Choose a next step for shadow theatre",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Libre Baskerville",
+            "Bagnard",
+            "Cotham Sans",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0549",
+          "R2049",
+          "R2279"
+        ],
+        "violation": false,
+        "ms": 10.127500048838556
+      },
+      "filtered": {
+        "ids": [
+          "R0549",
+          "R2049",
+          "R2279"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R2279",
+          "R1189",
+          "R1689"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 4.140100000000075
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Compare two options for bronze casting",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Young Serif",
+            "Inter"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1693",
+          "R0143",
+          "R0413"
+        ],
+        "violation": true,
+        "ms": 12.876699911430478
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0323",
+          "R0521",
+          "R0729"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.44239999999990687
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Find the next deadline for bronze casting",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2067",
+          "R1067",
+          "R1927"
+        ],
+        "violation": true,
+        "ms": 16.21310005430132
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0044",
+          "R0049",
+          "R0043"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.7861000000000331
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Investigate a change for bronze casting",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 13.591800001449883
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.24339999999983775
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Choose a next step for bronze casting",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Libre Baskerville",
+            "Bagnard",
+            "Cotham Sans",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0689",
+          "R1099",
+          "R0279"
+        ],
+        "violation": false,
+        "ms": 14.271099935285747
+      },
+      "filtered": {
+        "ids": [
+          "R0689",
+          "R1099",
+          "R0279"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1689",
+          "R1189",
+          "R2279"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 5.767699999999877
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Compare two options for choral festivals",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Cooper Hewitt",
+            "EB Garamond"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0693",
+          "R0503",
+          "R1823"
+        ],
+        "violation": true,
+        "ms": 19.09169997088611
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0873",
+          "R0071",
+          "R0779"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.4998000000000502
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Find the next deadline for choral festivals",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Work Sans",
+            "Work Sans"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1297",
+          "R1657",
+          "R0297"
+        ],
+        "violation": true,
+        "ms": 21.371199982240796
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0099",
+          "R0095"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.7386999999998807
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Investigate a change for choral festivals",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 18.50100001320243
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.2566999999999098
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Choose a next step for choral festivals",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Libre Baskerville",
+            "Bagnard",
+            "Cotham Sans",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1319",
+          "R1869",
+          "R1049"
+        ],
+        "violation": false,
+        "ms": 19.162600045092404
+      },
+      "filtered": {
+        "ids": [
+          "R1319",
+          "R1869",
+          "R1049"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1189",
+          "R1689",
+          "R2279"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 4.071100000000115
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Compare two options for street photography",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "EB Garamond",
+            "Work Sans"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0323",
+          "R1053",
+          "R2233"
+        ],
+        "violation": true,
+        "ms": 20.82710003014654
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0693",
+          "R0413",
+          "R0198"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.4438000000000102
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Find the next deadline for street photography",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "EB Garamond",
+            "Work Sans"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0657",
+          "R1107",
+          "R1927"
+        ],
+        "violation": true,
+        "ms": 23.838800028897822
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0198",
+          "R0111",
+          "R0116"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.9170999999998912
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Investigate a change for street photography",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 14.11690004169941
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.9777000000001408
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Choose a next step for street photography",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Libre Baskerville",
+            "Bagnard",
+            "Cotham Sans",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1549",
+          "R1409",
+          "R1959"
+        ],
+        "violation": false,
+        "ms": 11.335600051097572
+      },
+      "filtered": {
+        "ids": [
+          "R1549",
+          "R1409",
+          "R1959"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1189",
+          "R2279",
+          "R1689"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 6.613800000000083
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Compare two options for folk dance",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0413",
+          "R2233",
+          "R1003"
+        ],
+        "violation": true,
+        "ms": 9.95650002732873
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0143",
+          "R0945",
+          "R0341"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.6113000000000284
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Find the next deadline for folk dance",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0517",
+          "R1517",
+          "R1427"
+        ],
+        "violation": true,
+        "ms": 11.36509992647916
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0143",
+          "R0148",
+          "R0145"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.5171999999997752
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Investigate a change for folk dance",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 8.815799956209958
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.4934000000000651
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "culture"
+        ],
+        "task": "Choose a next step for folk dance",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "EB Garamond",
+            "Work Sans",
+            "Young Serif",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Cooper Hewitt",
+            "League Gothic",
+            "Libre Baskerville",
+            "Bagnard",
+            "Cotham Sans",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1229",
+          "R0959",
+          "R1459"
+        ],
+        "violation": false,
+        "ms": 9.898200049065053
+      },
+      "filtered": {
+        "ids": [
+          "R1229",
+          "R0959",
+          "R1459"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1689",
+          "R2279",
+          "R1189"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 6.588399999999865
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Compare two options for ferry closures",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0743",
+          "R1603",
+          "R0293"
+        ],
+        "violation": true,
+        "ms": 8.217299939133227
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0009",
+          "R0405",
+          "R0301"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.2114000000001397
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Find the next deadline for ferry closures",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2207",
+          "R1207",
+          "R0347"
+        ],
+        "violation": true,
+        "ms": 9.749400080181658
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0004",
+          "R0009",
+          "R0001"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.718599999999924
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Investigate a change for ferry closures",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 8.894399972632527
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.24630000000001928
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Choose a next step for ferry closures",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Work Sans",
+            "Cooper Hewitt",
+            "EB Garamond",
+            "Bagnard",
+            "Cotham Sans",
+            "Young Serif",
+            "League Gothic",
+            "Libre Baskerville",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1509",
+          "R0149",
+          "R0559"
+        ],
+        "violation": false,
+        "ms": 8.949999930337071
+      },
+      "filtered": {
+        "ids": [
+          "R1509",
+          "R0149",
+          "R0559"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0185",
+          "R1059",
+          "R2171"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 4.1827999999998156
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Compare two options for tree permits",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Cooper Hewitt",
+            "EB Garamond"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0743",
+          "R1603",
+          "R0293"
+        ],
+        "violation": true,
+        "ms": 8.425100008025765
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0671",
+          "R0572",
+          "R0775"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.42079999999987194
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Find the next deadline for tree permits",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Bagnard",
+            "Cotham Sans"
+          ],
+          "palette": {
+            "name": "Paper and Carmine",
+            "background": "#FFFFFF",
+            "text": "#202020",
+            "accent": "#AF173B",
+            "surface": "#F0F2F2",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0347",
+          "R1847",
+          "R0207"
+        ],
+        "violation": true,
+        "ms": 9.572200011461973
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0086",
+          "R0084"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.7128999999999905
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Investigate a change for tree permits",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 8.515199995599687
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.24289999999996326
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Choose a next step for tree permits",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Work Sans",
+            "Cooper Hewitt",
+            "EB Garamond",
+            "Bagnard",
+            "Cotham Sans",
+            "Young Serif",
+            "League Gothic",
+            "Libre Baskerville",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1649",
+          "R1059",
+          "R0149"
+        ],
+        "violation": false,
+        "ms": 8.815199951641262
+      },
+      "filtered": {
+        "ids": [
+          "R1649",
+          "R1059",
+          "R0149"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1559",
+          "R2315",
+          "R2171"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 3.894599999999855
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Compare two options for library passes",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Young Serif",
+            "Inter"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0743",
+          "R1603",
+          "R0293"
+        ],
+        "violation": true,
+        "ms": 8.328799973241985
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0121",
+          "R0928",
+          "R0626"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.3386000000000422
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Find the next deadline for library passes",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1527",
+          "R1347",
+          "R1937"
+        ],
+        "violation": true,
+        "ms": 9.608800057321787
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0149",
+          "R0144",
+          "R0145"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.704300000000103
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Investigate a change for library passes",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 9.253200027160347
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.2518000000000029
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Choose a next step for library passes",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Work Sans",
+            "Cooper Hewitt",
+            "EB Garamond",
+            "Bagnard",
+            "Cotham Sans",
+            "Young Serif",
+            "League Gothic",
+            "Libre Baskerville",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1509",
+          "R1199",
+          "R0199"
+        ],
+        "violation": false,
+        "ms": 8.83469998370856
+      },
+      "filtered": {
+        "ids": [
+          "R1509",
+          "R1199",
+          "R0199"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1509",
+          "R0185",
+          "R2171"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 3.8623000000000047
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Compare two options for snow routes",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Cooper Hewitt",
+            "EB Garamond"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1603",
+          "R0743",
+          "R0293"
+        ],
+        "violation": true,
+        "ms": 8.584300056099892
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0171",
+          "R0572",
+          "R0775"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.3790000000001328
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Find the next deadline for snow routes",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Bagnard",
+            "Cotham Sans"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0847",
+          "R0577",
+          "R0987"
+        ],
+        "violation": true,
+        "ms": 9.955799905583262
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0185",
+          "R0183",
+          "R0187"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.6734999999998763
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Investigate a change for snow routes",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 11.011800030246377
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.8840000000000146
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Choose a next step for snow routes",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Work Sans",
+            "Cooper Hewitt",
+            "EB Garamond",
+            "Bagnard",
+            "Cotham Sans",
+            "Young Serif",
+            "League Gothic",
+            "Libre Baskerville",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0059",
+          "R0199",
+          "R0509"
+        ],
+        "violation": false,
+        "ms": 8.720699930563569
+      },
+      "filtered": {
+        "ids": [
+          "R0059",
+          "R0199",
+          "R0509"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1955",
+          "R0059",
+          "R2171"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 4.922799999999825
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Compare two options for water restrictions",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0743",
+          "R1603",
+          "R0293"
+        ],
+        "violation": true,
+        "ms": 8.228200022131205
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0301",
+          "R0009",
+          "R0405"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.6149000000000342
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Find the next deadline for water restrictions",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ],
+          "palette": {
+            "name": "Ink and Electric Yellow",
+            "background": "#181818",
+            "text": "#FAFAFA",
+            "accent": "#F4E84A",
+            "surface": "#303030",
+            "accentText": "#111111"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0347",
+          "R1937",
+          "R1847"
+        ],
+        "violation": true,
+        "ms": 10.051700053736567
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0207",
+          "R0202",
+          "R0205"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 2.079300000000103
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Investigate a change for water restrictions",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 8.044300018809736
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.5450000000000728
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "information"
+        ],
+        "task": "Choose a next step for water restrictions",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter",
+            "Poppins",
+            "Roboto",
+            "Oswald",
+            "Work Sans",
+            "Cooper Hewitt",
+            "EB Garamond",
+            "Bagnard",
+            "Cotham Sans",
+            "Young Serif",
+            "League Gothic",
+            "Libre Baskerville",
+            "Junicode",
+            "Aileron"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1149",
+          "R2059",
+          "R0199"
+        ],
+        "violation": false,
+        "ms": 9.010600042529404
+      },
+      "filtered": {
+        "ids": [
+          "R1149",
+          "R2059",
+          "R0199"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R2225",
+          "R1199",
+          "R2171"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 5.841699999999946
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Compare two options for deployment queues",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0753"
+        ],
+        "violation": true,
+        "ms": 6.977599929086864
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0645",
+          "R0942",
+          "R0145"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.3606999999999516
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Find the next deadline for deployment queues",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ],
+          "palette": {
+            "name": "Forest and Lemon",
+            "background": "#F8FCF9",
+            "text": "#16362B",
+            "accent": "#357346",
+            "surface": "#F2E64B",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1807",
+          "R0208",
+          "R2208"
+        ],
+        "violation": true,
+        "ms": 7.1792000671848655
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0145",
+          "R0150",
+          "R0143"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.7871999999999844
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Investigate a change for deployment queues",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 6.620900006964803
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.24480000000016844
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Choose a next step for deployment queues",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto",
+            "Work Sans",
+            "Archivo",
+            "Inter",
+            "Oswald",
+            "Junicode",
+            "Aileron",
+            "Cooper Hewitt",
+            "Libre Baskerville",
+            "EB Garamond",
+            "Cotham Sans",
+            "Young Serif"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2109"
+        ],
+        "violation": false,
+        "ms": 6.292400066740811
+      },
+      "filtered": {
+        "ids": [
+          "R2109"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R2055",
+          "R2109",
+          "R0645"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 4.1259000000000015
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Compare two options for invoice matching",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Archivo",
+            "Inter"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0753"
+        ],
+        "violation": true,
+        "ms": 6.905999965965748
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0302",
+          "R0401",
+          "R0901"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.5199000000000069
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Find the next deadline for invoice matching",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ],
+          "palette": {
+            "name": "Marine and Coral",
+            "background": "#F7FCFF",
+            "text": "#113C50",
+            "accent": "#B73545",
+            "surface": "#E5F3F8",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1807",
+          "R0208",
+          "R1208"
+        ],
+        "violation": true,
+        "ms": 6.6732000559568405
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0348",
+          "R0345",
+          "R0344"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.730600000000095
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Investigate a change for invoice matching",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 8.445000043138862
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.24459999999999127
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Choose a next step for invoice matching",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto",
+            "Work Sans",
+            "Archivo",
+            "Inter",
+            "Oswald",
+            "Junicode",
+            "Aileron",
+            "Cooper Hewitt",
+            "Libre Baskerville",
+            "EB Garamond",
+            "Cotham Sans",
+            "Young Serif"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2109"
+        ],
+        "violation": false,
+        "ms": 6.931500043720007
+      },
+      "filtered": {
+        "ids": [
+          "R2109"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0195",
+          "R2109",
+          "R1005"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 3.755000000000109
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Compare two options for access reviews",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Oswald",
+            "Work Sans"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0753"
+        ],
+        "violation": false,
+        "ms": 7.119900081306696
+      },
+      "filtered": {
+        "ids": [
+          "R0753"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0753",
+          "R0492",
+          "R0451"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.5512999999998556
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Find the next deadline for access reviews",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Work Sans",
+            "Work Sans"
+          ],
+          "palette": {
+            "name": "Plum and Mint",
+            "background": "#FCF9FF",
+            "text": "#3D2346",
+            "accent": "#805099",
+            "surface": "#CDF3DF",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1307",
+          "R2208",
+          "R0208"
+        ],
+        "violation": true,
+        "ms": 6.8981999065726995
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0492",
+          "R0491",
+          "R0496"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.8144000000002052
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Investigate a change for access reviews",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 6.471400032751262
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.24530000000004293
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Choose a next step for access reviews",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto",
+            "Work Sans",
+            "Archivo",
+            "Inter",
+            "Oswald",
+            "Junicode",
+            "Aileron",
+            "Cooper Hewitt",
+            "Libre Baskerville",
+            "EB Garamond",
+            "Cotham Sans",
+            "Young Serif"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2109"
+        ],
+        "violation": false,
+        "ms": 6.961200037039816
+      },
+      "filtered": {
+        "ids": [
+          "R2109"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R2055",
+          "R2109",
+          "R0645"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 3.97219999999993
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Compare two options for backup schedules",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0753"
+        ],
+        "violation": true,
+        "ms": 7.874400005675852
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0145",
+          "R0942",
+          "R0645"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.7971000000000004
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Find the next deadline for backup schedules",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Oswald",
+            "Work Sans"
+          ],
+          "palette": {
+            "name": "Graphite and Aqua",
+            "background": "#F7FBFC",
+            "text": "#233338",
+            "accent": "#006C78",
+            "surface": "#C9F0ED",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1807",
+          "R0208",
+          "R1208"
+        ],
+        "violation": true,
+        "ms": 8.129600086249411
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0753",
+          "R0798",
+          "R0755"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 1.5641000000000531
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Investigate a change for backup schedules",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 6.707300082780421
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.48090000000001965
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Choose a next step for backup schedules",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto",
+            "Work Sans",
+            "Archivo",
+            "Inter",
+            "Oswald",
+            "Junicode",
+            "Aileron",
+            "Cooper Hewitt",
+            "Libre Baskerville",
+            "EB Garamond",
+            "Cotham Sans",
+            "Young Serif"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2109"
+        ],
+        "violation": false,
+        "ms": 7.046999991871417
+      },
+      "filtered": {
+        "ids": [
+          "R2109"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1005",
+          "R2109",
+          "R0195"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 3.7494000000001506
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Compare two options for inventory alerts",
+        "content": "side-by-side facts, prices and exceptions",
+        "audience": "first-time visitors",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R0753"
+        ],
+        "violation": true,
+        "ms": 6.8316999822855
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0145",
+          "R0942",
+          "R0645"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.41399999999998727
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Find the next deadline for inventory alerts",
+        "content": "dated timeline and a reminder action",
+        "audience": "mobile readers",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Oswald",
+            "Work Sans"
+          ],
+          "palette": {
+            "name": "Apricot and Cypress",
+            "background": "#FFF9F3",
+            "text": "#293C32",
+            "accent": "#A84218",
+            "surface": "#E4EFE7",
+            "accentText": "#FFFFFF"
+          }
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R1307",
+          "R0208",
+          "R2208"
+        ],
+        "violation": true,
+        "ms": 7.527499925345182
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R0992",
+          "R0951",
+          "R0955"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 0.7283000000002176
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Investigate a change for inventory alerts",
+        "content": "before and after values with source notes",
+        "audience": "returning reviewers",
+        "intent": "expressive",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": []
+        }
+      },
+      "feasible": false,
+      "baseline": {
+        "ids": [],
+        "violation": false,
+        "ms": 7.370000006631017
+      },
+      "filtered": {
+        "ids": [],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [],
+        "violation": false,
+        "status": "no-fit",
+        "ms": 0.5665999999998803
+      }
+    },
+    {
+      "brief": {
+        "schemaVersion": 1,
+        "contexts": [
+          "software"
+        ],
+        "task": "Choose a next step for inventory alerts",
+        "content": "eligibility rules and three labeled actions",
+        "audience": "busy coordinators",
+        "intent": "restrained",
+        "medium": "html",
+        "interactions": [],
+        "constraints": {
+          "availableFonts": [
+            "Poppins",
+            "Roboto",
+            "Work Sans",
+            "Archivo",
+            "Inter",
+            "Oswald",
+            "Junicode",
+            "Aileron",
+            "Cooper Hewitt",
+            "Libre Baskerville",
+            "EB Garamond",
+            "Cotham Sans",
+            "Young Serif"
+          ]
+        }
+      },
+      "feasible": true,
+      "baseline": {
+        "ids": [
+          "R2109"
+        ],
+        "violation": false,
+        "ms": 9.03620000462979
+      },
+      "filtered": {
+        "ids": [
+          "R2109"
+        ],
+        "violation": false
+      },
+      "retrieval": {
+        "ids": [
+          "R1005",
+          "R2109",
+          "R0145"
+        ],
+        "violation": false,
+        "status": "shortlist",
+        "ms": 3.407399999999825
+      }
+    }
+  ]
+}

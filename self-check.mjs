@@ -14,37 +14,50 @@ const defaultPolicy={
   largeTextPx:24,
 };
 
-function parsePx(value) {
-  if(typeof value!=='string') return null;
-  const m=/^([\d.]+)px$/i.exec(value.trim());
-  return m?Number(m[1]):null;
+const positive=v=>Number.isFinite(v) && v>0;
+const validRatio=v=>Number.isFinite(v) && v>=1 && v<=21;
+const offGrid=(value,grid)=>Math.abs(value%grid)>0.001 && grid-Math.abs(value%grid)>0.001;
+
+function validate(input) {
+  const policy='policy' in input?input.policy:{};
+  if(!object(policy)) throw Error('Invalid policy');
+  for(const [key,value] of Object.entries(policy)) {
+    if(!Object.hasOwn(defaultPolicy,key) || !positive(value) ||
+      (key.startsWith('contrast') && !validRatio(value)) ||
+      (key==='minDistinctFontSizes' && !Number.isSafeInteger(value))) throw Error('Invalid policy '+key);
+  }
+  if('contrastPairs' in input && !Array.isArray(input.contrastPairs)) throw Error('Invalid contrastPairs');
+  for(const pair of input.contrastPairs??[]) {
+    if(!object(pair) || ('minRatio' in pair && !validRatio(pair.minRatio)) ||
+      ('largeText' in pair && typeof pair.largeText!=='boolean') ||
+      ('fontSizePx' in pair && !positive(pair.fontSizePx))) throw Error('Invalid contrast pair');
+  }
+  return {...defaultPolicy,...policy};
 }
 
-function parseRem(value, rootPx=16) {
-  if(typeof value!=='string') return null;
-  const m=/^([\d.]+)rem$/i.exec(value.trim());
-  return m?Number(m[1])*rootPx:null;
+// A small source scanner. Only flat, literal declarations are measurable.
+function source(css) {
+  if(typeof css!=='string') return '';
+  return css.replace(/\/\*[\s\S]*?(?:\*\/|$)|"(?:\\.|[^"\\])*(?:"|$)|'(?:\\.|[^'\\])*(?:'|$)/g,' ');
 }
 
 export function collectFontSizesPx(css, rootPx=16) {
-  if(typeof css!=='string' || !css.trim()) return [];
   const out=new Set();
-  for (const m of css.matchAll(/font-size\s*:\s*([^;}{]+)/gi)) {
-    const token=m[1].trim().split(/\s+/)[0];
-    const px=parsePx(token) ?? parseRem(token,rootPx);
-    if(px && Number.isFinite(px)) out.add(Math.round(px*1000)/1000);
+  const sizes=/(?:^|[;{])\s*font-size\s*:\s*(\d*\.?\d+)(px|rem)\s*(?:!important\s*)?(?=[;}]|$)/gi;
+  for(const m of source(css).matchAll(sizes)) {
+    const px=Number(m[1])*(m[2].toLowerCase()==='rem'?rootPx:1);
+    if(positive(px)) out.add(px);
   }
   return [...out].sort((a,b)=>a-b);
 }
 
 export function collectSpacingPx(css) {
-  if(typeof css!=='string' || !css.trim()) return [];
   const out=[];
-  const props=/(?:margin|padding|gap|row-gap|column-gap)(?:-[a-z]+)?\s*:\s*([^;}{]+)/gi;
-  for (const m of css.matchAll(props)) {
-    for (const part of m[1].split(/\s+/)) {
-      const px=parsePx(part);
-      if(px!==null) out.push(px);
+  const props=/(?:^|[;{])\s*(?:(?:margin|padding)(?:-(?:top|bottom|left|right|inline|block))?|(?:row-|column-)?gap)\s*:\s*([^;}{]+)/gi;
+  for(const m of source(css).matchAll(props)) {
+    for(const part of m[1].replace(/!important\s*$/i,'').split(/\s+/)) {
+      const px=/^(-?\d*\.?\d+)px$/i.exec(part);
+      if(px && Number.isFinite(Number(px[1]))) out.push(Number(px[1]));
     }
   }
   return out;
@@ -59,7 +72,8 @@ function statusFrom(results) {
 
 export function runDesignSelfCheck(input={}) {
   if(!object(input)) throw Error('Input must be an object');
-  const policy={...defaultPolicy,...object(input.policy)?input.policy:{}};
+  const policy=validate(input);
+  const grid=policy.spacingGridPx;
   const results=[];
   const candidates=[];
 
@@ -75,8 +89,7 @@ export function runDesignSelfCheck(input={}) {
     const dimensions=report.tokens.filter(t=>t.type==='dimension');
     const pxVals=dimensions.map(t=>t.type==='dimension' && object(t.value) && t.value.unit==='px'?t.value.value:null).filter(Number.isFinite);
     const remVals=dimensions.map(t=>t.type==='dimension' && object(t.value) && t.value.unit==='rem'?t.value.value:null).filter(Number.isFinite);
-    const grid=Number.isFinite(policy.spacingGridPx)?policy.spacingGridPx:4;
-    const off=pxVals.filter(v=>Math.abs(v%grid)>0.001);
+    const off=pxVals.filter(v=>offGrid(v,grid));
     if(pxVals.length) {
       candidates.push({
         id:'token-spacing-grid',
@@ -123,25 +136,16 @@ export function runDesignSelfCheck(input={}) {
   }
 
   if(typeof input.css==='string' && input.css.trim()) {
-    const css=input.css;
-    const focusVisible=/:focus-visible\b/.test(css);
-    const focusStyled=/:focus\b[^}{]*\{[^}]*\b(outline|box-shadow)\b/is.test(css);
-    results.push({
-      id:'css-focus',
-      kind:'declared',
-      status:focusVisible || focusStyled?'pass':'fail',
-      detail:focusVisible?':focus-visible present':focusStyled?':focus styles present':'No focus-visible or focus outline/box-shadow found',
-    });
-    const reduced=/@media\s*\(\s*prefers-reduced-motion\s*:\s*reduce\s*\)/i.test(css);
-    results.push({
-      id:'css-reduced-motion',
-      kind:'declared',
-      status:reduced?'pass':'fail',
-      detail:reduced?'prefers-reduced-motion block present':'No reduced-motion media query',
-    });
+    const css=source(input.css);
+    const focus=/:focus(?:-visible)?(?![\w-])[^{}]*\{/i.test(css);
+    const reduced=/@media\s*\(\s*prefers-reduced-motion\s*:\s*reduce\s*\)\s*\{/i.test(css);
+    candidates.push(
+      {id:'css-focus',kind:'candidate',status:'unknown',measured:{selectorFound:focus},scope:'Inspect keyboard focus in a renderer'},
+      {id:'css-reduced-motion',kind:'candidate',status:'unknown',measured:{queryFound:reduced},scope:'Inspect motion with the preference enabled'},
+    );
     const sizes=collectFontSizesPx(css);
     if(sizes.length) {
-      const minSteps=Number.isFinite(policy.minDistinctFontSizes)?policy.minDistinctFontSizes:3;
+      const minSteps=policy.minDistinctFontSizes;
       candidates.push({
         id:'css-type-scale',
         kind:'candidate',
@@ -153,8 +157,7 @@ export function runDesignSelfCheck(input={}) {
       candidates.push({id:'css-type-scale',kind:'candidate',status:'unknown',detail:'No font-size values found'});
     }
     const spacing=collectSpacingPx(css);
-    const grid=Number.isFinite(policy.spacingGridPx)?policy.spacingGridPx:4;
-    const off=spacing.filter(v=>Math.abs(v%grid)>0.001);
+    const off=spacing.filter(v=>offGrid(v,grid));
     if(spacing.length) {
       candidates.push({
         id:'css-spacing-grid',
@@ -164,17 +167,15 @@ export function runDesignSelfCheck(input={}) {
         scope:'margin/padding/gap px values in supplied CSS only',
       });
     }
-    const varColors=/var\s*\(--[^)]+\)/.test(css);
-    const nakedHex=/(?<!var\()[#][\da-f]{3,8}\b/gi;
-    const hexOutsideRoot=(()=>{
-      const chunks=css.split(/\{[^}]*\}/g);
-      return chunks.some(chunk=>nakedHex.test(chunk));
-    })();
+    const varColors=/var\(\s*--[^)]+\)/i.test(css);
+    const blocks=css.matchAll(/(?:^|[{}])([^{}]*)\{([^{}]*)(?=\})/g);
+    const hexOutsideRoot=Array.from(blocks).some(([,selector,body])=>
+      selector.trim().toLowerCase()!==':root' && /#[\da-f]{3,8}\b/i.test(body));
     candidates.push({
       id:'css-token-indirection',
       kind:'candidate',
-      status:varColors && !hexOutsideRoot?'pass':varColors?'unknown':'unknown',
-      measured:{usesCustomProperties:varColors,hexOutsideDeclarations:hexOutsideRoot},
+      status:varColors && !hexOutsideRoot?'pass':'unknown',
+      measured:{usesCustomProperties:varColors,hexOutsideRoot},
       scope:'Heuristic only; inline styles and preprocessors may bypass this',
     });
   } else if(input.css!==undefined) {
@@ -188,6 +189,6 @@ export function runDesignSelfCheck(input={}) {
     results,
     candidates,
     qualityClaim:false,
-    scope:'Declared tokens and CSS text only; not layout, imagery, branding fit or rendered accessibility certification',
+    scope:'Status covers token import and declared contrast only. CSS hints require review.',
   };
 }

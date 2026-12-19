@@ -1,6 +1,6 @@
 # Related work informing Style Science
 
-The October 10 follow-on [mathematical research plan](https://github.com/jongos/style-science/blob/main/evaluation/MATHEMATICAL-RESEARCH-PLAN.md)
+See the [active roadmap](https://github.com/jongos/style-science/blob/main/ROADMAP.md) for current priorities. The archived [mathematical research plan](https://github.com/jongos/style-science/blob/main/evaluation/MATHEMATICAL-RESEARCH-PLAN.md)
 connects constraint solving, color perception and interaction models. Its first
 [bounded conflict/repair experiment](https://github.com/jongos/style-science/blob/main/evaluation/constraint-repair/README.md) retains
 an experimental finite-domain helper after synthetic comparisons. It does not

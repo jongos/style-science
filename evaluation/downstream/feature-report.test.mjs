@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+test('feature ablation keeps evidence classes and input bindings separate',async()=>{
+  const r=JSON.parse(await readFile(new URL('feature-results.json',import.meta.url),'utf8'));
+  for(const [p,h] of Object.entries(r.inputHashes)) assert.equal(createHash('sha256').update(await readFile(new URL('../../'+p,import.meta.url))).digest('hex'),h,p);
+  assert.equal(r.features.length,3);assert.equal(r.qualityClaim,false);assert.equal(r.providerCalls,0);
+  for(const p of r.protocols) assert.equal(createHash('sha256').update(await readFile(new URL('../../'+p,import.meta.url))).digest('hex'),r.benchmark.protocolHashes[p],p);
+  assert.ok(r.benchmark.renderedComparisonMs>0);
+  assert.equal(r.nativeChecks.length,7);
+  const missing=r.nativeChecks.find(row=>row.variant==='missing-font');
+  assert.equal(missing.packageChecks.find(c=>c.kind==='native-fonts').status,'fail');
+  assert.equal(missing.renderedChecks.find(c=>c.kind==='native-pagination').status,'unknown');
+  assert.equal(r.nativeChecks.find(row=>row.variant==='long-content').renderedChecks[0].status,'fail');
+  for(const medium of ['html','native']) assert.ok(r.benchmark.renderers[medium].version);
+  assert.equal(r.measurementClasses.humanVisualOrTaskAssessments,'not collected');
+  assert.equal(r.features[1].conditions.enabled.unknown,12);assert.equal(r.evidence.htmlScreenshots.length,20);
+  assert.ok(r.features[2].rejected.includes('aesthetic'));
+});

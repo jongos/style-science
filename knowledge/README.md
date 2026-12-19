@@ -12,7 +12,7 @@ Migration is incremental: color conversions and palette exploration, typography,
 
 ## Provenance and updates
 
-`upstream-manifest.json` lists each upstream or adapted source with commit, license and SHA-256 pins for vendored bytes. Run `npm run check:upstream` (or `node tools/upstream-drift.mjs`) before releases; pass `--remote` to compare pinned GitHub files when the network is available (see `.github/workflows/upstream-watch.yml`). Nothing in that manifest is copied from third-party skill text; DSH frontend-design patterns informed the drift layout only.
+[The upstream manifest](upstream-manifest.json) distinguishes frozen files and adapted guidance from references that informed the work. Run `npm run check:upstream` to verify local hashes, including licenses and provenance. The [weekly check](../.github/workflows/upstream-watch.yml) runs `npm run check:upstream -- --remote` to compare four public GitHub files at fixed commits. A failed download needs investigation separately from a changed hash. This checks integrity at the reviewed revision and does not look for new releases.
 
 `provenance.json` pins the import commit and inventory hash. The original upstream revision was not recorded and the source included development changes, so it remains explicitly unknown. The imported bytes are reproducible from Style Science commit `443f60c05385284548369057fa10fd4e9f1450a9`; this is not a Dazzler release identifier.
 
@@ -26,4 +26,9 @@ Pass the directory that contains `references/`. The report distinguishes exact m
 
 Updates are explicit one-way imports: review the comparison, preserve licenses, record the source commit and hashes of any uncommitted files, replace only approved entries, then regenerate inventory/graph and run conformance tests. Never auto-sync a frozen research input. Retain the prior snapshot through its immutable Git commit.
 
-The full six-class taxonomy proposal is retired. Existing `kind`, evidence status and limitations remain the current distinctions. Additional metadata or a typing ablation requires a concrete feature decision and a specified behavior it could improve or eliminate; imported mixed guidance is not promoted into scientific evidence by adding labels.
+The source library retains its existing `kind`, evidence status and limitations.
+The [six reasoning bases](reasoning-bases.json) apply to individual reasons in
+[decision records](../REASONING.md). They select a review action. For example,
+a speculative design idea calls for a comparison, while a mathematical claim
+requires a linked calculation. These labels never reclassify the frozen library
+or give a preference the authority of a technical requirement.

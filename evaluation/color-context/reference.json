@@ -1,0 +1,17 @@
+{
+  "source": "https://www.danielleszafir.com/colordiff_vis2017.pdf",
+  "doi": "10.1109/TVCG.2017.2744359",
+  "provenance": "Rounded numerical facts transcribed from Tables 1 and 2, PDF pages 5 and 8. Not raw participant data or independently held-out observations.",
+  "points": {
+    "sizes": [0.25, 0.5, 0.75, 1, 1.5, 2],
+    "L": [8.37, 6.74, 5.75, 5.75, 6.08, 5.47],
+    "a": [16.11, 9.98, 8.52, 7.81, 6.87, 6.84],
+    "b": [19.46, 13.34, 11.35, 10.03, 8.97, 7.99]
+  },
+  "long-lines": {
+    "sizes": [0.05, 0.1, 0.15, 0.25, 0.3, 0.35],
+    "L": [15.35, 11.98, 8.69, 7.74, 7.23, 6.92],
+    "a": [13.92, 11.57, 10.28, 9.39, 8.15, 7.79],
+    "b": [19.47, 16.15, 15.17, 13.75, 12.43, 11.05]
+  }
+}

@@ -2,7 +2,7 @@
 import hashlib
 import json
 
-KINDS = ['font-face-loaded', 'scroll-containment', 'focus-target', 'focus-outline', 'center-hit-target', 'native-title', 'native-headings', 'native-fonts', 'native-page-geometry', 'native-table-bounds', 'native-pagination']
+KINDS = ['font-face-loaded', 'font-rendered-family', 'text-clip', 'control-state', 'scroll-containment', 'focus-target', 'focus-outline', 'center-hit-target', 'native-title', 'native-headings', 'native-fonts', 'native-page-geometry', 'native-table-bounds', 'native-pagination', 'native-rendered-page-count']
 
 
 def canonical(value):
@@ -23,13 +23,19 @@ def inspection_fingerprint(plan):
     return hashlib.sha256(canonical(plan).encode()).hexdigest()
 
 
-def inspect_value(kind, facts):
+def inspect_value(kind, facts, expected=None):
     if not isinstance(facts, dict) or facts.get('unknown'):
         return 'unknown'
     def binary(*keys):
         return ('pass' if all(facts[k] for k in keys) else 'fail') if all(type(facts.get(k)) is bool for k in keys) else 'unknown'
     if kind == 'font-face-loaded':
         return binary('declared', 'loaded')
+    if kind == 'font-rendered-family':
+        return binary('hasGlyphs', 'expectedFamilyOnly')
+    if kind == 'text-clip':
+        return binary('hasText', 'contained')
+    if kind == 'control-state':
+        return binary('matchesExpected')
     if kind == 'focus-target':
         return binary('focused', 'enabled')
     if kind == 'focus-outline':
@@ -42,6 +48,11 @@ def inspect_value(kind, facts):
         return 'pass' if facts['scrollWidth'] <= facts['clientWidth'] and facts['scrollHeight'] <= facts['clientHeight'] else 'fail'
     if kind == 'native-pagination':
         return 'unknown'
+    if kind == 'native-rendered-page-count':
+        import re
+        if not isinstance(expected, str) or not re.fullmatch(r'[1-9][0-9]{0,2}', expected) or type(facts.get('pageCount')) is not int or not 1 <= facts['pageCount'] <= 200 or not isinstance(facts.get('renderedSha256'), str) or not re.fullmatch(r'[a-f0-9]{64}', facts['renderedSha256']):
+            return 'unknown'
+        return 'pass' if facts['pageCount'] <= int(expected) else 'fail'
     if kind.startswith('native-'):
         return binary('valid')
     return 'unknown'
@@ -52,7 +63,7 @@ def verify_inspection(plan, snapshot):
     bound = isinstance(snapshot, dict) and snapshot.get('planHash') == stamp and snapshot.get('artifactSha256') == plan['artifactSha256'] and canonical(snapshot.get('environment')) == canonical(plan['environment']) and canonical(snapshot.get('renderer')) == canonical(plan['renderer']) and snapshot.get('settled') is True
     results = []
     for c in plan['checks']:
-        source = 'package' if c['kind'].startswith('native-') else 'rendered'
+        source = 'package' if c['kind'].startswith('native-') and not c['kind'].startswith('native-rendered-') else 'rendered'
         observation = (snapshot or {}).get('observations', {}).get(c['id'], {})
-        results.append(dict(id=c['id'], kind=c['kind'], status=inspect_value(c['kind'], observation.get('facts')) if bound and observation.get('source') == source else 'unknown', source=source))
+        results.append(dict(id=c['id'], kind=c['kind'], status=inspect_value(c['kind'], observation.get('facts'), c.get('expected')) if bound and observation.get('source') == source else 'unknown', source=source))
     return dict(schemaVersion=1, planHash=stamp, status='fail' if any(r['status'] == 'fail' for r in results) else 'pass' if all(r['status'] == 'pass' for r in results) else 'unknown', results=results, qualityClaim=False, coverage='Declared facts only; not complete accessibility, aesthetic quality or native pagination certification')

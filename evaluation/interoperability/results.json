@@ -1,0 +1,35 @@
+{
+  "tool": "@terrazzo/cli",
+  "version": "2.10.0",
+  "validation": "pass",
+  "build": "pass",
+  "sourceHashes": {
+    "tokens.mjs": "38a8e86ee989d827938b8e9d2490ffaa5c7597a2cbcac12a1dc58bde907191db",
+    "tokens.py": "a8ec90aed64a718c6245fcc678f98ecec14baad143ecf6be3fc9f4d4fd7de846",
+    "examples/revision-study.json": "51579d4fdb43647bf8f7dba264213e095ad9ac86b11faab374c24d3c246158c9",
+    "evaluation/interoperability/run.mjs": "0a90c185065abf9199601cb4604ba25918205d048dd39ed80dd388659be70829",
+    "evaluation/interoperability/terrazzo.config.mjs": "fd2353ffead0488252ce8ae8f20280c07e6074f40dee6e70a17fd97bbfce932a",
+    "evaluation/interoperability/package-lock.json": "8b46ebd7ced4414d8e8bf1ea7e43415ded108052a516432aa8fcd5cb9e0912ed"
+  },
+  "warnings": "CamelCase field naming retained deliberately; not validation errors",
+  "tokenCount": 8,
+  "unmapped": [
+    {
+      "field": "arrangement",
+      "value": "stack",
+      "reason": "No mapping in this bounded DTCG adapter"
+    },
+    {
+      "field": "prompt",
+      "value": "Restrained operations interface",
+      "reason": "No mapping in this bounded DTCG adapter"
+    },
+    {
+      "field": "text",
+      "value": "Project status",
+      "reason": "No mapping in this bounded DTCG adapter"
+    }
+  ],
+  "cssSha256": "4306c3a8e79223069e73b66ae65c99ce855c4b8be926776bda3ff248f0021d5e",
+  "qualityClaim": false
+}

@@ -1,0 +1,40 @@
+{
+  "plan": {
+    "schemaVersion": 1, "id": "checkout", "revision": "wrap-v2", "medium": "html",
+    "environments": [
+      {"id": "mobile", "width": 360, "height": 800, "colorScheme": "light"},
+      {"id": "desktop", "width": 1440, "height": 900, "colorScheme": "light"}
+    ],
+    "requirements": [
+      {"id": "fit", "check": "viewport-overflow"},
+      {"id": "total", "check": "visible-text", "selector": ".total", "text": "USD 12,490.00"}
+    ]
+  },
+  "current": {"checkout.css": "wrap-v2", "cart": "long-total-v1"},
+  "decision": {
+    "schemaVersion": 1,
+    "planHash": "c589afde8c6294d02d9bdce40de4029b6a17b885e58f4793be29c8f68e9b30e3",
+    "observedDependencies": {"checkout.css": "wrap-v2", "cart": "long-total-v1"},
+    "decision": "Allow the pay button to wrap below the amount.",
+    "intent": "Keep the entire amount visible on a narrow phone without shrinking the type.",
+    "alternatives": ["Keep the single row.", "Reduce the amount to 14px."],
+    "reasons": [
+      {"basis": "mathematical-constraint", "claim": "The document should have zero horizontal overflow.", "source": "knowledge/registry.json#viewport-overflow", "scope": "360 and 1440 CSS pixel viewports", "requirement": "fit"},
+      {"basis": "contextual-judgment", "claim": "Keeping the amount intact matters more than keeping a single row.", "source": "Synthetic checkout brief", "scope": "Payment confirmation", "requirement": "total"}
+    ],
+    "uncertainty": "Document width and text presence cannot establish whether the button covers the amount.",
+    "reconsiderWhen": "Repeat the overlap and visibility checks if the label, font or currency changes."
+  },
+  "snapshots": [
+    {
+      "planHash": "c589afde8c6294d02d9bdce40de4029b6a17b885e58f4793be29c8f68e9b30e3",
+      "environment": {"id": "mobile", "width": 360, "height": 800, "colorScheme": "light"},
+      "measurements": {"fit": {"scrollWidth": 360, "clientWidth": 360}, "total": {"visible": true, "text": "USD 12,490.00"}}
+    },
+    {
+      "planHash": "c589afde8c6294d02d9bdce40de4029b6a17b885e58f4793be29c8f68e9b30e3",
+      "environment": {"id": "desktop", "width": 1440, "height": 900, "colorScheme": "light"},
+      "measurements": {"fit": {"scrollWidth": 1440, "clientWidth": 1440}, "total": {"visible": true, "text": "USD 12,490.00"}}
+    }
+  ]
+}

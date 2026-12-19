@@ -18,9 +18,14 @@
         {
           "path": "knowledge/provenance.json",
           "sha256": "1184521dcb4e8161f66038846814597af83d6bb71f9c183995887ec531986f09"
+        },
+        {
+          "path": "knowledge/LICENSE.txt",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
         }
       ],
-      "driftScript": "node tools/knowledge-drift.mjs <dazzler-references-dir>"
+      "driftScript": "node tools/knowledge-drift.mjs <dazzler-references-dir>",
+      "licenseFile": "knowledge/LICENSE.txt"
     },
     {
       "id": "hue3-palettes",
@@ -33,6 +38,10 @@
         {
           "path": "knowledge/library/color-palettes.json",
           "sha256": "50f2b6176886721743a16945259a966dcc8ac0a7ada17a582a9ca371a0e7640e"
+        },
+        {
+          "path": "knowledge/library/hue3-LICENSE.txt",
+          "sha256": "4f40a8c5fb006c879297e9a497e1d86fdbe9daf036aed61bad44920181fb7d9f"
         }
       ],
       "remotePins": []
@@ -50,6 +59,10 @@
         {
           "path": "knowledge/library/deslop-provenance.json",
           "sha256": "c912fad300cf9be29d7ab496af3d5d2555c610d271128a1b6e78931e33ac5903"
+        },
+        {
+          "path": "knowledge/library/deslop-LICENSE.txt",
+          "sha256": "a6735e3815503be2fc1ae4813758cb3d0c24a5309df508309ce180cf5a4ead58"
         }
       ],
       "remotePins": [
@@ -77,6 +90,10 @@
         {
           "path": "knowledge/library/bolder-provenance.json",
           "sha256": "7183655e768f2779fbc7a381b72edb7a558816ab982f17ac61b0362331b5df23"
+        },
+        {
+          "path": "knowledge/library/bolder-LICENSE.txt",
+          "sha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812"
         }
       ],
       "remotePins": [
@@ -99,6 +116,10 @@
         {
           "path": "knowledge/library/editorial-provenance.json",
           "sha256": "62c94ea2a441ca8117baceefc270f974c405c8685740faec4e640bcb8778608f"
+        },
+        {
+          "path": "knowledge/library/editorial-LICENSE.txt",
+          "sha256": "b7a7fe370cc4c9e974528c7cea7841cf8ac886bc9ed947edb11b289441fba4a8"
         }
       ],
       "remotePins": [

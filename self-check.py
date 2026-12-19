@@ -6,6 +6,7 @@ import re
 import sys
 from pathlib import Path
 
+from gdc import contrast
 from tokens import import_tokens
 
 DEFAULT_POLICY = {
@@ -25,61 +26,66 @@ def _hex6(value):
     return isinstance(value, str) and re.fullmatch(r"#[0-9a-fA-F]{6}", value)
 
 
-def _parse_px(value):
-    if not isinstance(value, str):
-        return None
-    match = re.fullmatch(r"([\d.]+)px", value.strip(), re.I)
-    return float(match.group(1)) if match else None
+def _positive(value):
+    return type(value) in (int, float) and 0 < value <= sys.float_info.max
 
 
-def _parse_rem(value, root_px=16.0):
-    if not isinstance(value, str):
-        return None
-    match = re.fullmatch(r"([\d.]+)rem", value.strip(), re.I)
-    return float(match.group(1)) * root_px if match else None
+def _valid_ratio(value):
+    return _positive(value) and 1 <= value <= 21
+
+
+def _off_grid(value, grid):
+    remainder = abs(math.fmod(value, grid))
+    return min(remainder, grid - remainder) > 0.001
+
+
+def _validate(payload):
+    policy = payload.get("policy", {})
+    if not isinstance(policy, dict):
+        raise ValueError("Invalid policy")
+    for key, value in policy.items():
+        if (key not in DEFAULT_POLICY or not _positive(value)
+                or (key.startswith("contrast") and not _valid_ratio(value))
+                or (key == "minDistinctFontSizes" and (value > 2**53 - 1 or value % 1))):
+            raise ValueError("Invalid policy " + key)
+    pairs = payload.get("contrastPairs", [])
+    if not isinstance(pairs, list):
+        raise ValueError("Invalid contrastPairs")
+    for pair in pairs:
+        if (not isinstance(pair, dict)
+                or ("minRatio" in pair and not _valid_ratio(pair["minRatio"]))
+                or ("largeText" in pair and not isinstance(pair["largeText"], bool))
+                or ("fontSizePx" in pair and not _positive(pair["fontSizePx"]))):
+            raise ValueError("Invalid contrast pair")
+    return {**DEFAULT_POLICY, **policy}
+
+
+def _source(css):
+    if not isinstance(css, str):
+        return ""
+    return re.sub(r"""/\*[\s\S]*?(?:\*/|$)|"(?:\\.|[^"\\])*(?:"|$)|'(?:\\.|[^'\\])*(?:'|$)""", " ", css)
 
 
 def collect_font_sizes_px(css, root_px=16.0):
-    if not isinstance(css, str) or not css.strip():
-        return []
     out = set()
-    for match in re.finditer(r"font-size\s*:\s*([^;}{]+)", css, re.I):
-        token = match.group(1).strip().split()[0]
-        px = _parse_px(token)
-        if px is None:
-            px = _parse_rem(token, root_px)
-        if px is not None and math.isfinite(px):
-            out.add(round(px, 3))
+    sizes = r"(?:^|[;{])\s*font-size\s*:\s*(\d*\.?\d+)(px|rem)\s*(?:!important\s*)?(?=[;}]|$)"
+    for match in re.finditer(sizes, _source(css), re.I | re.ASCII):
+        px = float(match[1]) * (root_px if match[2].lower() == "rem" else 1)
+        if _positive(px):
+            out.add(px)
     return sorted(out)
 
 
 def collect_spacing_px(css):
-    if not isinstance(css, str) or not css.strip():
-        return []
     out = []
-    for match in re.finditer(
-        r"(?:margin|padding|gap|row-gap|column-gap)(?:-[a-z]+)?\s*:\s*([^;}{]+)", css, re.I
-    ):
-        for part in match.group(1).split():
-            px = _parse_px(part)
-            if px is not None:
-                out.append(px)
+    props = (r"(?:^|[;{])\s*(?:(?:margin|padding)(?:-(?:top|bottom|left|right|inline|block))?"
+             r"|(?:row-|column-)?gap)\s*:\s*([^;}{]+)")
+    for match in re.finditer(props, _source(css), re.I | re.ASCII):
+        for part in re.sub(r"!important\s*$", "", match[1], flags=re.I).split():
+            px = re.fullmatch(r"(-?\d*\.?\d+)px", part, re.I | re.ASCII)
+            if px and math.isfinite(float(px[1])):
+                out.append(float(px[1]))
     return out
-
-
-def contrast(a, b):
-    def luminance(hex_color):
-        if not re.fullmatch(r"#[0-9a-fA-F]{6}", hex_color):
-            raise ValueError("Opaque sRGB hex required")
-        comps = [int(hex_color[i : i + 2], 16) / 255 for i in (1, 3, 5)]
-        linear = [
-            v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in comps
-        ]
-        return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2]
-
-    lighter = max(luminance(a), luminance(b))
-    darker = min(luminance(a), luminance(b))
-    return (lighter + 0.05) / (darker + 0.05)
 
 
 def _status_from(results):
@@ -92,12 +98,10 @@ def _status_from(results):
     return "unknown"
 
 
-def run_design_self_check(input_payload=None):
-    if input_payload is None:
-        input_payload = {}
+def run_design_self_check(input_payload):
     if not isinstance(input_payload, dict):
         raise ValueError("Input must be an object")
-    policy = {**DEFAULT_POLICY, **(input_payload.get("policy") or {})}
+    policy = _validate(input_payload)
     results = []
     candidates = []
 
@@ -134,7 +138,7 @@ def run_design_self_check(input_payload=None):
             and t["value"].get("unit") == "rem"
         ]
         grid = policy["spacingGridPx"]
-        off = [v for v in px_vals if abs(v % grid) > 0.001]
+        off = [v for v in px_vals if _off_grid(v, grid)]
         if px_vals:
             candidates.append(
                 {
@@ -202,7 +206,7 @@ def run_design_self_check(input_payload=None):
                     "kind": "declared",
                     "check": "contrast",
                     "status": "pass" if ratio >= minimum else "fail",
-                    "ratio": round(ratio, 2),
+                    "ratio": math.floor(ratio * 100 + 0.5) / 100,
                     "required": minimum,
                     "foreground": pair["foreground"].lower(),
                     "background": pair["background"].lower(),
@@ -211,37 +215,15 @@ def run_design_self_check(input_payload=None):
 
     css = input_payload.get("css")
     if isinstance(css, str) and css.strip():
-        focus_visible = ":focus-visible" in css
-        focus_styled = bool(
-            re.search(r":focus\b[^}{]*\{[^}]*\b(outline|box-shadow)\b", css, re.I | re.S)
-        )
-        results.append(
-            {
-                "id": "css-focus",
-                "kind": "declared",
-                "status": "pass" if focus_visible or focus_styled else "fail",
-                "detail": (
-                    ":focus-visible present"
-                    if focus_visible
-                    else ":focus styles present"
-                    if focus_styled
-                    else "No focus-visible or focus outline/box-shadow found"
-                ),
-            }
-        )
-        reduced = bool(
-            re.search(r"@media\s*\(\s*prefers-reduced-motion\s*:\s*reduce\s*\)", css, re.I)
-        )
-        results.append(
-            {
-                "id": "css-reduced-motion",
-                "kind": "declared",
-                "status": "pass" if reduced else "fail",
-                "detail": "prefers-reduced-motion block present"
-                if reduced
-                else "No reduced-motion media query",
-            }
-        )
+        css = _source(css)
+        focus = bool(re.search(r":focus(?:-visible)?(?![\w-])[^{}]*\{", css, re.I | re.ASCII))
+        reduced = bool(re.search(r"@media\s*\(\s*prefers-reduced-motion\s*:\s*reduce\s*\)\s*\{", css, re.I))
+        candidates.extend([
+            {"id": "css-focus", "kind": "candidate", "status": "unknown",
+             "measured": {"selectorFound": focus}, "scope": "Inspect keyboard focus in a renderer"},
+            {"id": "css-reduced-motion", "kind": "candidate", "status": "unknown",
+             "measured": {"queryFound": reduced}, "scope": "Inspect motion with the preference enabled"},
+        ])
         sizes = collect_font_sizes_px(css)
         min_steps = policy["minDistinctFontSizes"]
         if sizes:
@@ -265,7 +247,7 @@ def run_design_self_check(input_payload=None):
             )
         spacing = collect_spacing_px(css)
         grid = policy["spacingGridPx"]
-        off = [v for v in spacing if abs(v % grid) > 0.001]
+        off = [v for v in spacing if _off_grid(v, grid)]
         if spacing:
             candidates.append(
                 {
@@ -281,19 +263,22 @@ def run_design_self_check(input_payload=None):
                     "scope": "margin/padding/gap px values in supplied CSS only",
                 }
             )
-        var_colors = bool(re.search(r"var\s*\(--[^)]+\)", css))
-        chunks = re.split(r"\{[^}]*\}", css)
-        hex_outside = any(re.search(r"#[0-9a-fA-F]{3,8}\b", chunk) for chunk in chunks)
+        var_colors = bool(re.search(r"var\(\s*--[^)]+\)", css, re.I))
+        blocks = re.finditer(r"(?:^|[{}])([^{}]*)\{([^{}]*)(?=\})", css)
+        hex_outside = any(
+            block[1].strip().lower() != ":root" and re.search(r"#[0-9a-fA-F]{3,8}\b", block[2], re.ASCII)
+            for block in blocks
+        )
         candidates.append(
             {
                 "id": "css-token-indirection",
                 "kind": "candidate",
                 "status": "pass" if var_colors and not hex_outside else "unknown",
-                "measured": {"usesCustomProperties": var_colors, "hexOutsideDeclarations": hex_outside},
+                "measured": {"usesCustomProperties": var_colors, "hexOutsideRoot": hex_outside},
                 "scope": "Heuristic only; inline styles and preprocessors may bypass this",
             }
         )
-    elif css is not None:
+    elif "css" in input_payload:
         results.append(
             {
                 "id": "css-source",
@@ -310,7 +295,7 @@ def run_design_self_check(input_payload=None):
         "results": results,
         "candidates": candidates,
         "qualityClaim": False,
-        "scope": "Declared tokens and CSS text only; not layout, imagery, branding fit or rendered accessibility certification",
+        "scope": "Status covers token import and declared contrast only. CSS hints require review.",
     }
 
 

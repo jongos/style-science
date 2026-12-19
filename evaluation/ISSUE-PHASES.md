@@ -1,7 +1,7 @@
 # Three-phase issue review
 
 Historical local milestone. The counts and publication boundaries below describe
-that earlier working tree, not the current release. See [Release Roadmap](RELEASE-ROADMAP.md)
+that earlier working tree, not the current release. See [Style Science roadmap](../ROADMAP.md)
 for the current retain/defer decisions and separate core/research validation.
 
 This pass prioritizes trustworthy evidence before new capabilities. Everything below is local, offline work using synthetic fixtures or already-retained public-project evidence. It does not update Dazzler or its installed skill.

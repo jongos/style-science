@@ -11,6 +11,15 @@ test('inspection scope binds artifact, plan, renderer, environment, state and se
   assert.equal(inspectValue('native-pagination',{valid:true}),'unknown');
   assert.equal(inspectValue('scroll-containment',{scrollWidth:101,clientWidth:100,scrollHeight:30,clientHeight:30}),'fail');
 });
+
+test('new bounded instruments reject missing or malformed measurements in both consumers',()=>{
+  const cases=[['font-rendered-family',{hasGlyphs:true,expectedFamilyOnly:true}],['font-rendered-family',{hasGlyphs:true,expectedFamilyOnly:false}],['font-rendered-family',{hasGlyphs:true}],['text-clip',{hasText:true,contained:true}],['text-clip',{hasText:true,contained:false}],['text-clip',{hasText:true,contained:1}],['control-state',{matchesExpected:true}],['control-state',{matchesExpected:false}],['control-state',{unknown:'unsupported'}],['native-rendered-page-count',{pageCount:1,renderedSha256:'a'.repeat(64)},'2'],['native-rendered-page-count',{pageCount:3,renderedSha256:'a'.repeat(64)},'2'],['native-rendered-page-count',{pageCount:1},'2']];
+  const reports=cases.map(c=>inspectValue(...c));
+  assert.deepEqual(reports,['pass','fail','unknown','pass','fail','unknown','pass','fail','unknown','pass','fail','unknown']);
+  const run=spawnSync(resolvePython(),['-c','import json,sys; from inspection import inspect_value; print(json.dumps([inspect_value(*c) for c in json.load(sys.stdin)]))'],{encoding:'utf8',input:JSON.stringify(cases)});
+  assert.equal(run.status,0,run.stderr);assert.deepEqual(JSON.parse(run.stdout),reports);
+  for(const expected of [2,'2\n',null]) assert.equal(inspectValue('native-rendered-page-count',{pageCount:1,renderedSha256:'a'.repeat(64)},expected),'unknown');
+});
 test('original DOCX package cases retain native facts and JS/Python verification parity',()=>{
   const source="import json,hashlib\nfrom evaluation.native_fixtures import native_fixture\nfrom docx_adapter import capture_docx\nfrom inspection import verify_inspection\nrows=[]\nfor variant in ['normal','missing-title','heading-jump','missing-font','wide-table','bad-page','long-content']:\n data=native_fixture(variant)\n p=dict(schemaVersion=1,artifactSha256=hashlib.sha256(data).hexdigest(),environment=dict(medium='docx',width=816,height=1056,theme='light',state='saved'),renderer=dict(name='ooxml-package',version='1'),checks=[dict(id=k,kind=k) for k in ['native-title','native-headings','native-fonts','native-page-geometry','native-table-bounds','native-pagination']])\n s=capture_docx(data,p,['Inter'])\n rows.append(dict(variant=variant,plan=p,snapshot=s,report=verify_inspection(p,s)))\nprint(json.dumps(rows))";
   const run=spawnSync(resolvePython(),['-X','utf8','-c',source],{encoding:'utf8'});

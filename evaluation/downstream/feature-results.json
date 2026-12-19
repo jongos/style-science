@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "sourceStatus": "explicit-working-tree",
+  "inputHashes": {
+    "evaluation/host-heldout/results.json": "2abe608bcaf3bc0155d32fd1146d6c9110f21d1fbb6e328bc2c0df06e846db53",
+    "evaluation/downstream/results.json": "9b24afec9948f0e43c678ab8d6321bacfe0dea8af3fd8110b077f01d80218747",
+    "evaluation/native-rendered/results.json": "92bcf1ffe2e5911cc1cbce7d28c910251308aa9210352f6f3beb31e8f61d2bfc"
+  },
+  "protocols": [
+    "evaluation/protocol.json",
+    "evaluation/downstream/PROTOCOL.md",
+    "evaluation/host-heldout/PROTOCOL.md"
+  ],
+  "benchmark": {
+    "protocolHashes": {
+      "evaluation/protocol.json": "e20d7a4d94a64de2deb9b63176353f7ecfcc4f7d82c62e932906cc091773b551",
+      "evaluation/downstream/PROTOCOL.md": "0d7a81fe2c4fad2d7ef07ac4cf392cd9caeb3b620bd962eaa5615c74bed3d39b",
+      "evaluation/host-heldout/PROTOCOL.md": "ced1aa7732d91944c7387437bf2cfd1ed610877fad5b19f77d1f382c3f932f10"
+    },
+    "renderers": {
+      "html": {
+        "name": "chromium",
+        "version": "159.0.8154.58"
+      },
+      "native": {
+        "name": "libreoffice-pdf",
+        "version": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb"
+      }
+    },
+    "budgets": {
+      "generationCalls": 0,
+      "revisionCalls": 0,
+      "maximumSelections": 3
+    },
+    "renderedComparisonMs": 12753.4043,
+    "scope": "Offline synthetic comparison only"
+  },
+  "nativeChecks": [
+    {
+      "variant": "normal",
+      "artifactSha256": "cdb6c0ad86311c194dc1464d0dd9acd0252b14444ea803e009a23e57e196b3ca",
+      "packageChecks": [
+        {
+          "id": "native-title",
+          "kind": "native-title",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-headings",
+          "kind": "native-headings",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-fonts",
+          "kind": "native-fonts",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-page-geometry",
+          "kind": "native-page-geometry",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-table-bounds",
+          "kind": "native-table-bounds",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-pagination",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ],
+      "renderedChecks": [
+        {
+          "id": "page-budget",
+          "kind": "native-rendered-page-count",
+          "status": "pass",
+          "source": "rendered"
+        },
+        {
+          "id": "overflow",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ]
+    },
+    {
+      "variant": "missing-title",
+      "artifactSha256": "b8f705028c9c21e6687fcc10fb6bfb148fb6dc90bc83378c7e7ae90bfed0027c",
+      "packageChecks": [
+        {
+          "id": "native-title",
+          "kind": "native-title",
+          "status": "fail",
+          "source": "package"
+        },
+        {
+          "id": "native-headings",
+          "kind": "native-headings",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-fonts",
+          "kind": "native-fonts",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-page-geometry",
+          "kind": "native-page-geometry",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-table-bounds",
+          "kind": "native-table-bounds",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-pagination",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ],
+      "renderedChecks": [
+        {
+          "id": "page-budget",
+          "kind": "native-rendered-page-count",
+          "status": "pass",
+          "source": "rendered"
+        },
+        {
+          "id": "overflow",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ]
+    },
+    {
+      "variant": "heading-jump",
+      "artifactSha256": "15c287a5f37a79b35a8a926e24e3a7a7949ff92b7da6f7fe85a46f28e8eee7e5",
+      "packageChecks": [
+        {
+          "id": "native-title",
+          "kind": "native-title",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-headings",
+          "kind": "native-headings",
+          "status": "fail",
+          "source": "package"
+        },
+        {
+          "id": "native-fonts",
+          "kind": "native-fonts",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-page-geometry",
+          "kind": "native-page-geometry",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-table-bounds",
+          "kind": "native-table-bounds",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-pagination",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ],
+      "renderedChecks": [
+        {
+          "id": "page-budget",
+          "kind": "native-rendered-page-count",
+          "status": "pass",
+          "source": "rendered"
+        },
+        {
+          "id": "overflow",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ]
+    },
+    {
+      "variant": "missing-font",
+      "artifactSha256": "f1be5e9a2d6511799c390179d7c851221eb6b26eae6b9a1a59f7f9f91da3565c",
+      "packageChecks": [
+        {
+          "id": "native-title",
+          "kind": "native-title",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-headings",
+          "kind": "native-headings",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-fonts",
+          "kind": "native-fonts",
+          "status": "fail",
+          "source": "package"
+        },
+        {
+          "id": "native-page-geometry",
+          "kind": "native-page-geometry",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-table-bounds",
+          "kind": "native-table-bounds",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-pagination",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ],
+      "renderedChecks": [
+        {
+          "id": "page-budget",
+          "kind": "native-rendered-page-count",
+          "status": "pass",
+          "source": "rendered"
+        },
+        {
+          "id": "overflow",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ]
+    },
+    {
+      "variant": "wide-table",
+      "artifactSha256": "3fc9022fb10393ed01ee54a53f7d4adb86cc02e8b06889f49cb6a90848417c76",
+      "packageChecks": [
+        {
+          "id": "native-title",
+          "kind": "native-title",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-headings",
+          "kind": "native-headings",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-fonts",
+          "kind": "native-fonts",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-page-geometry",
+          "kind": "native-page-geometry",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-table-bounds",
+          "kind": "native-table-bounds",
+          "status": "fail",
+          "source": "package"
+        },
+        {
+          "id": "native-pagination",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ],
+      "renderedChecks": [
+        {
+          "id": "page-budget",
+          "kind": "native-rendered-page-count",
+          "status": "pass",
+          "source": "rendered"
+        },
+        {
+          "id": "overflow",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ]
+    },
+    {
+      "variant": "bad-page",
+      "artifactSha256": "d73a277860c3e28f696df0991896963fa30737ac2ee727bdfaa4a348cd63da52",
+      "packageChecks": [
+        {
+          "id": "native-title",
+          "kind": "native-title",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-headings",
+          "kind": "native-headings",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-fonts",
+          "kind": "native-fonts",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-page-geometry",
+          "kind": "native-page-geometry",
+          "status": "fail",
+          "source": "package"
+        },
+        {
+          "id": "native-table-bounds",
+          "kind": "native-table-bounds",
+          "status": "fail",
+          "source": "package"
+        },
+        {
+          "id": "native-pagination",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ],
+      "renderedChecks": [
+        {
+          "id": "page-budget",
+          "kind": "native-rendered-page-count",
+          "status": "pass",
+          "source": "rendered"
+        },
+        {
+          "id": "overflow",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ]
+    },
+    {
+      "variant": "long-content",
+      "artifactSha256": "2c53b81bf544a7404ccf4cd6f0556f0e5c0b8b8a8cd33b850e05b3150f7dcce8",
+      "packageChecks": [
+        {
+          "id": "native-title",
+          "kind": "native-title",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-headings",
+          "kind": "native-headings",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-fonts",
+          "kind": "native-fonts",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-page-geometry",
+          "kind": "native-page-geometry",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-table-bounds",
+          "kind": "native-table-bounds",
+          "status": "pass",
+          "source": "package"
+        },
+        {
+          "id": "native-pagination",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ],
+      "renderedChecks": [
+        {
+          "id": "page-budget",
+          "kind": "native-rendered-page-count",
+          "status": "fail",
+          "source": "rendered"
+        },
+        {
+          "id": "overflow",
+          "kind": "native-pagination",
+          "status": "unknown",
+          "source": "package"
+        }
+      ]
+    }
+  ],
+  "host": {
+    "revision": "314b26efe9698d27744b8fcb998a0b716ef13057",
+    "helperSha256": "5ed4f6b1b21aae5d9020967ef07513146c1057024ae1c9b7c82f193be2a84047",
+    "indexSha256": "90a4143f14a7240afe82b3dc05dad91a142c5490416b9e3b701c8767df83a618",
+    "modified": false
+  },
+  "model": null,
+  "generationPrompt": null,
+  "providerCalls": 0,
+  "providerCost": 0,
+  "features": [
+    {
+      "feature": "retrieval",
+      "conditions": {
+        "baseline": {
+          "violatingBriefs": 15,
+          "unverifiedBriefs": 3,
+          "emptyBriefs": 12,
+          "missedFeasibleBriefs": 6,
+          "noFit": 12,
+          "unknown": 0,
+          "totalLatencyMs": 257.9527999041602
+        },
+        "filter": {
+          "violatingBriefs": 0,
+          "unverifiedBriefs": 0,
+          "emptyBriefs": 24,
+          "missedFeasibleBriefs": 9,
+          "noFit": 24,
+          "unknown": 0,
+          "totalLatencyMs": 258.3063999041599
+        },
+        "retrieval": {
+          "violatingBriefs": 0,
+          "unverifiedBriefs": 0,
+          "emptyBriefs": 15,
+          "missedFeasibleBriefs": 0,
+          "noFit": 10,
+          "unknown": 5,
+          "totalLatencyMs": 68.40439999999995
+        }
+      },
+      "decision": "retain-for-research",
+      "criterion": "Zero incompatible or unknown selections, plus feasible recovery beyond post-filtering"
+    },
+    {
+      "feature": "verification",
+      "conditions": {
+        "disabled": {
+          "scope": "no instrument observations; not a measured host-agent baseline",
+          "detectedDefects": 0,
+          "unmeasuredDefects": 12
+        },
+        "enabled": {
+          "injectedDefects": 12,
+          "detectedDefects": 12,
+          "missedDefects": 0,
+          "falseAlarms": 0,
+          "unknown": 12
+        }
+      },
+      "decision": "retain-bounded-instruments",
+      "criterion": "All prespecified positive, negative and unsupported fixtures; no false passes"
+    },
+    {
+      "feature": "candidate-comparison",
+      "conditions": {
+        "disabled": {
+          "scope": "no automatic ordering"
+        },
+        "enabled": [
+          {
+            "expected": "improved",
+            "result": {
+              "lower": 3,
+              "upper": 7,
+              "status": "improved"
+            }
+          },
+          {
+            "expected": "worsened",
+            "result": {
+              "lower": -7,
+              "upper": -3,
+              "status": "worsened"
+            }
+          },
+          {
+            "expected": "inconclusive",
+            "result": {
+              "lower": -5,
+              "upper": 5,
+              "status": "inconclusive"
+            }
+          }
+        ]
+      },
+      "decision": "retain-bounded-effects-only",
+      "rejected": "automatic overall aesthetic ranking",
+      "criterion": "Separate improved, worsened and inconclusive intervals"
+    }
+  ],
+  "evidence": {
+    "htmlDirectory": "dist/downstream-1797669476740/",
+    "htmlScreenshots": [
+      "screenshots/normal-390.png",
+      "screenshots/missing-font-390.png",
+      "screenshots/long-localized-390.png",
+      "screenshots/overlay-390.png",
+      "screenshots/hidden-focus-390.png",
+      "screenshots/expanded-390.png",
+      "screenshots/error-390.png",
+      "screenshots/loading-390.png",
+      "screenshots/animated-390.png",
+      "screenshots/shadow-focus-390.png",
+      "screenshots/normal-1280.png",
+      "screenshots/missing-font-1280.png",
+      "screenshots/long-localized-1280.png",
+      "screenshots/overlay-1280.png",
+      "screenshots/hidden-focus-1280.png",
+      "screenshots/expanded-1280.png",
+      "screenshots/error-1280.png",
+      "screenshots/loading-1280.png",
+      "screenshots/animated-1280.png",
+      "screenshots/shadow-focus-1280.png"
+    ],
+    "nativeDirectory": "dist/native-rendered-1797664493791212500",
+    "nativeArtifacts": [
+      {
+        "docx": "normal.docx",
+        "pdf": "normal.pdf"
+      },
+      {
+        "docx": "missing-title.docx",
+        "pdf": "missing-title.pdf"
+      },
+      {
+        "docx": "heading-jump.docx",
+        "pdf": "heading-jump.pdf"
+      },
+      {
+        "docx": "missing-font.docx",
+        "pdf": "missing-font.pdf"
+      },
+      {
+        "docx": "wide-table.docx",
+        "pdf": "wide-table.pdf"
+      },
+      {
+        "docx": "bad-page.docx",
+        "pdf": "bad-page.pdf"
+      },
+      {
+        "docx": "long-content.docx",
+        "pdf": "long-content.pdf"
+      }
+    ]
+  },
+  "measurementClasses": {
+    "deterministic": "measured synthetic fixtures",
+    "modelJudgments": "not collected",
+    "humanVisualOrTaskAssessments": "not collected"
+  },
+  "limitations": [
+    "Not the complete Dazzler agent or a matched generation trial",
+    "Null model/prompt means absent, not release-eligible inference",
+    "Runtime and retrieval timing exclude generation, rendering comparisons across hosts and human task time",
+    "Authored holdouts share corpus vocabulary; not independent population evidence",
+    "Native PDF counts do not certify content overflow or Microsoft Word"
+  ],
+  "qualityClaim": false
+}

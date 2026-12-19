@@ -1,7 +1,12 @@
 # Upgrade by capability, not by directory
 
+The current core correction counts bounded plan text in Unicode code points (maximum 4,000), rejects unpaired surrogates, and applies the same ECMAScript whitespace folding in both consumers. Visible-text matching preserves leading/trailing spaces after folding. Snapshot environments must match by typed canonical values: boolean `true` cannot stand in for numeric width `1`. These changes correct cross-runtime disagreements; re-evaluate affected observations rather than carrying forward an older pass. Downstream copies stay pinned until explicitly upgraded.
+
 The `gdc-core` profile exposes consumer contract 1.0.0, plan schema 1 and the
-existing core, decision and canvas modules. Minimum runtimes remain Node 22 and
+core, decision and canvas modules. New builds also advertise the optional
+[`reasoning` module](REASONING.md) with check `design-decision-review` and
+`schemas.designDecision` version 1. Negotiate it before use. The existing
+v0.3.0 preview does not provide it. Minimum runtimes remain Node 22 and
 Python 3.10. Renderer libraries stay host-provided. Research APIs are not declared
 stable simply because their files exist locally.
 

@@ -1,0 +1,13 @@
+{
+  "foreground": {"type": "color"},
+  "background": {"type": "color"},
+  "accent": {"type": "color"},
+  "fontFamily": {"type": "text", "max": 80},
+  "fontSizePx": {"type": "integer", "min": 8, "max": 72},
+  "lineHeightPercent": {"type": "integer", "min": 100, "max": 220},
+  "gapPx": {"type": "integer", "min": 0, "max": 96},
+  "radiusPx": {"type": "integer", "min": 0, "max": 32},
+  "arrangement": {"type": "enum", "values": ["stack", "split", "grid", "table"]},
+  "prompt": {"type": "text", "max": 500},
+  "text": {"type": "text", "max": 2000}
+}

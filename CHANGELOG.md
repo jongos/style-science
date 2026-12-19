@@ -1,9 +1,25 @@
 # Changelog
 
-## Unreleased - Provenance manifest and design self-check
+## Unreleased - Design self-check and upstream verification
 
-- Added `knowledge/upstream-manifest.json`, `tools/upstream-drift.mjs`, and CI `check:upstream` plus a weekly remote upstream watch workflow. Records vendored palette bytes, adaptation provenance sidecars, and inspiration-only references; no third-party skill text copied.
-- Added `self-check.mjs`, `self-check.py`, and `examples/self-check-input.json` for declared contrast and CSS source checks without rendered observations (`qualityClaim: false`).
+- Check declared contrast and token imports in JavaScript or Python from a source checkout. Regression tests cover unrounded thresholds, invalid policies and CSS hints that cannot establish rendered behavior.
+- Verify local knowledge, licenses and provenance against reviewed hashes in CI. The weekly check compares four public files at fixed revisions and reports unavailable sources separately from changed bytes.
+
+## Unreleased - Inspectable design decisions
+
+- Added a portable reasoning module with a checkout example. Hosts can record alternatives, sources, uncertainty and reasons to reconsider a choice. Six kinds of claim lead to different review questions.
+- Recompute the full plan independently of the rationale. Missing or stale dependency bindings withhold measurements. Tests exercise hidden totals, changed inputs, malformed claims and JavaScript/Python agreement.
+
+## Unreleased - Portable text checks and design experiments
+
+- JavaScript and Python now agree on Unicode length, whitespace, malformed surrogates and boolean dimensions in environment evidence.
+- Added the color-context experiment and its reference data, plus an offline revision planner with optional, explicitly enabled Jev evaluation. Generated revision runs stay outside Git by default.
+
+## Unreleased - Design checks and evidence
+
+- Added component contracts, token failure explanations and a Terrazzo-tested export for the supported token subset. Fixed integral-float repair output and cross-runtime rounding differences.
+- Added host Chrome checks for font fallback, clipping and control states. LibreOffice page counts stay separate from document structure and unsupported overflow checks.
+- Published a 30-case retrieval comparison and an offline feature report with pinned inputs, renderer versions and relative evidence paths. These measure constraint handling, without estimating human preference.
 
 ## Unreleased - Related-Work Links
 

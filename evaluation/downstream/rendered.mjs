@@ -11,7 +11,8 @@ const hash=x=>createHash('sha256').update(x).digest('hex');
 export async function renderedCases({output=null}={}) {
   const {chromium}=await import(process.env.GDC_PLAYWRIGHT_MODULE || 'playwright');
   const font=await readFile(new URL('../../site/fonts/InterVariable.woff2',import.meta.url));
-  const browser=await chromium.launch({headless:true}),rows=[];
+  if(!process.env.PLAYWRIGHT_EXECUTABLE_PATH) throw Error('Set PLAYWRIGHT_EXECUTABLE_PATH to an existing host browser; no browser is installed');
+  const browser=await chromium.launch({headless:true,executablePath:process.env.PLAYWRIGHT_EXECUTABLE_PATH}),rows=[];
   try {
     for(const width of [390,1280]) for(const variant of ['normal','missing-font','long-localized','overlay','hidden-focus','expanded','error','loading','animated','shadow-focus']) {
       const state=['expanded','error','loading'].includes(variant)?variant:'default';
