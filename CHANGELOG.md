@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased - Investigate and teach design reasoning
+
+- Added a [foundational essay](https://github.com/jongos/style-science/blob/main/FOUNDATIONS.md) and reorganized the [roadmap](https://github.com/jongos/style-science/blob/main/ROADMAP.md) around formalization, evidence, independent replication and teaching.
+- Introduced a [first lesson](https://github.com/jongos/style-science/blob/main/docs/elements/01-what-fits.md) with a proof, counterexample and worked exercises. Added a [standalone agent skill](https://github.com/jongos/style-science/tree/main/skills/style-science) in the source repository. The portable archive manifest and consumer API are unchanged.
+
 ## Unreleased - Design as measurable relationships
 
 - Updated the README, manifesto and Canvas example around deconstruction, reasoning, experimentation and synthesis. The station boards let readers remove the styling and examine what changed.

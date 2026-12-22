@@ -1,96 +1,94 @@
 # Style Science roadmap
 
-**Translate design into mathematics and mathematics back into design.** Give people and agents a way to deconstruct existing work, explain a choice, test a change and synthesize alternatives.
+**Establish an open, teachable discipline of design reasoning.** A stranger should be able to learn a principle, challenge it, apply it to a new problem and contribute a correction without our help.
 
-This is the sole active roadmap for product, research and release decisions. Start with a change someone can see, measure the difference and keep the original when the evidence is inconclusive. The milestones below are proposed work. They do not authorize studies, hosted calls, deployments or changes to downstream installations.
+This is the sole active product, research and release plan. The [foundational essay](FOUNDATIONS.md) explains the direction and its intellectual predecessors. The [first lesson](docs/elements/01-what-fits.md) shows the standard we want to meet. The work remains a research program. Academic recognition and human benefit are outcomes to investigate.
 
-## What we want a user to see
+## Two commitments at every stage
 
-> “On my phone the total was cut off. Now I can see the amount and the checkout button together. The desktop version still fits.”
+1. **Usable on its own.** A person can work through the reasoning on paper. An agent can use the [standalone skill](skills/style-science/SKILL.md) without Dazzler, a paid service or a GDC installation. Anyone who wants executable checks can run the dependency-free [core](README.md#try-the-core) in either JavaScript or Python.
+2. **Useful to other skills and software.** The Generative Design Canvas (GDC) is the shared computational instrument. Dazzler and other hosts may adopt a reviewed, versioned subset. Keep the [consumer contract](CONSUMER.md) independent of any one host. Preserve native checks, explicit capabilities, previous pins and rollback. A research draft never silently becomes a host requirement.
 
-The [checkout comparison](evaluation/checkout-repair/README.md) now demonstrates this scenario on a synthetic page. It includes matched measurements, a clean control and a final file that fixes mobile but breaks desktop. Next, test the same decision with larger text, fallback fonts, translated content and actual browser zoom. Require a fresh observation of each condition before claiming coverage.
+Accept research that clarifies a question, exposes a limit, supports a reproducible decision or helps someone teach the method. Maintenance that protects either commitment remains necessary even when it produces no new research. For every proposed feature ask which claim, problem or user decision would be weaker without it.
 
-[The v0.3.0 preview](https://github.com/jongos/style-science/releases/tag/v0.3.0) checks overflow, visible text, text contrast and style equality. Its [consumer contract](consumer-contract.json) also exposes model choice and bounded effects. Rendered inspection, component contracts, retrieval and repair have narrower experimental coverage. Verify support in the installed version before proposing an automated check.
+## First priority — What can a finite test establish?
 
-## Now — Repair one visible problem
+A phone and a desktop can both pass while a width in between fails. Under which assumptions can a finite set of observations support a claim about an entire range? This question connects a mathematical proof to a decision an agent makes every day.
 
-Start with a checkout summary where a long amount overlaps an action at a narrow width. Use an isolated example with a working desktop layout, a clean mobile control and a deliberately asymmetric design. The agent must be able to recommend leaving a good design alone.
-
-1. **Preserve design intent.** Record the task, essential content, approved colors, type, layout exceptions and interaction constraints. Separate hard requirements from preferences. Ask only when an unresolved choice changes what may be edited.
-2. **Repair composition.** Measure bounding boxes, clipping, overlap and deviations from declared alignment or grouping rules. Try a permitted local change such as allowing the amount and action to wrap onto separate rows. Reject fixes that hide content or move the problem elsewhere.
-3. **Improve typography.** Check actual font loading, line breaks, truncation, heading separation and text fit. Compare a spacing change with a wrapping change before reducing type size. Respect the agreed minimum size. Flag subjective pairing decisions for review.
-4. **Check real viewing conditions.** Render the same content at 360, 768 and 1440 CSS pixels, then check 200% browser zoom, larger text, fallback fonts and a longer translated label where supported. Record actual conditions. A resized image cannot verify zoom behavior.
-
-**First implementation order** — define the report and baseline capture, connect existing inspection and [bounded repair](evaluation/constraint-repair/README.md) helpers, then add a host adapter to render one proposed change in isolation. Keep the original available. A host such as Dazzler owns edits. Style Science evaluates the comparison. Longshot can separately exercise checkout when authorized.
-
-**Exit criteria** — the full amount and action remain visible together in the target viewport, overlap falls to zero, required text and controls remain present, and every previously passing hard check still passes across the agreed matrix. Preserve the clean control and intentional asymmetry. Include one impossible case where the agent explains the conflict and declines a repair. An unobserved required state blocks automatic acceptance.
-
-## Next — Improve what people can find and compare
-
-Build on the same baseline and report. Each capability needs a measurable decision and a counterexample that prevents overcorrection.
-
-| Capability | Visible improvement | Measure and safeguard |
+| Step | Deliverable | Evidence needed to advance |
 | --- | --- | --- |
-| 5. Visual hierarchy | A primary action is easier to distinguish from supporting actions. | Compare relative size, weight, contrast and separation against the declared priority. Preserve equally important choices. Report prominence as a proxy. Actual attention needs human evidence. |
-| 6. Color and state | Errors, links and selections remain distinct across themes. | Check contrast failures by state, conflicting semantic assignments and missing non-color cues. Preserve brand locks. Record mark size and geometry for color research. Label simulations and leave unsupported discriminability unknown. |
-| 7. Information density | An executive can see exceptions while an analyst retains the details. | Count visible priority fields, clipped values and extra steps to reach required detail at fixed viewport sizes. Reject improvements that remove necessary context or bury frequent actions. |
-| 8. Coherence across screens | Equivalent actions look and behave consistently. | Compare approved component roles, tokens, spacing and states. List unexplained deviations per comparable component. Preserve documented variants. Repetition alone cannot establish a rule. |
+| 1 · State the problem | **Draft available.** [Lesson 1](docs/elements/01-what-fits.md) gives a two-box proof, a counterexample and a restricted monotonic case. | An independent reader can identify every premise, reproduce the proof and explain where it fails. |
+| 2 · Test the model | Review the exploratory work on adaptive widths. Predeclare a new comparison on unseen layout families, including flexible widths, text changes, zoom, font fallback, translated labels and unrelated faults. | Compare fixed, predicted and combined probes with explicit render budgets. Count detected faults, misses, false alarms, unknowns and cost. Record actual viewing conditions. Keep required probes even if targeted ones win. |
+| 3 · Test transfer | Give a second team the specification, a booking form and a non-web example with different units. Withhold our implementation initially. | Publish disagreements, missing assumptions, independent results and corrections. Do not generalize a browser result to print without native evidence. |
+| 4 · Teach and apply | Revise the lesson, standalone instructions and optional GDC checks according to the evidence. | Someone outside the project solves and explains a new case. Both existing use paths still work. |
 
-**Exit criteria** — each capability identifies an actionable discrepancy, explains a legitimate exception and abstains when inputs are missing. Show the baseline and candidate under the same conditions. Require evidence for each claimed gain and flag unresolved tradeoffs.
+Use the [saved checkout comparison](evaluation/checkout-repair/README.md) as a worked example. It is already familiar to us and cannot serve as an unseen evaluation set.
 
-## Research alongside the repair work
+## Six initiatives, in order of dependence
 
-The [station-board experiment](DESIGN-REASONING.md) starts with three declarations. It measures differences in relationships, records changed token references and compares each direction with earlier entries. It leaves experience, intent and aesthetic quality for separate evidence.
+### 1. Define the field
 
-1. **Structural divergence.** Compare role relationships, workflow transitions and the proposed weighted rubric on the same controlled cases. Include a restyle, a renamed component, reordered tasks, a change in automation and lost functionality. Record disagreements. Reject any method that rewards a missing capability. Treat 75% as an uncalibrated proposal.
-2. **Design memory.** Keep compact records under the host’s control. Measure nearest prior designs and average pairwise distance across revisions. Test whether the register detects repeated ideas and convergence while allowing a useful convention to survive. Define a finite set of possibilities before reporting coverage.
-3. **Experimental validation.** Progressively remove branding, color, typography and layout. Compare the remaining workflows against identical tasks, from first use through interruption and recovery. Hold required data, permissions and evidence budgets fixed. Test whether another thesis adds information before spending time on another mockup. Preregister any human study separately.
+Develop the [working essay](FOUNDATIONS.md) into a citable position paper. Maintain a prior-work comparison, credit sources, define the questions we address and state what would undermine our proposed contribution. Separate a design decision from a claim about the person using it.
 
-**Exit criteria** — show which measurements distinguish an interaction change from a restyle, document a counterexample for each and retire redundant measures. Keep originality, task success and preference separate.
+**Advance when** another researcher can state the question, name the closest prior method and propose a comparison capable of showing that our approach adds nothing.
 
-## Later — Compare alternatives and iterate safely
+### 2. Formalize a language
 
-9. **Controlled alternatives.** Keep the unchanged design as a candidate. Compare up to three distinct revisions under identical content, viewport, renderer and evidence budgets. Vary one decision at a time where possible. Record interactions when changes must be combined. Reject any hard failure before comparing benefits. When alternatives serve different priorities, show the choice to the user.
-10. **Bounded improvement loops.** Start in recommendation mode. For authorized editing, capture → propose → render → compare → keep or revert. Recheck affected decisions when evidence changes. Stop at the first satisfied goal, missing required evidence, repeated candidate, unresolved tradeoff, exhausted budget or round without a meaningful gain. Set the minimum gain and cost ceiling before starting. Default to at most two rounds and three candidates total.
+Publish a versioned specification of elements, relationships, attributes, constraints, states and transitions. Define units, identity across revisions, equivalence, admissible transformations and missing evidence. Map the proposed notation to the [existing experimental representation](evaluation/LANGUAGE.md). Record every loss in translation.
 
-**Exit criteria** — demonstrate rollback after a regression, an unchanged result on a good control, a safe stop on incompatible requirements and a reproducible improvement over a single attempt within the same budget. No unattended production writes.
+**Advance when** two independent descriptions of the same case agree on required facts or expose a precise ambiguity. Include a counterexample for every proposed invariant. Never give a convention the status of an axiom without stating its scope.
 
-## What every comparison delivers
+### 3. Build a collection of problems
 
-- **Plain-language verdict** explaining what changed, why it matters and what remains uncertain.
-- **Paired evidence** with matching crops, full-view references, artifact versions, inputs and viewing conditions. Label supplied screenshots, simulations, calculations and rendered observations separately.
-- **Measurement table** with baseline, candidate, unit, target, evidence locator and pass, fail or unknown for each requirement. Show regressions and preserved behavior even when the main result improves.
-- **Decision record** with alternatives considered, rejection reasons, cost, remaining risks, a result that would disprove the recommendation and a repeatable acceptance check. Identify the best prior revision for rollback.
+Use the ten problems below as the first teaching and research collection. For each, record the premises, simplest applicable method, worked instance, counterexample, remaining question and sources. Label familiar results as applications. Invite proof review before claiming novelty.
 
-**Illustrative example only**
+| Problem | First question | Existing evidence or next investigation |
+| --- | --- | --- |
+| Minimum space | What is the smallest feasible region? | [Two-box proof](docs/elements/01-what-fits.md) and an impossible case |
+| Preservation | What must survive a transformation? | [Checkout regression](evaluation/checkout-repair/README.md) and proposed revision history |
+| Equivalence | Which representations mean the same thing? | [Station boards](DESIGN-REASONING.md), renamed roles and redundant order declarations |
+| Reconstruction | Which rules explain the same observations? | Competing layout, spacing and type hypotheses tested at fresh conditions |
+| Divergence | Can we distinguish a new workflow from a restyle? | Matched tasks, order changes, neutralized styling and a missing capability |
+| Sensitivity | Where does a small change matter most? | The width boundary, mode switches and [color in context](evaluation/color-context/README.md) |
+| Minimal repair | Which permitted change resolves a conflict? | [Bounded repair](evaluation/constraint-repair/README.md), clean controls and infeasibility |
+| Competing objectives | When must we sacrifice one benefit for another? | Density versus visibility, with required content held fixed |
+| Recoverability | Can someone resume or undo a task? | State transitions, interruption and recovery with identical permissions |
+| Originality | What is new relative to a specified collection? | Host-controlled histories, coupled recipe labels and independent task quality |
 
-| Check | Before | Candidate | Decision |
-| --- | --- | --- | --- |
-| Amount overlaps button at 360 px | 18 px | 0 px | Meets the layout target |
-| Required controls visible on desktop | 3 of 3 | 3 of 3 | Preserved |
-| Full amount at 200% zoom | Unknown | Unknown | Capture before accepting |
+**Advance when** each problem has a reviewable answer or a precisely stated open question. A proof of impossibility, failed replication or abstention can be a useful result.
 
-## How we decide whether to ship
+### 4. Establish standards for evidence and publication
 
-Use [issue #18](https://github.com/jongos/style-science/issues/18) for the downstream comparison. Freeze tasks, baselines, cost ceilings and acceptance criteria before evaluation. Compare Dazzler alone, Dazzler with verification, and Dazzler with proposed repairs. Hold model, tools, inputs and budget constant. Split by design family and keep variants together. Retain failures, abstentions and zero-gain cases.
+Use the [claim types](FOUNDATIONS.md#what-counts-as-knowledge) from the first investigation onward. Before testing, freeze the question, alternatives, baseline, units, holdouts, cost ceiling, minimum useful effect, uncertainty analysis and stop rule. Keep variants from one design family together. Report denominators, negative outcomes, ties and unsupported cases. Preserve the observations needed for audit within privacy and licensing constraints.
 
-Measure resolved visible problems, newly introduced failures, unnecessary edits on clean controls, preserved requirements, elapsed time, generation cost and reviewer effort. Publish paired counts and disagreements. Reject a candidate with a hard regression or unsupported success claim. Advance only if it resolves more target problems than verification alone within the agreed budget.
+For human claims, preregister the population, sampling, exclusions, randomization, measures and analysis. Obtain appropriate review and consent before collection. Separate detection, task success, preference and perceived originality. Model votes have a different evidentiary scope.
 
-To claim a difference people notice, separately preregister a blinded comparison with intended users. Randomize presentation order, allow “no difference,” ask what changed without hints, then test the relevant task. Report detection, preference and task success separately. Agent judgments cannot establish human outcomes.
+**Advance when** a reviewer can reproduce the reported comparison and another team can attempt it from the specification alone. Identify the version, authors, sources, limitations and corrections. Seek peer review in design research, HCI or formal methods according to the actual contribution.
 
-Keep JavaScript and Python behavior aligned. Preserve provenance, privacy, native host checks and the previous working pin. Keep experimental modules opt-in until their benefits justify their costs. Verify the manifest, isolated build, imports, supported host checks and downstream hashes before promotion. Record local and CI evidence separately. See [packaging](PACKAGING.md) and [consumer safeguards](CONSUMER.md).
+### 5. Implement only what improves a decision
 
-## Decisions on earlier work
+Use GDC to expose testable calculations and counterexamples. Compare each addition with a simpler baseline under equal conditions. Carry the brief, evidence, alternatives and grounds for reconsideration into a [decision record](REASONING.md). Test original, preview and final artifacts. Stop on missing evidence, a regression, an unresolved tradeoff or exhausted budget. The host controls authorized edits.
 
-| Disposition | Decision and reason |
+**Advance when** a change improves the target outcome without sacrificing a hard requirement, hiding an unknown or introducing unjustified cost. Meet the two maintenance checks below before promotion. Leave experimental instruments opt-in.
+
+### 6. Teach, invite criticism and support independent adoption
+
+Develop *The Elements of Style Science* as five open volumes. Begin with [I. Mathematical foundations](docs/elements/01-what-fits.md), then II. Analysis of existing designs, III. Dynamics and change, IV. Synthesis and V. Experimental methods. Each lesson should work without software and include a diagram or worked example, assumptions, an exercise, a counterexample, sources and an unresolved question.
+
+**Advance when** an instructor can teach the material unaided and students can transfer it to a new problem. Track independent implementations, replication attempts, corrections and course use separately from downloads and citations. Teaching can begin before the theory is complete.
+
+## Maintenance checks for both uses
+
+| Path | Verification before changing it |
 | --- | --- |
-| Maintain | Keep the versioned contract, reproducible packaging, source notices, parity checks, model policy and evidence metadata as release requirements. Completed foundations leave the feature backlog. |
-| Integrate | Carry forward rationale, competing interpretations, contradictory evidence, affected-decision tracking and globally checked repairs. Each must support a concrete before-and-after decision. |
-| Keep experimental | Retain scoped relationship measures, font filtering, targeted retrieval, color geometry and the tested token subset. Promote retrieval only if it recovers valid choices that simple filtering misses. Keep host defaults unchanged. |
-| Defer | Revisit slide, print and document layout when native capture can verify outcomes. Revisit calibrated interaction predictions, clutter models, global line breaking and broader token support only when a named task exposes a gap in simpler checks. |
-| Retire | Drop universal beauty scores, automatic aesthetic winners, fixed color meanings and blanket symmetry or minimalism rules. They erase context and can reward damage to the design. |
-| Retire | End standalone serialization contests, open-ended recipe voting, first-failure-only repair and duplicate verifier frameworks. Reuse prior evidence and compare changes against user-visible outcomes. Preserve historical protocols and counterexamples. |
+| Standalone | Read the skill in isolation. Try an infeasible row, a valid control and a case with missing evidence. Require an explanation, a reason to keep or change the design and an explicit limit. Test the portable core in both languages without a host. |
+| Downstream | Verify the [distribution manifest and archive](PACKAGING.md), source identity, notices, parity, capability negotiation, native checks and rollback. Confirm existing pins remain intact. Record local and CI evidence separately. A consumer chooses whether to upgrade. |
 
-### Historical records
+[Issue #18](https://github.com/jongos/style-science/issues/18) remains the downstream investigation. The [100-brief screen](evaluation/matched/screen.json) measured retrieval with zero designs generated. The [matched generation protocol](evaluation/matched/PROTOCOL.md) controls any later generation comparison. Keep Jev paused. No plan here authorizes hosted calls, human studies, deployment or changes to a downstream installation.
 
-The [release backlog](evaluation/RELEASE-ROADMAP.md), [reasoning plan](RESEARCH-PLAN.md) and [mathematical research plan](evaluation/MATHEMATICAL-RESEARCH-PLAN.md) are archived in place for stable links. Their sequencing and proposed experiments are superseded. Existing protocols describe their own studies only.
+## Disposition of earlier work
+
+- **Carry forward** the proofs, decision records, comparative examples, control cases, provenance and contradictions. Evaluate the unfinished work on boundary probes, trace comparisons, relationship normalization, retention and effective diversity under the problems above. Treat local prototypes as candidates until reviewed.
+- **Defer** broad token support, retrieval expansion, additional renderers and autonomous refinement until a named problem exposes a gap and native evidence is available. Typography, color, hierarchy and layout are test cases within the program.
+- **Retire** universal beauty scores, a fixed originality threshold, automatic aesthetic winners, endless recipe votes, serialization contests, duplicate verification systems and repairs that stop at the first passing check. Preserve historical evidence, including failed approaches.
+- **Supersede** the feature-first sequence. The [release backlog](evaluation/RELEASE-ROADMAP.md), [reasoning plan](RESEARCH-PLAN.md) and [mathematical research plan](evaluation/MATHEMATICAL-RESEARCH-PLAN.md) remain historical records. Frozen protocols govern their own comparisons only.

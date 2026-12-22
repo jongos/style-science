@@ -11,6 +11,12 @@
 
 **Style Science translates design into mathematics and mathematics back into design.** It gives people, AI agents and software a shared way to describe an existing design, explain a choice and test a better one.
 
+Our ambition is to establish an open, teachable discipline of design reasoning. A reader should be able to challenge a proof, reproduce a result and apply a principle to a problem we have never seen. The Generative Design Canvas (GDC) is the computational part of that work.
+
+[Read the foundations](https://github.com/jongos/style-science/blob/main/FOUNDATIONS.md) · [Try the first lesson on paper](https://github.com/jongos/style-science/blob/main/docs/elements/01-what-fits.md) · [Follow the research roadmap](https://github.com/jongos/style-science/blob/main/ROADMAP.md)
+
+## Where do the missing pixels come from?
+
 Consider a checkout where the pay button covers the last digit of the price. The page fits the phone. The two objects inside it need **188 + 160 = 348 pixels**. The row has **312**. Where should the missing 36 pixels come from?
 
 | Design reasoning | What the Generative Design Canvas makes explicit |
@@ -39,6 +45,16 @@ Is a station board a timetable for planning a journey or a guide for someone run
 From a source checkout, [plan 100 to 10,000 design revisions offline](REVISION-STUDIES.md) or [check how mark size affects color discrimination](evaluation/color-context/README.md). The color study reports reference thresholds for visualization marks. Use a separate contrast check for text.
 
 [Download v0.3.0 preview (ZIP)](https://github.com/jongos/style-science/releases/download/v0.3.0/style-science-gdc-0.3.0-de8950bc4ea4940cb4588fda6138ea4be4560e54-b7831a7de9037c8fad7f17841a18d34be343f5b7af75fd622267976a89c67599.zip) · [Quick start](#try-the-core) · [Release notes and checksums](https://github.com/jongos/style-science/releases/tag/v0.3.0)
+
+## Use Style Science as a skill
+
+The [standalone skill](https://github.com/jongos/style-science/tree/main/skills/style-science) works with a brief, design code or measurements. Point a compatible agent at the `skills/style-science` folder in the source checkout or give it the instructions in `SKILL.md`. The skill needs no API key, Dazzler installation or GDC runtime. It is separate from the portable ZIP.
+
+> Use `$style-science` to explain whether a 188 px price and a 160 px button fit in a 312 px row. Keep the type size. Show what you can prove, suggest the smallest change worth testing and tell me what still needs a render.
+
+Expect a 36 px shortfall at zero gap and a proposal to test wrapping. A prediction alone leaves the rendered result unknown.
+
+**Building another skill?** Use the same reasoning instructions with your own tools, or integrate the [versioned GDC core](CONSUMER.md) for executable checks. Dazzler is one such consumer. Your host chooses its version and retains control over edits, native checks and delivery.
 
 ## Try the Core
 
