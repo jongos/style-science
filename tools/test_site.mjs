@@ -73,6 +73,28 @@ try {
       `Overflow at ${width}`,
     );
     assert.equal(await page.locator(".principle").count(), 8);
+    const boards = page.locator('.station-row');
+    assert.deepEqual(await page.locator('.station-variant h4 span').allTextContents(),['Reference','0 / 6','6 / 9']);
+    const boardStyles = () => boards.evaluateAll(rows => rows.map(row => [
+      getComputedStyle(row).backgroundColor, ...[...row.querySelectorAll('dd')].map(cell => {
+        const style=getComputedStyle(cell);
+        return [cell.innerText,style.color,style.font];
+      })
+    ]));
+    const styled = await boardStyles();
+    assert.notDeepEqual(styled[0],styled[1]);
+    await page.locator('#neutral-board').focus();
+    await page.keyboard.press('Space');
+    const neutral = await boardStyles();
+    assert.deepEqual(neutral[0],neutral[1]);
+    assert.equal(neutral[2][1][0],'6');
+    assert.equal(neutral[0][1][0],'17:24');
+    await page.locator('#station-study summary').click();
+    assert.equal(await page.locator('#station-study li').count(),6);
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+    await page.locator('#station-study summary').click();
+    await page.locator('#neutral-board').uncheck();
+    await page.locator('#canvas').screenshot({path:resolve(evidence,`canvas-${width}.png`)});
     const missing = await page.evaluate(() =>
       [...document.querySelectorAll('a[href^="#"]')]
         .filter((a) => !document.getElementById(a.hash.slice(1)))
@@ -161,6 +183,8 @@ try {
   assert.ok((await staticPage.locator('#sample-prompt').textContent()).includes('Create a field-notes page'));
   assert.equal(await staticPage.locator('[data-point]').count(),48);
   assert.equal(await staticPage.locator('#specimen').isVisible(),true);
+  await staticPage.locator('#neutral-board').check();
+  assert.equal(await staticPage.locator('.station-row.night').evaluate(row=>getComputedStyle(row).backgroundColor),'rgb(255, 255, 255)');
   await staticPage.close();
   await writeFile(
     resolve(evidence, "report.json"),

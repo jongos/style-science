@@ -9,13 +9,30 @@
 
 > Humanity has spent centuries developing the language of design. Style Science is an attempt to teach machines how to reason in it.
 
-Style Science is a **design reasoning framework for AI agents**. It helps people trace UI design decisions from a brief to the alternatives, tradeoffs and evidence behind a choice. Its JavaScript and Python tools check design constraints against observations. Each check returns **pass**, **fail** or **unknown**.
+**Style Science translates design into mathematics and mathematics back into design.** It gives people, AI agents and software a shared way to describe an existing design, explain a choice and test a better one.
+
+Consider a checkout where the pay button covers the last digit of the price. The page fits the phone. The two objects inside it need **188 + 160 = 348 pixels**. The row has **312**. Where should the missing 36 pixels come from?
+
+| Design reasoning | What the Generative Design Canvas makes explicit |
+| --- | --- |
+| **Deconstruction** · What is there? | Measure the two boxes. They intersect by 36 × 48 = 1,728 square pixels. |
+| **Reasoning** · What must stay true? | Preserve the full amount, the 24 px type and the enabled payment action. The two fixed widths rule out a single row. |
+| **Experimentation** · What changes? | Move the button below the amount. At 360 px the overlap falls to zero. At 768 and 1,440 px it stays zero. |
+| **Synthesis** · What else could work? | Carry the rule into a booking form. When the fare and action no longer fit together, try a second row and measure again. |
+
+The checkout is a [rendered experiment](evaluation/checkout-repair/README.md). The booking form is a hypothesis. The measurements tell us where the boxes meet. To understand why the original designer chose that layout, we need evidence of their intent.
 
 [Read the manifesto](https://jongos.github.io/style-science/#manifesto) · [Explore the research](./RELATED-WORK.md) · [Meet the Hex Men tools](#in-the-hex-men-family)
 
 [Explore four use cases, example prompts and expected results](https://jongos.github.io/style-science/#use-cases)
 
-**Why move the pay button instead of shrinking the price?** [Try a design decision record](REASONING.md) in JavaScript or Python. Compare the alternatives, inspect the measurements and see what would make the decision worth revisiting.
+## Originality Begins Before Appearance
+
+Is a station board a timetable for planning a journey or a guide for someone running to catch a train? Keep the same departure, destination and platform. Change the question and the platform might become the first thing you show.
+
+[Compare three station boards](DESIGN-REASONING.md) in JavaScript or Python. Remove the styling, inspect what changed and compare each idea with earlier work. The experiment measures differences in declared relationships. Whether people find their trains faster is a separate question.
+
+**Why move the pay button instead of shrinking the price?** [Inspect the decision record](REASONING.md) and see what evidence would change the recommendation.
 
 **Can this gray text stay?** [Run a design self-check](REFERENCE.md#design-self-check) on a foreground and background pair before rendering. Inspect spacing, type and CSS clues separately.
 
@@ -47,13 +64,9 @@ Next, open [the example plan](examples/plan.json) and [the consumer guide](CONSU
 
 ## In the Hex Men Family
 
-Designers and engineers spend years developing judgment. An AI agent can reproduce the look of a train timetable in seconds. Ask it why the departure time deserves more space than the destination, and you get to the question that matters. Is the reader planning a trip at home or running for a train?
+Designers and engineers spend years developing judgment. A model can reproduce the look of their work in seconds. The Hex Men tools aim to help agents question inherited assumptions, credit influences and find an original response to the brief. Style Science gives the person directing the work a record of the alternatives, the evidence and the reasons to reconsider.
 
-The Hex Men tools help agents work from the problem in front of them. A model still carries the influence of human work. Our ambition is for an agent to find an original answer to a brief without having to imitate another designer’s solution.
-
-Style Science gives the person directing that work a way to question it. Ask the agent to record the alternatives, the reason for its choice and the evidence that would change its mind. Design theory might suggest a stronger hierarchy. A contrast calculation can rule out a color pair that falls below a required threshold. Whether a traveler finds the right platform faster is a question for a test with travelers.
-
-**Style is the language. Design reasoning is the capability. Originality is the ambition. Science is how we investigate whether we’re getting there.**
+**Style is the language. Mathematics is the grammar. Design reasoning is the capability. Originality is the ambition. Science is how we investigate whether we’re getting there.**
 
 | Project | How It Complements This Work |
 |---|---|

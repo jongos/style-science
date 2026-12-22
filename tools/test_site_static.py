@@ -86,6 +86,12 @@ class StaticSiteTests(unittest.TestCase):
         self.assertEqual(sum('data-point' in a for _, a in page.tags), 48)
         self.assertEqual(sum('data-value' in a for _, a in page.tags), 8)
         self.assertIn('sample-prompt', page.ids)
+        self.assertIn('station-study', page.ids)
+        self.assertIn('Mathematics is the grammar.', markdown)
+        for capability in ('Deconstruction', 'Reasoning', 'Experimentation', 'Synthesis'):
+            self.assertIn(capability, text)
+        for fraction in ('0 / 6', '6 / 9'):
+            self.assertIn(fraction, text)
         self.assertTrue((SITE / 'fonts/LICENSE.txt').read_text(encoding='utf-8').strip())
         self.assertEqual((SITE / 'related-work.md').read_text(encoding='utf-8'),
                          re.sub(r'\]\(([^()\s]+)\)', lambda m: m[0] if re.match(r'(?:[a-z][a-z\d+.-]*:|//|#)', m[1], re.I)

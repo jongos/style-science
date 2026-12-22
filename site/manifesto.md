@@ -2,39 +2,39 @@
 
 Humanity has spent centuries developing the language of design. Style Science is an attempt to teach machines how to reason in it.
 
-A designer spends years learning where to draw your eye. An AI agent can reproduce the effect in seconds. Can it explain why your attention belongs there, show you the alternatives and tell you what would change its mind?
+Style Science translates design into mathematics and mathematics back into design. Take a design apart. Explain the relationships you find. Change one of them and test what happens. What else could those relationships become?
 
-## 1. Begin With the Life It Enters.
+## 1. Originality Begins Before Appearance.
 
-A design arrives somewhere. On a small screen. In a crowded room. In the hands of someone who is tired, hurried or unfamiliar with it. Begin there. The prompt is a brief; the person is the reason.
+You have two minutes to catch a train. The platform has changed. Is the board above you a timetable, or is it a guide to where you need to go next? The answer changes the design before anyone chooses a typeface.
 
-## 2. Give Every Decision a Reason.
+## 2. Take the Design Apart.
 
-On a station board, which deserves the largest type? The departure time, the destination or the platform? Now imagine the platform changes two minutes before departure. Record the choice, the alternative and the circumstance that would make you choose differently. Give the person directing the work a way to challenge it.
+Strip away the branding. What comes first? Which facts sit together? Which action depends on another? We can measure the size of the lettering and describe the order of the words. The designer’s intention remains a question until we have evidence for it.
 
-## 3. Make Room for Character.
+## 3. Give Every Decision a Reason.
 
-A designer can spend years developing a voice that a machine can imitate in moments. That asymmetry matters. Models carry the influence of human work. Our ambition across Hex Men is to help agents find an original direction in the people, material and constraints of a brief. Credit the work that informs yours.
+A pay button hides the last digit of a price. Two boxes need 348 pixels and the row offers 312. If we keep the amount legible and the button intact, where can the missing 36 pixels come from? A calculation turns an objection into a choice we can explain.
 
-## 4. Measure What You Can Defend.
+## 4. Make a Prediction You Can Test.
 
-Design theory suggests that a stronger hierarchy could help a traveler spot a platform change. Mathematics can tell us the contrast between the lettering and the board. To learn whether travelers find the right train faster, put two versions in front of people and time the task. Keep those kinds of evidence distinct.
+Move the button to a second row. Keep the price, the type size and the action fixed. Measure the overlap again, then check the wider screens. A repair earns its place only when we have looked for the damage it might have done elsewhere.
 
-## 5. Let the Rule Be Challenged.
+## 5. Remember What You Tried.
 
-A convention contains experience, but it can also preserve an old limitation. Record where a rule applies, where it fails and why an exception was made. Keep the evidence that changes your mind. A system that cannot be corrected will eventually become a style to escape.
+An agent can generate a hundred variations and repeat the same idea a hundred times. Keep a record of the assumptions, the paths through the work and the alternatives. A familiar solution may still be right. Ask what earns it another turn.
 
-## 6. Build Knowledge That Travels.
+## 6. Carry the Principle Forward.
 
-A useful idea should survive a change of tool. Share the relationship, the calculation and the test. Keep the particular needs of a page, a chart or an interface intact. We should be able to carry understanding from one system to another without carrying the same appearance everywhere.
+A station board and a theater call sheet share a problem. One changed detail can matter more than a page of familiar information. Take that relationship into a new design, give it a form of its own and credit the people whose work taught you to see it.
 
-## 7. Spend Attention Carefully.
+## 7. Ask What the Numbers Leave Open.
 
-Generation has a cost, even when another version feels free. It uses computation. It asks for review. It leaves things to maintain. Explore alternatives that answer different questions. Keep what earns its place. Stop when another variation teaches us nothing.
+We can count how many relationships changed on the board. We can calculate the contrast of the lettering. To learn whether a traveler finds the right platform faster, we have to watch people use it. An unusual idea can still send someone to the wrong train.
 
 ## 8. Judge the Thing That Reaches People.
 
-The intention is not the result. Open the document. Use the interface. Read the chart at its real size. Invite people outside the project to judge the work. If our system does not help them, its elegance is no defence.
+Open the final document. Use the interface. Read the chart at its real size. Give people a way to challenge the choice and show them what would change your mind. If the original serves them better, keep it.
 
 ## Work That Informs Ours
 
@@ -42,10 +42,10 @@ Our research direction is informed by Penrose, Scout, C-K design theory, Design 
 
 [Sources and research questions](./related-work.md)
 
-Style is the language. Design reasoning is the capability. Originality is the ambition. Science is how we investigate whether we’re getting there.
+Style is the language. Mathematics is the grammar. Design reasoning is the capability. Originality is the ambition. Science is how we investigate whether we’re getting there.
 
 Our commitment is to study design with the care we expect from it.
 
 ---
 
-An original Style Science manifesto. October 2026.
+First published October 2026. Revised December 2026.

@@ -1,0 +1,913 @@
+{
+  "brief": {
+    "label": {
+      "selector": "strong",
+      "text": "USD 12,490.00",
+      "minFontPx": 24
+    },
+    "action": {
+      "selector": "button",
+      "text": "Pay now",
+      "minFontPx": 16
+    },
+    "renderer": {
+      "name": "chromium",
+      "version": "159.0.8154.58"
+    },
+    "environments": [
+      {
+        "medium": "html",
+        "width": 360,
+        "height": 800,
+        "theme": "light",
+        "state": "checkout"
+      },
+      {
+        "medium": "html",
+        "width": 768,
+        "height": 800,
+        "theme": "light",
+        "state": "checkout"
+      },
+      {
+        "medium": "html",
+        "width": 1440,
+        "height": 800,
+        "theme": "light",
+        "state": "checkout"
+      }
+    ]
+  },
+  "original": {
+    "artifactSha256": "f61d8c539e33b8abe606f79340149829c206b2be4f53ba16de8474c839510b8a",
+    "snapshots": [
+      {
+        "planHash": "497671a849154d384936ed7a42e883a42f5568e674a0e8e93498ca0b96674e7a",
+        "artifactSha256": "f61d8c539e33b8abe606f79340149829c206b2be4f53ba16de8474c839510b8a",
+        "environment": {
+          "medium": "html",
+          "width": 360,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 24,
+                "top": 83,
+                "right": 212,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 176,
+                "top": 83,
+                "right": 336,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "9cdcb2f0-8e1a-477c-9588-eee7e0da8c37"
+      },
+      {
+        "planHash": "6822d769b8c96f681ced5a65f10a5b1b84e0f36ddde6674a0323b902ce07a6a0",
+        "artifactSha256": "f61d8c539e33b8abe606f79340149829c206b2be4f53ba16de8474c839510b8a",
+        "environment": {
+          "medium": "html",
+          "width": 768,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 64,
+                "top": 83,
+                "right": 252,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 544,
+                "top": 83,
+                "right": 704,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "3e900bb8-3faf-4b0e-b64c-d6b41ac5905e"
+      },
+      {
+        "planHash": "63b75bb106bfecf497df0fb1d0250f94b58a553d1e953c59f5bd12b569a87a0c",
+        "artifactSha256": "f61d8c539e33b8abe606f79340149829c206b2be4f53ba16de8474c839510b8a",
+        "environment": {
+          "medium": "html",
+          "width": 1440,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 400,
+                "top": 83,
+                "right": 588,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 880,
+                "top": 83,
+                "right": 1040,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "e98ed289-3206-4de6-be56-536b93a77032"
+      }
+    ]
+  },
+  "wrapped": {
+    "artifactSha256": "44f8904a5fc8a9620941ca3dc2a9ea69c69e9d0f67dd651199854bfdf9c0cc84",
+    "snapshots": [
+      {
+        "planHash": "8ab7dcca240d7ee065bc1116cbcf7160ca56625f0a0315529b1312e8cd82acc9",
+        "artifactSha256": "44f8904a5fc8a9620941ca3dc2a9ea69c69e9d0f67dd651199854bfdf9c0cc84",
+        "environment": {
+          "medium": "html",
+          "width": 360,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 24,
+                "top": 83,
+                "right": 212,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 24,
+                "top": 143,
+                "right": 184,
+                "bottom": 191
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "19caee96-6eaa-4fd8-b89f-f3800049921e"
+      },
+      {
+        "planHash": "25e2a2f712eed4aaf9774215e2655c476e55869fa24712f58ac58bd8aa117407",
+        "artifactSha256": "44f8904a5fc8a9620941ca3dc2a9ea69c69e9d0f67dd651199854bfdf9c0cc84",
+        "environment": {
+          "medium": "html",
+          "width": 768,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 64,
+                "top": 83,
+                "right": 252,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 544,
+                "top": 83,
+                "right": 704,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "c73ce60b-7154-42ed-b089-6e126ed4d6a0"
+      },
+      {
+        "planHash": "f0751e32c9f67861aa4fa0b7d17430b1af92e393763a0a94c8589ac425d978d6",
+        "artifactSha256": "44f8904a5fc8a9620941ca3dc2a9ea69c69e9d0f67dd651199854bfdf9c0cc84",
+        "environment": {
+          "medium": "html",
+          "width": 1440,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 400,
+                "top": 83,
+                "right": 588,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 880,
+                "top": 83,
+                "right": 1040,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "8b1f0da9-a8b9-4cff-b9f7-b5ee0e2ed423"
+      }
+    ]
+  },
+  "final": {
+    "artifactSha256": "44f8904a5fc8a9620941ca3dc2a9ea69c69e9d0f67dd651199854bfdf9c0cc84",
+    "snapshots": [
+      {
+        "planHash": "8ab7dcca240d7ee065bc1116cbcf7160ca56625f0a0315529b1312e8cd82acc9",
+        "artifactSha256": "44f8904a5fc8a9620941ca3dc2a9ea69c69e9d0f67dd651199854bfdf9c0cc84",
+        "environment": {
+          "medium": "html",
+          "width": 360,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 24,
+                "top": 83,
+                "right": 212,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 24,
+                "top": 143,
+                "right": 184,
+                "bottom": 191
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "f9fb5e27-28d7-4fbc-a4ad-f11b9bc4007c"
+      },
+      {
+        "planHash": "25e2a2f712eed4aaf9774215e2655c476e55869fa24712f58ac58bd8aa117407",
+        "artifactSha256": "44f8904a5fc8a9620941ca3dc2a9ea69c69e9d0f67dd651199854bfdf9c0cc84",
+        "environment": {
+          "medium": "html",
+          "width": 768,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 64,
+                "top": 83,
+                "right": 252,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 544,
+                "top": 83,
+                "right": 704,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "2c76f524-b05d-4e34-8caa-828ae1d70e93"
+      },
+      {
+        "planHash": "f0751e32c9f67861aa4fa0b7d17430b1af92e393763a0a94c8589ac425d978d6",
+        "artifactSha256": "44f8904a5fc8a9620941ca3dc2a9ea69c69e9d0f67dd651199854bfdf9c0cc84",
+        "environment": {
+          "medium": "html",
+          "width": 1440,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 400,
+                "top": 83,
+                "right": 588,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 880,
+                "top": 83,
+                "right": 1040,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "1b63d720-a184-4b2e-8f01-a1d2233385f8"
+      }
+    ]
+  },
+  "regression": {
+    "artifactSha256": "2176d561d367807a72afb58e08a6bf99855d2bd71ffb662a8139a37019a4260a",
+    "snapshots": [
+      {
+        "planHash": "c2ae24110211b1c8ed4d372c5fd681833140f936615fde860d18fa836379607e",
+        "artifactSha256": "2176d561d367807a72afb58e08a6bf99855d2bd71ffb662a8139a37019a4260a",
+        "environment": {
+          "medium": "html",
+          "width": 360,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 24,
+                "top": 83,
+                "right": 212,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 24,
+                "top": 143,
+                "right": 184,
+                "bottom": 191
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "ed3b71ec-589a-4296-9a8a-28178fa6b027"
+      },
+      {
+        "planHash": "497d320abce7396ac62e8d3ac91819b44d4d812a06583d8c85927cb61caaf0bf",
+        "artifactSha256": "2176d561d367807a72afb58e08a6bf99855d2bd71ffb662a8139a37019a4260a",
+        "environment": {
+          "medium": "html",
+          "width": 768,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 64,
+                "top": 83,
+                "right": 252,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 64,
+                "top": 143,
+                "right": 224,
+                "bottom": 191
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "87df56af-c719-4d33-a699-5b12a5e1fe06"
+      },
+      {
+        "planHash": "0bdf9e2e30d6dc0fe70a859394b39fb97284df36801393a5a354040cc7c66cb0",
+        "artifactSha256": "2176d561d367807a72afb58e08a6bf99855d2bd71ffb662a8139a37019a4260a",
+        "environment": {
+          "medium": "html",
+          "width": 1440,
+          "height": 800,
+          "theme": "light",
+          "state": "checkout"
+        },
+        "renderer": {
+          "name": "chromium",
+          "version": "159.0.8154.58"
+        },
+        "settled": true,
+        "observations": {
+          "label": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 24,
+              "box": {
+                "left": 400,
+                "top": 83,
+                "right": 588,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "label-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "action": {
+            "source": "rendered",
+            "facts": {
+              "hasText": true,
+              "contained": true,
+              "lineRectCount": 1,
+              "matchesText": true,
+              "fontPx": 16,
+              "box": {
+                "left": 530,
+                "top": 83,
+                "right": 690,
+                "bottom": 131
+              },
+              "overflowPx": 0
+            }
+          },
+          "action-hit": {
+            "source": "rendered",
+            "facts": {
+              "centerHitsTarget": true
+            }
+          },
+          "enabled": {
+            "source": "rendered",
+            "facts": {
+              "matchesExpected": true
+            }
+          }
+        },
+        "captureId": "4d875682-d112-494c-a219-ad91fa7adb1b"
+      }
+    ]
+  }
+}

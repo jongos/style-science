@@ -1,6 +1,6 @@
 # Style Science roadmap
 
-**Give your AI agent the ability to explain, evaluate and defend its design decisions.**
+**Translate design into mathematics and mathematics back into design.** Give people and agents a way to deconstruct existing work, explain a choice, test a change and synthesize alternatives.
 
 This is the sole active roadmap for product, research and release decisions. Start with a change someone can see, measure the difference and keep the original when the evidence is inconclusive. The milestones below are proposed work. They do not authorize studies, hosted calls, deployments or changes to downstream installations.
 
@@ -8,7 +8,7 @@ This is the sole active roadmap for product, research and release decisions. Sta
 
 > “On my phone the total was cut off. Now I can see the amount and the checkout button together. The desktop version still fits.”
 
-This is an illustrative acceptance scenario. The first deliverable is a side-by-side comparison that makes that difference obvious, with enough evidence for another person to check it.
+The [checkout comparison](evaluation/checkout-repair/README.md) now demonstrates this scenario on a synthetic page. It includes matched measurements, a clean control and a final file that fixes mobile but breaks desktop. Next, test the same decision with larger text, fallback fonts, translated content and actual browser zoom. Require a fresh observation of each condition before claiming coverage.
 
 [The v0.3.0 preview](https://github.com/jongos/style-science/releases/tag/v0.3.0) checks overflow, visible text, text contrast and style equality. Its [consumer contract](consumer-contract.json) also exposes model choice and bounded effects. Rendered inspection, component contracts, retrieval and repair have narrower experimental coverage. Verify support in the installed version before proposing an automated check.
 
@@ -37,6 +37,16 @@ Build on the same baseline and report. Each capability needs a measurable decisi
 | 8. Coherence across screens | Equivalent actions look and behave consistently. | Compare approved component roles, tokens, spacing and states. List unexplained deviations per comparable component. Preserve documented variants. Repetition alone cannot establish a rule. |
 
 **Exit criteria** — each capability identifies an actionable discrepancy, explains a legitimate exception and abstains when inputs are missing. Show the baseline and candidate under the same conditions. Require evidence for each claimed gain and flag unresolved tradeoffs.
+
+## Research alongside the repair work
+
+The [station-board experiment](DESIGN-REASONING.md) starts with three declarations. It measures differences in relationships, records changed token references and compares each direction with earlier entries. It leaves experience, intent and aesthetic quality for separate evidence.
+
+1. **Structural divergence.** Compare role relationships, workflow transitions and the proposed weighted rubric on the same controlled cases. Include a restyle, a renamed component, reordered tasks, a change in automation and lost functionality. Record disagreements. Reject any method that rewards a missing capability. Treat 75% as an uncalibrated proposal.
+2. **Design memory.** Keep compact records under the host’s control. Measure nearest prior designs and average pairwise distance across revisions. Test whether the register detects repeated ideas and convergence while allowing a useful convention to survive. Define a finite set of possibilities before reporting coverage.
+3. **Experimental validation.** Progressively remove branding, color, typography and layout. Compare the remaining workflows against identical tasks, from first use through interruption and recovery. Hold required data, permissions and evidence budgets fixed. Test whether another thesis adds information before spending time on another mockup. Preregister any human study separately.
+
+**Exit criteria** — show which measurements distinguish an interaction change from a restyle, document a counterexample for each and retire redundant measures. Keep originality, task success and preference separate.
 
 ## Later — Compare alternatives and iterate safely
 

@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased - Design as measurable relationships
+
+- Updated the README, manifesto and Canvas example around deconstruction, reasoning, experimentation and synthesis. The station boards let readers remove the styling and examine what changed.
+- Added a [source experiment](DESIGN-REASONING.md) in JavaScript and Python. It compares declared role relationships, records changes in token references separately and finds the nearest earlier directions in a supplied register. Missing requirements withhold scores. No distance selects a winner.
+- Checked cross-runtime agreement, renamed elements, restyles, order changes, repeated ideas and incomplete evidence. Tested the generated site with the keyboard at four widths and the neutral view with JavaScript disabled.
+
+## Unreleased - Compare a repair with the original and final file
+
+- Added an experimental [checkout comparison](evaluation/checkout-repair/README.md) for JavaScript and Python. A page can fit its viewport while a button covers the last digit of a price. Compare overlap, required text, type size and existing inspection checks across matched states.
+- Require a separate final capture for delivery review. Preserve clean layouts and identify regressions even when the target width improves. The host retains control of edits.
+- Verified local parity, core and packaging checks, and Chrome fixtures at 360, 768 and 1440 pixels. The example includes a failed desktop revision. No inference calls, package changes to the published preview or downstream installation changes.
+
 ## Unreleased - Design self-check and upstream verification
 
 - Check declared contrast and token imports in JavaScript or Python from a source checkout. Regression tests cover unrounded thresholds, invalid policies and CSS hints that cannot establish rendered behavior.

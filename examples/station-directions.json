@@ -1,0 +1,262 @@
+{
+  "roles": {
+    "service": "group",
+    "departure": "data",
+    "destination": "data",
+    "platform": "data"
+  },
+  "entries": [
+    {
+      "thesis": "Help a traveler find a service by departure time.",
+      "design": {
+        "languageVersion": "0.1.0",
+        "id": "timetable",
+        "revision": "1",
+        "context": {
+          "task": "locate-service",
+          "audience": "rail travelers",
+          "medium": "station board",
+          "intent": "identify a departure and its current platform"
+        },
+        "nodes": [
+          {
+            "id": "row",
+            "kind": "group",
+            "role": "service",
+            "tokenRefs": []
+          },
+          {
+            "id": "departure",
+            "kind": "data",
+            "role": "departure",
+            "tokenRefs": [
+              "paper.primary"
+            ]
+          },
+          {
+            "id": "destination",
+            "kind": "data",
+            "role": "destination",
+            "tokenRefs": [
+              "paper.secondary"
+            ]
+          },
+          {
+            "id": "platform",
+            "kind": "data",
+            "role": "platform",
+            "tokenRefs": [
+              "paper.secondary"
+            ]
+          }
+        ],
+        "relations": [
+          {
+            "id": "has-departure",
+            "kind": "contains",
+            "from": "row",
+            "to": "departure"
+          },
+          {
+            "id": "has-destination",
+            "kind": "contains",
+            "from": "row",
+            "to": "destination"
+          },
+          {
+            "id": "has-platform",
+            "kind": "contains",
+            "from": "row",
+            "to": "platform"
+          },
+          {
+            "id": "first",
+            "kind": "precedes",
+            "from": "departure",
+            "to": "destination"
+          },
+          {
+            "id": "second",
+            "kind": "precedes",
+            "from": "destination",
+            "to": "platform"
+          },
+          {
+            "id": "priority",
+            "kind": "emphasizes",
+            "from": "departure",
+            "to": "platform"
+          }
+        ]
+      }
+    },
+    {
+      "thesis": "Help a traveler find a service by departure time.",
+      "design": {
+        "languageVersion": "0.1.0",
+        "id": "restyle",
+        "revision": "1",
+        "context": {
+          "task": "locate-service",
+          "audience": "rail travelers",
+          "medium": "station board",
+          "intent": "identify a departure and its current platform"
+        },
+        "nodes": [
+          {
+            "id": "row",
+            "kind": "group",
+            "role": "service",
+            "tokenRefs": []
+          },
+          {
+            "id": "departure",
+            "kind": "data",
+            "role": "departure",
+            "tokenRefs": [
+              "night.primary"
+            ]
+          },
+          {
+            "id": "destination",
+            "kind": "data",
+            "role": "destination",
+            "tokenRefs": [
+              "night.secondary"
+            ]
+          },
+          {
+            "id": "platform",
+            "kind": "data",
+            "role": "platform",
+            "tokenRefs": [
+              "night.secondary"
+            ]
+          }
+        ],
+        "relations": [
+          {
+            "id": "has-departure",
+            "kind": "contains",
+            "from": "row",
+            "to": "departure"
+          },
+          {
+            "id": "has-destination",
+            "kind": "contains",
+            "from": "row",
+            "to": "destination"
+          },
+          {
+            "id": "has-platform",
+            "kind": "contains",
+            "from": "row",
+            "to": "platform"
+          },
+          {
+            "id": "first",
+            "kind": "precedes",
+            "from": "departure",
+            "to": "destination"
+          },
+          {
+            "id": "second",
+            "kind": "precedes",
+            "from": "destination",
+            "to": "platform"
+          },
+          {
+            "id": "priority",
+            "kind": "emphasizes",
+            "from": "departure",
+            "to": "platform"
+          }
+        ]
+      }
+    },
+    {
+      "thesis": "Help a traveler find the right platform after a last-minute change.",
+      "design": {
+        "languageVersion": "0.1.0",
+        "id": "platform-first",
+        "revision": "1",
+        "context": {
+          "task": "locate-service",
+          "audience": "rail travelers",
+          "medium": "station board",
+          "intent": "identify a departure and its current platform"
+        },
+        "nodes": [
+          {
+            "id": "row",
+            "kind": "group",
+            "role": "service",
+            "tokenRefs": []
+          },
+          {
+            "id": "platform",
+            "kind": "data",
+            "role": "platform",
+            "tokenRefs": [
+              "paper.primary"
+            ]
+          },
+          {
+            "id": "destination",
+            "kind": "data",
+            "role": "destination",
+            "tokenRefs": [
+              "paper.secondary"
+            ]
+          },
+          {
+            "id": "departure",
+            "kind": "data",
+            "role": "departure",
+            "tokenRefs": [
+              "paper.secondary"
+            ]
+          }
+        ],
+        "relations": [
+          {
+            "id": "has-platform",
+            "kind": "contains",
+            "from": "row",
+            "to": "platform"
+          },
+          {
+            "id": "has-destination",
+            "kind": "contains",
+            "from": "row",
+            "to": "destination"
+          },
+          {
+            "id": "has-departure",
+            "kind": "contains",
+            "from": "row",
+            "to": "departure"
+          },
+          {
+            "id": "first",
+            "kind": "precedes",
+            "from": "platform",
+            "to": "destination"
+          },
+          {
+            "id": "second",
+            "kind": "precedes",
+            "from": "destination",
+            "to": "departure"
+          },
+          {
+            "id": "priority",
+            "kind": "emphasizes",
+            "from": "platform",
+            "to": "departure"
+          }
+        ]
+      }
+    }
+  ]
+}

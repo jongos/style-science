@@ -4,7 +4,7 @@ An original editorial manifesto, designed with Dazzler. The brief asks for the s
 
 ## Composition
 
-Oversized typography introduces the argument. Eight numbered commitments establish a reading rhythm. A dark, keyboard-operated spacing study makes one relationship tangible. An oxide-red closing statement supplies the strongest color field. The GDC section distinguishes our ambition from measured implementation capabilities.
+Oversized typography introduces the argument. Eight numbered commitments establish a reading rhythm. The dark, keyboard-operated study explores spacing and expression. The GDC section pairs the four capabilities with a station board. Its fractions come from the same declared relationships as the JavaScript and Python experiment. A CSS checkbox neutralizes the styling without JavaScript. The oxide-red closing statement supplies the strongest color field.
 
 ## Tokens and Relationships
 

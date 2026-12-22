@@ -1,5 +1,6 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import {studyMarkup} from './study_markup.mjs';
+import {stationMarkup} from './station_markup.mjs';
 const root = new URL("../", import.meta.url),
   out = new URL("site/", root);
 const m = JSON.parse(await readFile(new URL("manifesto.json", out), "utf8"));
@@ -22,10 +23,10 @@ const useCases = [
     result: "A walkthrough of the visual hierarchy, contrast results for the supplied colors and reasons for each suggested change. Whether visitors actually notice the button is a question for user testing."
   },
   {
-    title: "Compare Competing Designs",
-    audience: "Product designer choosing a dashboard",
-    prompt: "Compare these three dashboards with Style Science. Use the same criteria for each. Prioritize finding overdue items, reading totals and fitting the table on a narrow screen.",
-    result: "A side-by-side comparison showing where each option meets the brief. A denser table might show more rows but clip totals on mobile. Expect the agent to identify the evidence for that tradeoff and flag any missing viewport checks."
+    title: "Explore Competing Product Ideas",
+    audience: "Product designer planning a dashboard",
+    prompt: "Keep the same invoices, permissions and actions. Explore two ideas independently. One helps me look up a customer. The other helps me decide which overdue invoice needs attention first. Show the route to the same payment record in both before choosing colors or type.",
+    result: "Two starting points and a map of the decisions along each path. Compare both with past proposals. Check that the same information and actions remain available. Test the routes with users before claiming either one is faster."
   },
   {
     title: "Check Design System Consistency",
@@ -42,17 +43,26 @@ const useCases = [
 ];
 const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Style Science — Design Reasoning for AI Agents</title><meta name="description" content="Explore how AI agents can develop original UI designs, explain their choices and test design constraints with evidence. Read the manifesto and try four examples.">
+<title>Style Science — Design Reasoning for AI Agents</title><meta name="description" content="Translate design into mathematics and mathematics back into design. Explore how people and AI agents can measure relationships, test ideas and explain decisions.">
 <meta name="theme-color" content="#ece9df"><link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css"><link rel="preload" href="./fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:title" content="Style Science — Design Reasoning for AI Agents"><meta property="og:description" content="${esc(m.introduction)}"><meta property="og:type" content="website"><meta property="og:url" content="https://jongos.github.io/style-science/"><link rel="canonical" href="https://jongos.github.io/style-science/"></head>
 <body><a class="skip" href="#manifesto">Skip to the manifesto</a>
 <header class="mast"><a class="wordmark" href="#top" aria-label="Style Science home"><span class="mark" aria-hidden="true">✳</span> Style Science</a><nav aria-label="Primary"><a href="#manifesto">Manifesto</a><a href="#canvas">The Canvas</a><a href="https://github.com/jongos/style-science">Source ↗</a></nav></header>
-<main id="top"><section class="hero" aria-labelledby="hero-title"><div class="hero-meta"><span>Design / intelligence / responsibility</span><span>Statement 001 — October 2026</span></div>
+<main id="top"><section class="hero" aria-labelledby="hero-title"><div class="hero-meta"><span>Design / intelligence / responsibility</span><span>Statement 002 — December 2026</span></div>
 <h1 id="hero-title">Design Deserves<br><span>Better Questions.</span></h1>
 <div class="hero-bottom"><div class="study-mark" aria-hidden="true"><svg viewBox="0 0 240 180"><path d="M0 90h240M120 0v180"/><circle cx="120" cy="90" r="69"/><rect x="70" y="40" width="100" height="100"/><circle class="point" cx="170" cy="40" r="8"/><path d="M12 168L228 12"/></svg><span>Form is a relationship.</span></div><div class="opening"><p class="lead">${esc(m.introduction)}</p><p>${esc(m.position)}</p><a class="read-link" href="#manifesto">Read Our Commitments <span aria-hidden="true">↓</span></a><a class="read-link" href="#use-cases">Explore Four Use Cases <span aria-hidden="true">↓</span></a><a class="read-link" href="#install">Try Style Science v0.3.0 <span aria-hidden="true">↓</span></a></div></div></section>
 <section class="manifesto section" id="manifesto" aria-labelledby="manifesto-title"><div class="section-label"><span>01 / The manifesto</span><h2 id="manifesto-title">Eight Commitments<br>to Better Work.</h2><p>For the people who build design systems.<br>And the systems that make designs.</p></div><div class="principles">${m.principles.map((p, i) => `<article class="principle"><span class="number" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span><div><h3>${esc(p.title)}</h3><p>${esc(p.body)}</p></div></article>`).join("")}</div></section>
 ${studyMarkup()}
-<section class="canvas section" id="canvas" aria-labelledby="canvas-title"><div class="section-label"><span>03 / From conviction to code</span><h2 id="canvas-title">The Generative<br>Design Canvas.</h2></div><div class="canvas-body"><p class="lead">Knowledge you can carry.<br>Decisions you can inspect.</p><p>The Generative Design Canvas connects your requirements to captured evidence. Use it to make a vague brief concrete, compare alternatives or check an agent’s output. Integrate its JavaScript or Python tools into your workflow.</p><div class="facts"><div><span class="fact-value">57</span><span>preserved knowledge sources</span></div><div><span class="fact-value">113</span><span>source-reference relationships</span></div><div><span class="fact-value">0.3.0</span><span>public preview</span></div></div><p class="boundary">Today, the core checks declared constraints such as contrast, overflow, text presence and style locks. It reports pass, fail or unknown.</p><div id="install" class="install">
+<section class="canvas section" id="canvas" aria-labelledby="canvas-title"><div class="section-label"><span>03 / From conviction to code</span><h2 id="canvas-title">The Generative<br>Design Canvas.</h2>${await stationMarkup()}</div>
+<div class="canvas-body"><p class="lead">From design to mathematics.<br>From mathematics to design.</p>
+<p>The Generative Design Canvas gives people and AI agents a shared way to describe a design and test a change. Try these four questions with the station boards.</p>
+<dl class="method">
+<dt>Deconstruction</dt><dd>What belongs together? A departure, a destination and a platform describe one service.</dd>
+<dt>Reasoning</dt><dd>What matters most right now? A traveler who knows the departure time might need the new platform first.</dd>
+<dt>Experimentation</dt><dd>What changes if the platform leads? Keep all three facts and compare the relationships. Then test whether people find the platform faster.</dd>
+<dt>Synthesis</dt><dd>Where else does that idea belong? Try leading a theater call sheet with a changed rehearsal room. Check that the time and cast remain easy to find.</dd>
+</dl>
+<p class="boundary">The board comparison is an experiment in the source repository. The public preview checks contrast, overflow, text presence and style locks. It reports pass, fail or unknown.</p><div id="install" class="install">
 <h3>Try a contrast check.</h3>
 <a class="source-link" href="${portableZip}">Download v0.3.0 preview (ZIP) <span aria-hidden="true">↓</span></a>
 <p>Extract the ZIP. Open a terminal in the <code>style-science</code> folder and choose either runtime. No third-party packages are required.</p>
@@ -87,6 +97,6 @@ const relatedWork = (await readFile(new URL("RELATED-WORK.md", root), "utf8"))
 await writeFile(new URL("related-work.md", out), relatedWork);
 await writeFile(
   new URL("manifesto.md", out),
-  `# ${m.title}\n\n${m.introduction}\n\n${m.position}\n\n${m.principles.map((p, i) => `## ${i + 1}. ${p.title}\n\n${p.body}`).join("\n\n")}\n\n## Work That Informs Ours\n\n${m.researchAcknowledgment}\n\n[Sources and research questions](./related-work.md)\n\n${m.closing}\n\n${m.pledge}\n\n---\n\nAn original Style Science manifesto. October 2026.\n`,
+  `# ${m.title}\n\n${m.introduction}\n\n${m.position}\n\n${m.principles.map((p, i) => `## ${i + 1}. ${p.title}\n\n${p.body}`).join("\n\n")}\n\n## Work That Informs Ours\n\n${m.researchAcknowledgment}\n\n[Sources and research questions](./related-work.md)\n\n${m.closing}\n\n${m.pledge}\n\n---\n\nFirst published October 2026. Revised December 2026.\n`,
 );
 console.log("Built Style Science landing page and text edition.");
