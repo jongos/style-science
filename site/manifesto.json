@@ -1,7 +1,10 @@
 {
   "title": "Design Deserves Better Questions.",
   "introduction": "Humanity has spent centuries developing the language of design. Style Science is an attempt to teach machines how to reason in it.",
-  "position": "Style Science translates design into mathematics and mathematics back into design. Take a design apart. Explain the relationships you find. Change one of them and test what happens. What else could those relationships become?",
+  "position": "Style Science translates design into mathematics and mathematics back into design. We want anyone to be able to challenge a proof, repeat an experiment and carry a principle into a design we’ve never seen.",
+  "practice": "Dazzler is the Style Science skill. It brings design reasoning to interfaces, documents and slides. The Generative Design Canvas (GDC) lets you run checks independently in JavaScript or Python.",
+  "paperTitle": "When Does a Design Decision Travel?",
+  "paperSummary": "A checkout works on a phone and a desktop. Can the button still cover the price somewhere in between? Our first working paper asks when a few measurements can tell us what happens across a whole range of widths.",
   "researchAcknowledgment": "Our research direction is informed by Penrose, Scout, C-K design theory, Design Model, AgentsORG / DESIGN, design-pact and the Design Tokens Community Group. We study their ideas, credit their contributions and test what we can build upon.",
   "principles": [
     {

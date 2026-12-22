@@ -1,9 +1,15 @@
 # Changelog
 
+## Unreleased - Define the field and the limits of a design claim
+
+- Drafted the first position paper and mathematical specification. They define when evidence can support a decision across conditions and describe a comparison that could refute the proposed benefit.
+- Designated [Dazzler](https://github.com/jongos/Dazzler) as the Style Science skill and retired the separate source-only skill introduced in the previous draft. Independent study, GDC imports and the portable distribution contract remain available.
+- Linked the working paper, mathematical companion and Dazzler from the README and landing page. The text edition carries the same research and practice links.
+
 ## Unreleased - Investigate and teach design reasoning
 
 - Added a [foundational essay](https://github.com/jongos/style-science/blob/main/FOUNDATIONS.md) and reorganized the [roadmap](https://github.com/jongos/style-science/blob/main/ROADMAP.md) around formalization, evidence, independent replication and teaching.
-- Introduced a [first lesson](https://github.com/jongos/style-science/blob/main/docs/elements/01-what-fits.md) with a proof, counterexample and worked exercises. Added a [standalone agent skill](https://github.com/jongos/style-science/tree/main/skills/style-science) in the source repository. The portable archive manifest and consumer API are unchanged.
+- Introduced a [first lesson](https://github.com/jongos/style-science/blob/main/docs/elements/01-what-fits.md) with a proof, counterexample and worked exercises. The portable archive manifest and consumer API are unchanged.
 
 ## Unreleased - Design as measurable relationships
 

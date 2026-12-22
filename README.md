@@ -11,9 +11,11 @@
 
 **Style Science translates design into mathematics and mathematics back into design.** It gives people, AI agents and software a shared way to describe an existing design, explain a choice and test a better one.
 
-Our ambition is to establish an open, teachable discipline of design reasoning. A reader should be able to challenge a proof, reproduce a result and apply a principle to a problem we have never seen. The Generative Design Canvas (GDC) is the computational part of that work.
+Our ambition is to establish an open, teachable discipline of design reasoning. A reader should be able to challenge a proof, reproduce a result and apply a principle to a problem we have never seen.
 
-[Read the foundations](https://github.com/jongos/style-science/blob/main/FOUNDATIONS.md) · [Try the first lesson on paper](https://github.com/jongos/style-science/blob/main/docs/elements/01-what-fits.md) · [Follow the research roadmap](https://github.com/jongos/style-science/blob/main/ROADMAP.md)
+**[Dazzler](https://github.com/jongos/Dazzler) is the Style Science skill.** Use it to apply the research to a design. The [Generative Design Canvas (GDC)](#try-the-core) gives you the underlying checks in JavaScript and Python, independently of Dazzler.
+
+[Read the foundations](https://github.com/jongos/style-science/blob/main/FOUNDATIONS.md) · [Try the first lesson](https://github.com/jongos/style-science/blob/main/docs/elements/01-what-fits.md) · [Follow the roadmap](https://github.com/jongos/style-science/blob/main/ROADMAP.md)
 
 ## Where do the missing pixels come from?
 
@@ -27,6 +29,12 @@ Consider a checkout where the pay button covers the last digit of the price. The
 | **Synthesis** · What else could work? | Carry the rule into a booking form. When the fare and action no longer fit together, try a second row and measure again. |
 
 The checkout is a [rendered experiment](evaluation/checkout-repair/README.md). The booking form is a hypothesis. The measurements tell us where the boxes meet. To understand why the original designer chose that layout, we need evidence of their intent.
+
+## When Does a Design Decision Travel?
+
+The checkout works on a phone and a desktop. Could the button still cover the price at a width in between? Our first working paper shows when a few measurements can establish a result across a whole range and when another test is necessary.
+
+**Working paper 01, draft 0.1** · [Read online](https://github.com/jongos/style-science/blob/main/docs/research/design-reasoning.md) · [Illustrated PDF](https://github.com/jongos/style-science/blob/main/output/pdf/style-science-working-paper-01.pdf) · [Editable Word document](https://github.com/jongos/style-science/blob/main/docs/research/design-reasoning.docx) · [Mathematical companion](https://github.com/jongos/style-science/blob/main/docs/research/language.md)
 
 [Read the manifesto](https://jongos.github.io/style-science/#manifesto) · [Explore the research](./RELATED-WORK.md) · [Meet the Hex Men tools](#in-the-hex-men-family)
 
@@ -46,15 +54,17 @@ From a source checkout, [plan 100 to 10,000 design revisions offline](REVISION-S
 
 [Download v0.3.0 preview (ZIP)](https://github.com/jongos/style-science/releases/download/v0.3.0/style-science-gdc-0.3.0-de8950bc4ea4940cb4588fda6138ea4be4560e54-b7831a7de9037c8fad7f17841a18d34be343f5b7af75fd622267976a89c67599.zip) · [Quick start](#try-the-core) · [Release notes and checksums](https://github.com/jongos/style-science/releases/tag/v0.3.0)
 
-## Use Style Science as a skill
+## Apply Style Science With Dazzler
 
-The [standalone skill](https://github.com/jongos/style-science/tree/main/skills/style-science) works with a brief, design code or measurements. Point a compatible agent at the `skills/style-science` folder in the source checkout or give it the instructions in `SKILL.md`. The skill needs no API key, Dazzler installation or GDC runtime. It is separate from the portable ZIP.
+[Dazzler](https://github.com/jongos/Dazzler) grew out of the design practice behind Style Science. It puts that reasoning to work in interfaces, slides and documents. Style Science continues to inform Dazzler’s recipes and checks. Problems that arise in Dazzler give the discipline new questions to investigate.
 
-> Use `$style-science` to explain whether a 188 px price and a 160 px button fit in a 312 px row. Keep the type size. Show what you can prove, suggest the smallest change worth testing and tell me what still needs a render.
+With Dazzler installed, try this prompt.
+
+> Use `$dazzler-frontend` to explain whether a 188 px price and a 160 px button fit in a 312 px row. Keep the type size. Show what you can prove, suggest the smallest change worth testing and tell me what still needs a render.
 
 Expect a 36 px shortfall at zero gap and a proposal to test wrapping. A prediction alone leaves the rendered result unknown.
 
-**Building another skill?** Use the same reasoning instructions with your own tools, or integrate the [versioned GDC core](CONSUMER.md) for executable checks. Dazzler is one such consumer. Your host chooses its version and retains control over edits, native checks and delivery.
+**Building your own tool?** Other skills and applications can integrate [GDC](CONSUMER.md) directly. Each host chooses its version and retains control over edits, native checks and delivery.
 
 ## Try the Core
 
@@ -86,7 +96,7 @@ Designers and engineers spend years developing judgment. A model can reproduce t
 
 | Project | How It Complements This Work |
 |---|---|
-| [Dazzler](https://github.com/jongos/Dazzler) | Create and refine interfaces, documents and slides. |
+| [Dazzler](https://github.com/jongos/Dazzler) | Apply Style Science while creating and refining interfaces, documents and slides. |
 | [Longshot](https://github.com/jongos/Longshot) | Test interface tasks and report reproducible findings. |
 | [Spiral](https://github.com/jongos/Spiral) | Find gaps in workflow handoffs, ownership and recovery. |
 | [Shatterstar](https://github.com/jongos/Shatterstar) | Simplify products while preserving important tasks. |

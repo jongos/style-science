@@ -2,7 +2,7 @@
 
 Humanity has spent centuries developing the language of design. Style Science is an attempt to teach machines how to reason in it.
 
-Style Science translates design into mathematics and mathematics back into design. Take a design apart. Explain the relationships you find. Change one of them and test what happens. What else could those relationships become?
+Style Science translates design into mathematics and mathematics back into design. We want anyone to be able to challenge a proof, repeat an experiment and carry a principle into a design we’ve never seen.
 
 ## 1. Originality Begins Before Appearance.
 
@@ -35,6 +35,24 @@ We can count how many relationships changed on the board. We can calculate the c
 ## 8. Judge the Thing That Reaches People.
 
 Open the final document. Use the interface. Read the chart at its real size. Give people a way to challenge the choice and show them what would change your mind. If the original serves them better, keep it.
+
+## When Does a Design Decision Travel?
+
+Working paper 01, draft 0.1
+
+A checkout works on a phone and a desktop. Can the button still cover the price somewhere in between? Our first working paper asks when a few measurements can tell us what happens across a whole range of widths.
+
+- [Read the Working Paper](https://github.com/jongos/style-science/blob/main/docs/research/design-reasoning.md)
+- [Illustrated PDF](https://github.com/jongos/style-science/blob/main/output/pdf/style-science-working-paper-01.pdf)
+- [Editable Word Document](https://github.com/jongos/style-science/blob/main/docs/research/design-reasoning.docx)
+- [Mathematical Companion](https://github.com/jongos/style-science/blob/main/docs/research/language.md)
+- [First Lesson — What Fits?](https://github.com/jongos/style-science/blob/main/docs/elements/01-what-fits.md)
+
+## Design in Practice
+
+Dazzler is the Style Science skill. It brings design reasoning to interfaces, documents and slides. The Generative Design Canvas (GDC) lets you run checks independently in JavaScript or Python.
+
+[Get Dazzler on GitHub](https://github.com/jongos/Dazzler)
 
 ## Work That Informs Ours
 

@@ -75,7 +75,8 @@ class StaticSiteTests(unittest.TestCase):
             for key in ('title', 'body'):
                 self.assertIn(principle[key], text)
                 self.assertIn(principle[key], markdown)
-        for key in ('introduction', 'position', 'researchAcknowledgment', 'closing', 'pledge'):
+        for key in ('introduction', 'position', 'paperTitle', 'paperSummary', 'practice',
+                    'researchAcknowledgment', 'closing', 'pledge'):
             self.assertIn(manifesto[key], text)
             self.assertIn(manifesto[key], markdown)
         self.assertTrue(any(tag == 'html' and a.get('lang') == 'en' for tag, a in page.tags))
@@ -97,6 +98,26 @@ class StaticSiteTests(unittest.TestCase):
                          re.sub(r'\]\(([^()\s]+)\)', lambda m: m[0] if re.match(r'(?:[a-z][a-z\d+.-]*:|//|#)', m[1], re.I)
                                 else '](https://github.com/jongos/style-science/blob/main/' + m[1].removeprefix('./') + ')',
                                 (SITE.parent / 'RELATED-WORK.md').read_text(encoding='utf-8')))
+
+    def test_research_and_skill_entry_points(self):
+        page = Page((SITE / 'index.html').read_text(encoding='utf-8'))
+        readme = (SITE.parent / 'README.md').read_text(encoding='utf-8')
+        edition = (SITE / 'manifesto.md').read_text(encoding='utf-8')
+        links = {'https://github.com/jongos/Dazzler'}
+        for path in ('docs/research/design-reasoning.md', 'docs/research/design-reasoning.docx',
+                     'output/pdf/style-science-working-paper-01.pdf', 'docs/research/language.md',
+                     'docs/elements/01-what-fits.md'):
+            self.assertTrue((SITE.parent / path).is_file(), path)
+            links.add('https://github.com/jongos/style-science/blob/main/' + path)
+        for url in links:
+            self.assertIn(url, page.refs)
+            self.assertIn(f']({url})', readme)
+            self.assertIn(f']({url})', edition)
+        for surface in (readme, ' '.join(page.text), edition):
+            self.assertNotIn('$style-science', surface)
+            self.assertNotIn('skills/style-science/', surface)
+        for surface in (readme, ' '.join(page.text)):
+            self.assertIn('$dazzler-frontend', surface)
 
     def test_built_markdown_file_links(self):
         for path in SITE.rglob('*.md'):

@@ -73,6 +73,13 @@ try {
       `Overflow at ${width}`,
     );
     assert.equal(await page.locator(".principle").count(), 8);
+    const prompts = await page.locator('#use-cases blockquote').allTextContents();
+    assert.equal(prompts.length, 4);
+    assert.ok(prompts.every(prompt => prompt.includes('$dazzler-frontend')));
+    await page.locator('.opening a[href="#companion-tools"]').click();
+    assert.ok(await page.locator('#companion-tools a[href="https://github.com/jongos/Dazzler"]').isVisible());
+    await page.locator('#companion-tools').screenshot({path:resolve(evidence,`dazzler-${width}.png`)});
+    await page.locator('#related-work').screenshot({path:resolve(evidence,`research-${width}.png`)});
     const boards = page.locator('.station-row');
     assert.deepEqual(await page.locator('.station-variant h4 span').allTextContents(),['Reference','0 / 6','6 / 9']);
     const boardStyles = () => boards.evaluateAll(rows => rows.map(row => [

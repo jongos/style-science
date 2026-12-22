@@ -6,8 +6,8 @@ This is the sole active product, research and release plan. The [foundational es
 
 ## Two commitments at every stage
 
-1. **Usable on its own.** A person can work through the reasoning on paper. An agent can use the [standalone skill](skills/style-science/SKILL.md) without Dazzler, a paid service or a GDC installation. Anyone who wants executable checks can run the dependency-free [core](README.md#try-the-core) in either JavaScript or Python.
-2. **Useful to other skills and software.** The Generative Design Canvas (GDC) is the shared computational instrument. Dazzler and other hosts may adopt a reviewed, versioned subset. Keep the [consumer contract](CONSUMER.md) independent of any one host. Preserve native checks, explicit capabilities, previous pins and rollback. A research draft never silently becomes a host requirement.
+1. **Independent scholarship and computation.** A person can study the work on paper. Anyone who wants executable checks can run the dependency-free [core](README.md#try-the-core) in JavaScript or Python without installing a skill or calling a paid service.
+2. **Applied through Dazzler.** [Dazzler](https://github.com/jongos/Dazzler) is the Style Science skill. It applies findings and contributes practical questions. Maintain one skill in Dazzler. The Generative Design Canvas (GDC) is the shared computational instrument. Other hosts may adopt a reviewed subset through the independent [consumer contract](CONSUMER.md). Preserve native checks, explicit capabilities, previous pins and rollback. A research draft never silently becomes a host requirement.
 
 Accept research that clarifies a question, exposes a limit, supports a reproducible decision or helps someone teach the method. Maintenance that protects either commitment remains necessary even when it produces no new research. For every proposed feature ask which claim, problem or user decision would be weaker without it.
 
@@ -20,7 +20,7 @@ A phone and a desktop can both pass while a width in between fails. Under which 
 | 1 · State the problem | **Draft available.** [Lesson 1](docs/elements/01-what-fits.md) gives a two-box proof, a counterexample and a restricted monotonic case. | An independent reader can identify every premise, reproduce the proof and explain where it fails. |
 | 2 · Test the model | Review the exploratory work on adaptive widths. Predeclare a new comparison on unseen layout families, including flexible widths, text changes, zoom, font fallback, translated labels and unrelated faults. | Compare fixed, predicted and combined probes with explicit render budgets. Count detected faults, misses, false alarms, unknowns and cost. Record actual viewing conditions. Keep required probes even if targeted ones win. |
 | 3 · Test transfer | Give a second team the specification, a booking form and a non-web example with different units. Withhold our implementation initially. | Publish disagreements, missing assumptions, independent results and corrections. Do not generalize a browser result to print without native evidence. |
-| 4 · Teach and apply | Revise the lesson, standalone instructions and optional GDC checks according to the evidence. | Someone outside the project solves and explains a new case. Both existing use paths still work. |
+| 4 · Teach and apply | Revise the lesson and optional GDC checks according to the evidence. Propose supported applications to Dazzler. | Someone outside the project solves and explains a new case. Both existing use paths still work. |
 
 Use the [saved checkout comparison](evaluation/checkout-repair/README.md) as a worked example. It is already familiar to us and cannot serve as an unseen evaluation set.
 
@@ -28,13 +28,13 @@ Use the [saved checkout comparison](evaluation/checkout-repair/README.md) as a w
 
 ### 1. Define the field
 
-Develop the [working essay](FOUNDATIONS.md) into a citable position paper. Maintain a prior-work comparison, credit sources, define the questions we address and state what would undermine our proposed contribution. Separate a design decision from a claim about the person using it.
+**Working paper 0.1 available for criticism.** [When does a design decision travel?](docs/research/design-reasoning.md) develops the [essay](FOUNDATIONS.md) into a testable proposal. Next, obtain independent criticism of the closest baseline, the finite-test argument and the transfer experiment. Record objections and corrections before claiming an advantage.
 
 **Advance when** another researcher can state the question, name the closest prior method and propose a comparison capable of showing that our approach adds nothing.
 
 ### 2. Formalize a language
 
-Publish a versioned specification of elements, relationships, attributes, constraints, states and transitions. Define units, identity across revisions, equivalence, admissible transformations and missing evidence. Map the proposed notation to the [existing experimental representation](evaluation/LANGUAGE.md). Record every loss in translation.
+**Draft 0.1 available for review.** The [mathematical language](docs/research/language.md) defines objects, operations and evidence, then maps them to the [experimental representation](evaluation/LANGUAGE.md). Next, have two independent readers encode the same task, compare results and record ambiguities before considering a runtime change.
 
 **Advance when** two independent descriptions of the same case agree on required facts or expose a precise ambiguity. Include a counterexample for every proposed invariant. Never give a convention the status of an axiom without stating its scope.
 
@@ -81,7 +81,7 @@ Develop *The Elements of Style Science* as five open volumes. Begin with [I. Mat
 
 | Path | Verification before changing it |
 | --- | --- |
-| Standalone | Read the skill in isolation. Try an infeasible row, a valid control and a case with missing evidence. Require an explanation, a reason to keep or change the design and an explicit limit. Test the portable core in both languages without a host. |
+| Independent use | Work the lesson without software. Try an infeasible row, a valid control and a case with missing evidence. Require an explanation, a reason to keep or change the design and an explicit limit. Test the portable core in both languages without a host. |
 | Downstream | Verify the [distribution manifest and archive](PACKAGING.md), source identity, notices, parity, capability negotiation, native checks and rollback. Confirm existing pins remain intact. Record local and CI evidence separately. A consumer chooses whether to upgrade. |
 
 [Issue #18](https://github.com/jongos/style-science/issues/18) remains the downstream investigation. The [100-brief screen](evaluation/matched/screen.json) measured retrieval with zero designs generated. The [matched generation protocol](evaluation/matched/PROTOCOL.md) controls any later generation comparison. Keep Jev paused. No plan here authorizes hosted calls, human studies, deployment or changes to a downstream installation.

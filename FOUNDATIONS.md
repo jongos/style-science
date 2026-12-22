@@ -10,7 +10,9 @@ What would it take for a stranger to reconstruct the decision, challenge its ass
 
 **Style Science is the mathematical and empirical study of design, its relationships, transformations, decisions and observable consequences.** This is our proposed scope. The academic standing of that work depends on what others can verify, contest, teach and extend.
 
-The **Generative Design Canvas (GDC)** is our computational instrument. Its representations and checks let people and software investigate some of these questions. The independent [skill](skills/style-science/SKILL.md) puts the method to work in an ordinary conversation. The [consumer contract](CONSUMER.md) lets other tools use reviewed capabilities. Both serve the same inquiry.
+The **Generative Design Canvas (GDC)** is our computational instrument. **[Dazzler](https://github.com/jongos/Dazzler) is the Style Science skill.** The practice and the research developed together. Our [early knowledge collection](knowledge/README.md) drew on Dazzler. In turn, [Dazzler credits Style Science](https://github.com/jongos/Dazzler/blob/cbcb17ca57f1036ee2dc78467c5baa3fe9ace86b/README.md) for design recipes and ways to check measurable requirements. A person can study the work independently, and other tools can use the [consumer contract](CONSUMER.md).
+
+The [position paper](docs/research/design-reasoning.md) develops a testable claim about how design decisions transfer. Its [mathematical companion](docs/research/language.md) gives the notation below a first precise interpretation. This essay preserves the historical and philosophical background.
 
 [Read the first lesson](docs/elements/01-what-fits.md) · [Follow the research program](ROADMAP.md) · [Examine a decision](REASONING.md)
 
